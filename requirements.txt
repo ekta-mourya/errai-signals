@@ -1,0 +1,7 @@
+numpy
+pandas>=2
+pyarrow>=15
+cantools>=39
+python-can>=4.3
+asammdf>=7
+pytest>=8

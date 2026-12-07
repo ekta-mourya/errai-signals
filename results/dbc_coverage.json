@@ -1,0 +1,361 @@
+{
+ "dbc_files": 59,
+ "parsed": 59,
+ "failed": [],
+ "files": [
+  {
+   "file": "ESR.dbc",
+   "messages": 80,
+   "ecus": 2,
+   "repairs": 0
+  },
+  {
+   "file": "FORD_CADS.dbc",
+   "messages": 80,
+   "ecus": 4,
+   "repairs": 0
+  },
+  {
+   "file": "FORD_CADS_64.dbc",
+   "messages": 80,
+   "ecus": 4,
+   "repairs": 0
+  },
+  {
+   "file": "acura_ilx_2016_nidec.dbc",
+   "messages": 36,
+   "ecus": 3,
+   "repairs": 0
+  },
+  {
+   "file": "bmw_e9x_e8x.dbc",
+   "messages": 326,
+   "ecus": 50,
+   "repairs": 0
+  },
+  {
+   "file": "byd_atto3.dbc",
+   "messages": 14,
+   "ecus": 9,
+   "repairs": 0
+  },
+  {
+   "file": "cadillac_ct6_chassis.dbc",
+   "messages": 6,
+   "ecus": 2,
+   "repairs": 0
+  },
+  {
+   "file": "cadillac_ct6_object.dbc",
+   "messages": 294,
+   "ecus": 23,
+   "repairs": 0
+  },
+  {
+   "file": "cadillac_ct6_powertrain.dbc",
+   "messages": 35,
+   "ecus": 8,
+   "repairs": 0
+  },
+  {
+   "file": "chrysler_cusw.dbc",
+   "messages": 26,
+   "ecus": 1,
+   "repairs": 2
+  },
+  {
+   "file": "chrysler_pacifica_2017_hybrid_private_fusion.dbc",
+   "messages": 31,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "comma_body.dbc",
+   "messages": 14,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "fca_giorgio.dbc",
+   "messages": 37,
+   "ecus": 7,
+   "repairs": 1
+  },
+  {
+   "file": "ford_cgea1_2_bodycan_2011.dbc",
+   "messages": 102,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "ford_cgea1_2_ptcan_2011.dbc",
+   "messages": 143,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "ford_fusion_2018_adas.dbc",
+   "messages": 64,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "ford_fusion_2018_pt.dbc",
+   "messages": 14,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "ford_lincoln_base_pt.dbc",
+   "messages": 331,
+   "ecus": 15,
+   "repairs": 0
+  },
+  {
+   "file": "gm_global_a_chassis.dbc",
+   "messages": 4,
+   "ecus": 2,
+   "repairs": 0
+  },
+  {
+   "file": "gm_global_a_high_voltage_management.dbc",
+   "messages": 12,
+   "ecus": 2,
+   "repairs": 0
+  },
+  {
+   "file": "gm_global_a_lowspeed.dbc",
+   "messages": 13,
+   "ecus": 3,
+   "repairs": 13
+  },
+  {
+   "file": "gm_global_a_lowspeed_1818125.dbc",
+   "messages": 367,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "gm_global_a_object.dbc",
+   "messages": 59,
+   "ecus": 12,
+   "repairs": 0
+  },
+  {
+   "file": "gm_global_a_powertrain_expansion.dbc",
+   "messages": 2,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "gwm_haval_h6_phev_2024.dbc",
+   "messages": 27,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "hongqi_hs5.dbc",
+   "messages": 16,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "hyundai_2015_ccan.dbc",
+   "messages": 113,
+   "ecus": 45,
+   "repairs": 0
+  },
+  {
+   "file": "hyundai_2015_mcan.dbc",
+   "messages": 170,
+   "ecus": 23,
+   "repairs": 0
+  },
+  {
+   "file": "hyundai_i30_2014.dbc",
+   "messages": 32,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "hyundai_santafe_2007.dbc",
+   "messages": 13,
+   "ecus": 6,
+   "repairs": 0
+  },
+  {
+   "file": "luxgen_s5_2015.dbc",
+   "messages": 21,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "mazda_2017.dbc",
+   "messages": 102,
+   "ecus": 1,
+   "repairs": 10
+  },
+  {
+   "file": "mazda_3_2019.dbc",
+   "messages": 59,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "mazda_radar.dbc",
+   "messages": 9,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "mazda_rx8.dbc",
+   "messages": 7,
+   "ecus": 4,
+   "repairs": 0
+  },
+  {
+   "file": "mercedes_benz_e350_2010.dbc",
+   "messages": 16,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "mg.dbc",
+   "messages": 18,
+   "ecus": 7,
+   "repairs": 0
+  },
+  {
+   "file": "nissan_xterra_2011.dbc",
+   "messages": 15,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "opel_omega_2001.dbc",
+   "messages": 11,
+   "ecus": 5,
+   "repairs": 0
+  },
+  {
+   "file": "psa_aee2010_r3.dbc",
+   "messages": 107,
+   "ecus": 19,
+   "repairs": 3
+  },
+  {
+   "file": "rivian_park_assist_can.dbc",
+   "messages": 2,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "rivian_primary_actuator.dbc",
+   "messages": 67,
+   "ecus": 14,
+   "repairs": 0
+  },
+  {
+   "file": "tesla_can.dbc",
+   "messages": 44,
+   "ecus": 14,
+   "repairs": 0
+  },
+  {
+   "file": "tesla_model3_party.dbc",
+   "messages": 23,
+   "ecus": 14,
+   "repairs": 0
+  },
+  {
+   "file": "tesla_model3_vehicle.dbc",
+   "messages": 11,
+   "ecus": 16,
+   "repairs": 0
+  },
+  {
+   "file": "tesla_powertrain.dbc",
+   "messages": 6,
+   "ecus": 7,
+   "repairs": 0
+  },
+  {
+   "file": "toyota_2017_ref_pt.dbc",
+   "messages": 143,
+   "ecus": 10,
+   "repairs": 32
+  },
+  {
+   "file": "toyota_adas.dbc",
+   "messages": 33,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "toyota_iQ_2009_can.dbc",
+   "messages": 26,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "toyota_prius_2010_pt.dbc",
+   "messages": 26,
+   "ecus": 6,
+   "repairs": 0
+  },
+  {
+   "file": "toyota_radar_dsu_tssp.dbc",
+   "messages": 19,
+   "ecus": 2,
+   "repairs": 6
+  },
+  {
+   "file": "toyota_tss2_adas.dbc",
+   "messages": 35,
+   "ecus": 1,
+   "repairs": 0
+  },
+  {
+   "file": "volvo_v40_2017_pt.dbc",
+   "messages": 51,
+   "ecus": 13,
+   "repairs": 0
+  },
+  {
+   "file": "volvo_v60_2015_pt.dbc",
+   "messages": 41,
+   "ecus": 6,
+   "repairs": 0
+  },
+  {
+   "file": "vw_mlb.dbc",
+   "messages": 145,
+   "ecus": 29,
+   "repairs": 0
+  },
+  {
+   "file": "vw_mqb.dbc",
+   "messages": 113,
+   "ecus": 17,
+   "repairs": 0
+  },
+  {
+   "file": "vw_mqbevo.dbc",
+   "messages": 136,
+   "ecus": 15,
+   "repairs": 10
+  },
+  {
+   "file": "vw_pq.dbc",
+   "messages": 86,
+   "ecus": 14,
+   "repairs": 0
+  },
+  {
+   "file": "ibooster_gen_2_tesla_model_3_right_hand_drive.dbc",
+   "messages": 8,
+   "ecus": 0,
+   "repairs": 0
+  }
+ ]
+}

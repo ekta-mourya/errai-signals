@@ -1,0 +1,195 @@
+"""The language layer: turn findings into briefs an engineer can act on.
+
+Design rule: every sentence in a brief comes from a numbered *fact*, and a
+brief is only accepted if every number and message id in it appears in the
+facts. That check runs on the built-in writer and on any language model you
+plug in, so a model can improve the wording but cannot add a claim.
+
+The built-in writer uses fixed templates and needs no model, no network and no
+GPU. A local model (any server with an OpenAI-compatible chat endpoint, such as
+llama.cpp, vLLM or Ollama) can be plugged in; nothing leaves the machine unless
+you point it somewhere else.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import urllib.request
+from dataclasses import dataclass, field
+from typing import Protocol
+
+from .architecture import ArchitectureModel
+from .dlt import DltContext
+from .rca import RcaResult
+
+KIND_PHRASE = {
+    "silent": "stopped transmitting",
+    "rate_low": "transmitted much less often than normal",
+    "rate_high": "transmitted much more often than normal",
+    "novel_bits": "carried payload bit values never seen in healthy operation",
+    "frozen": "kept sending an unchanging payload although it normally changes",
+    "stuck_bit": "held a bit still that normally changes in every window",
+    "new_id": "appeared although it never appears in healthy operation",
+}
+
+
+@dataclass
+class Fact:
+    id: str
+    text: str
+
+
+@dataclass
+class Brief:
+    text: str
+    written_by: str  # "template" or "model"
+    rejected_model_text: str | None = None
+    unsupported: list[str] = field(default_factory=list)
+
+
+def build_facts(
+    result: RcaResult,
+    model: ArchitectureModel | None = None,
+    quality: dict | None = None,
+    failure_label: str = "the failure",
+    dlt: DltContext | None = None,
+) -> list[Fact]:
+    """Atomic statements, each carrying every number it will ever be quoted with."""
+    facts: list[Fact] = []
+
+    def add(text: str) -> str:
+        facts.append(Fact(f"F{len(facts) + 1}", text))
+        return facts[-1].id
+
+    if not result.suspects:
+        add(f"No message deviated from its healthy baseline around {failure_label}, so no suspect can be named.")
+        return facts
+
+    top = result.suspects[0]
+    add(
+        f"Message 0x{top.arb_id:X} {KIND_PHRASE[top.kind]}, first seen {top.first_flag_time - result.log_start:.0f} s into the log. "
+        f"It deviated in {top.failing_windows} of {result.failing_window_count} one-second windows around {failure_label}, "
+        f"and in {top.passing_windows} healthy windows (score {top.score:.2f}, confidence {result.confidence:.2f})."
+    )
+    if len(result.suspects) > 1:
+        second = result.suspects[1]
+        add(
+            f"The next suspect is message 0x{second.arb_id:X}, which {KIND_PHRASE[second.kind]} "
+            f"(score {second.score:.2f})."
+        )
+    if model is not None and top.arb_id in model.messages:
+        info = model.impact_of_silence(top.arb_id)
+        sender = info["sender"] or "an unnamed ECU"
+        cycle = f"every {info['cycle_ms']} ms" if info["cycle_ms"] else "at a cycle time the DBC does not state"
+        readers = ", ".join(info["consumers"]) if info["consumers"] else "no named ECU"
+        add(
+            f"According to {model.source}, 0x{top.arb_id:X} is {info['message']}, sent by {sender} {cycle}, "
+            f"carrying {info['signal_count']} signals that are read by {readers}."
+        )
+    elif model is not None:
+        add(f"Message 0x{top.arb_id:X} is not defined in {model.source}, so its sender and readers are unknown.")
+    else:
+        add("No DBC was supplied, so the sender and readers of this message are unknown.")
+    add(result.next_test)
+    if dlt is not None:
+        if dlt.groups:
+            top_group = dlt.groups[0]
+            add(
+                f"ECU software logged {top_group['errors']} errors and {top_group['warnings']} warnings in application "
+                f"{top_group['app'] or '(none)'}, context {top_group['context'] or '(none)'}, within {dlt.window[1] - dlt.window[0]:.0f} s "
+                f"of the failure; the first said: \"{top_group['first_text']}\"."
+            )
+            if len(dlt.groups) > 1:
+                add(f"{len(dlt.groups) - 1} other application contexts also logged warnings or errors in that period.")
+        else:
+            add("The DLT log shows no warnings or errors near the failure.")
+    if quality:
+        notes = []
+        if quality.get("gaps"):
+            notes.append(f"{len(quality['gaps'])} stretches where the bus was silent for over 1 s")
+        if quality.get("out_of_order"):
+            notes.append(f"{quality['out_of_order']} frames with a timestamp earlier than the one before")
+        skipped = quality.get("rows_skipped") or {}
+        if skipped:
+            notes.append(f"{sum(skipped.values())} rows that could not be read")
+        if notes:
+            add("Data quality: " + "; ".join(notes) + ".")
+    return facts
+
+
+def render_template(facts: list[Fact]) -> str:
+    """Deterministic brief: headline, evidence, architecture, next step, data notes."""
+    lines = ["## Brief", ""]
+    for fact in facts:
+        lines.append(f"- {fact.text} [{fact.id}]")
+    lines += [
+        "",
+        "Errai suggests where to look and what to test next. It does not change code, "
+        "and a suspect is a ranked hypothesis to verify, not a confirmed cause.",
+    ]
+    return "\n".join(lines)
+
+
+_NUMBER = re.compile(r"(?<![\w.])0x[0-9A-Fa-f]+|\d+(?:\.\d+)?")
+
+
+def unsupported_claims(text: str, facts: list[Fact]) -> list[str]:
+    """Numbers and message ids that appear in `text` but in no fact."""
+    allowed = set()
+    for fact in facts:
+        allowed.update(token.lower() for token in _NUMBER.findall(fact.text))
+        allowed.update(re.findall(r"F\d+", fact.id))
+    body = re.sub(r"\[F\d+(?:,\s*F\d+)*\]", "", text)  # citation tags are not claims
+    body = re.sub(r"^#+\s.*$", "", body, flags=re.M)
+    return sorted({t for t in _NUMBER.findall(body) if t.lower() not in allowed})
+
+
+class LanguageModel(Protocol):
+    def complete(self, system: str, user: str) -> str: ...
+
+
+SYSTEM_PROMPT = (
+    "You write short engineering briefs for automotive test engineers. Use only the numbered facts "
+    "you are given. Cite the fact ids in square brackets after each sentence, like [F1]. Do not add "
+    "numbers, message ids, causes or advice that are not in the facts. Never suggest code changes. "
+    "Say 'suspect' or 'hypothesis', never 'cause is'. Keep it under 150 words."
+)
+
+
+class OpenAICompatibleClient:
+    """Talks to a local server such as llama.cpp, vLLM or Ollama (`/v1/chat/completions`)."""
+
+    def __init__(self, base_url: str, model: str, timeout: float = 120.0):
+        self.base_url, self.model, self.timeout = base_url.rstrip("/"), model, timeout
+
+    def complete(self, system: str, user: str) -> str:
+        payload = json.dumps(
+            {
+                "model": self.model,
+                "temperature": 0,
+                "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+            }
+        ).encode()
+        request = urllib.request.Request(
+            f"{self.base_url}/v1/chat/completions", payload, {"Content-Type": "application/json"}
+        )
+        with urllib.request.urlopen(request, timeout=self.timeout) as response:  # noqa: S310 (local server by design)
+            return json.load(response)["choices"][0]["message"]["content"].strip()
+
+
+def write_brief(facts: list[Fact], model: LanguageModel | None = None) -> Brief:
+    """Brief from a model if given and if it passes the check, otherwise from templates."""
+    template = render_template(facts)
+    if model is None:
+        return Brief(template, "template")
+    prompt = "\n".join(f"[{fact.id}] {fact.text}" for fact in facts)
+    try:
+        draft = model.complete(SYSTEM_PROMPT, prompt)
+    except Exception as error:  # server down, timeout, bad reply: fall back, say so
+        return Brief(template, "template", rejected_model_text=f"model unavailable: {error}")
+    problems = unsupported_claims(draft, facts)
+    if problems or not re.search(r"\[F\d+", draft):
+        reason = problems if problems else ["no fact citations"]
+        return Brief(template, "template", rejected_model_text=draft, unsupported=reason)
+    return Brief("## Brief\n\n" + draft, "model")

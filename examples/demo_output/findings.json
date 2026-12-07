@@ -1,0 +1,770 @@
+{
+  "failing": "_data/demo/pq/demo_failing.parquet",
+  "healthy": "_data/demo/pq/demo_healthy.parquet",
+  "t0": 1700000402.0,
+  "parameters": {
+    "window_s": 1.0,
+    "before_s": 5.0,
+    "after_s": 10.0,
+    "baseline_share": 0.6
+  },
+  "result": {
+    "t0": 1700000402.0,
+    "failing_window_count": 16,
+    "passing_window_count": 240,
+    "suspects": [
+      {
+        "arb_id": 126,
+        "kind": "silent",
+        "score": 0.9013878188659974,
+        "failing_windows": 13,
+        "passing_windows": 0,
+        "first_flag_time": 1700000400.0,
+        "note": ""
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "score": 0.22017621148199482,
+        "failing_windows": 11,
+        "passing_windows": 145,
+        "first_flag_time": 1700000397.0,
+        "note": ""
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "score": 0.19230769230769232,
+        "failing_windows": 10,
+        "passing_windows": 159,
+        "first_flag_time": 1700000399.0,
+        "note": ""
+      },
+      {
+        "arb_id": 369,
+        "kind": "frozen",
+        "score": 0.15811388300841897,
+        "failing_windows": 2,
+        "passing_windows": 8,
+        "first_flag_time": 1700000397.0,
+        "note": ""
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "score": 0.1436739427831727,
+        "failing_windows": 6,
+        "passing_windows": 103,
+        "first_flag_time": 1700000401.0,
+        "note": ""
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "score": 0.14002800840280097,
+        "failing_windows": 4,
+        "passing_windows": 47,
+        "first_flag_time": 1700000405.0,
+        "note": ""
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "score": 0.1091089451179962,
+        "failing_windows": 4,
+        "passing_windows": 80,
+        "first_flag_time": 1700000398.0,
+        "note": ""
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "score": 0.07537783614444091,
+        "failing_windows": 2,
+        "passing_windows": 42,
+        "first_flag_time": 1700000399.0,
+        "note": ""
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "score": 0.04490132550669373,
+        "failing_windows": 1,
+        "passing_windows": 30,
+        "first_flag_time": 1700000398.0,
+        "note": ""
+      },
+      {
+        "arb_id": 373,
+        "kind": "frozen",
+        "score": 0.035355339059327376,
+        "failing_windows": 1,
+        "passing_windows": 49,
+        "first_flag_time": 1700000397.0,
+        "note": ""
+      }
+    ],
+    "confidence": 0.791,
+    "log_start": 1699999999.999023,
+    "next_test": "Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again.",
+    "episodes": [
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000372.0,
+        "end": 1700000378.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "start": 1700000372.0,
+        "end": 1700000373.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000372.0,
+        "end": 1700000373.0
+      },
+      {
+        "arb_id": 373,
+        "kind": "frozen",
+        "start": 1700000373.0,
+        "end": 1700000374.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000373.0,
+        "end": 1700000374.0
+      },
+      {
+        "arb_id": 126,
+        "kind": "stuck_bit",
+        "start": 1700000374.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000374.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000375.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000375.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000375.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "start": 1700000375.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000375.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000377.0,
+        "end": 1700000378.0
+      },
+      {
+        "arb_id": 373,
+        "kind": "frozen",
+        "start": 1700000377.0,
+        "end": 1700000378.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000377.0,
+        "end": 1700000378.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000377.0,
+        "end": 1700000378.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000377.0,
+        "end": 1700000378.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000377.0,
+        "end": 1700000380.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "stuck_bit",
+        "start": 1700000378.0,
+        "end": 1700000380.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000379.0,
+        "end": 1700000380.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000379.0,
+        "end": 1700000380.0
+      },
+      {
+        "arb_id": 373,
+        "kind": "frozen",
+        "start": 1700000380.0,
+        "end": 1700000381.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000381.0,
+        "end": 1700000382.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000382.0,
+        "end": 1700000383.0
+      },
+      {
+        "arb_id": 126,
+        "kind": "stuck_bit",
+        "start": 1700000383.0,
+        "end": 1700000384.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000383.0,
+        "end": 1700000390.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000384.0,
+        "end": 1700000386.0
+      },
+      {
+        "arb_id": 126,
+        "kind": "stuck_bit",
+        "start": 1700000385.0,
+        "end": 1700000386.0
+      },
+      {
+        "arb_id": 126,
+        "kind": "stuck_bit",
+        "start": 1700000387.0,
+        "end": 1700000388.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "frozen",
+        "start": 1700000388.0,
+        "end": 1700000390.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000388.0,
+        "end": 1700000402.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000388.0,
+        "end": 1700000389.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000388.0,
+        "end": 1700000389.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000389.0,
+        "end": 1700000390.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000391.0,
+        "end": 1700000392.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000391.0,
+        "end": 1700000392.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000392.0,
+        "end": 1700000397.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000393.0,
+        "end": 1700000394.0
+      },
+      {
+        "arb_id": 126,
+        "kind": "stuck_bit",
+        "start": 1700000393.0,
+        "end": 1700000395.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000393.0,
+        "end": 1700000394.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "start": 1700000393.0,
+        "end": 1700000394.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000395.0,
+        "end": 1700000396.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000395.0,
+        "end": 1700000396.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "start": 1700000395.0,
+        "end": 1700000397.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000395.0,
+        "end": 1700000397.0
+      },
+      {
+        "arb_id": 373,
+        "kind": "frozen",
+        "start": 1700000396.0,
+        "end": 1700000398.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "frozen",
+        "start": 1700000397.0,
+        "end": 1700000398.0
+      },
+      {
+        "arb_id": 126,
+        "kind": "stuck_bit",
+        "start": 1700000398.0,
+        "end": 1700000399.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "stuck_bit",
+        "start": 1700000398.0,
+        "end": 1700000399.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "start": 1700000398.0,
+        "end": 1700000399.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000398.0,
+        "end": 1700000399.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000399.0,
+        "end": 1700000400.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000399.0,
+        "end": 1700000400.0
+      },
+      {
+        "arb_id": 126,
+        "kind": "silent",
+        "start": 1700000400.0,
+        "end": 1700000432.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000401.0,
+        "end": 1700000402.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000401.0,
+        "end": 1700000402.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000402.0,
+        "end": 1700000403.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000403.0,
+        "end": 1700000405.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000403.0,
+        "end": 1700000406.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000403.0,
+        "end": 1700000404.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000405.0,
+        "end": 1700000406.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000405.0,
+        "end": 1700000412.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000406.0,
+        "end": 1700000407.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000406.0,
+        "end": 1700000407.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "frozen",
+        "start": 1700000407.0,
+        "end": 1700000408.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000407.0,
+        "end": 1700000408.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000408.0,
+        "end": 1700000410.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "stuck_bit",
+        "start": 1700000408.0,
+        "end": 1700000409.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000408.0,
+        "end": 1700000409.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000408.0,
+        "end": 1700000410.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000409.0,
+        "end": 1700000410.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000410.0,
+        "end": 1700000411.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000412.0,
+        "end": 1700000413.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000412.0,
+        "end": 1700000413.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000413.0,
+        "end": 1700000415.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000413.0,
+        "end": 1700000418.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000413.0,
+        "end": 1700000414.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000414.0,
+        "end": 1700000415.0
+      },
+      {
+        "arb_id": 373,
+        "kind": "frozen",
+        "start": 1700000415.0,
+        "end": 1700000417.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000415.0,
+        "end": 1700000416.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000415.0,
+        "end": 1700000418.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "frozen",
+        "start": 1700000416.0,
+        "end": 1700000417.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000416.0,
+        "end": 1700000419.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "start": 1700000416.0,
+        "end": 1700000417.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "stuck_bit",
+        "start": 1700000417.0,
+        "end": 1700000418.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000418.0,
+        "end": 1700000421.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "stuck_bit",
+        "start": 1700000419.0,
+        "end": 1700000420.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000420.0,
+        "end": 1700000423.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000420.0,
+        "end": 1700000421.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000422.0,
+        "end": 1700000423.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000422.0,
+        "end": 1700000424.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000422.0,
+        "end": 1700000423.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000424.0,
+        "end": 1700000425.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000424.0,
+        "end": 1700000430.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000424.0,
+        "end": 1700000425.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000424.0,
+        "end": 1700000425.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000424.0,
+        "end": 1700000425.0
+      },
+      {
+        "arb_id": 72,
+        "kind": "stuck_bit",
+        "start": 1700000426.0,
+        "end": 1700000427.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "stuck_bit",
+        "start": 1700000426.0,
+        "end": 1700000427.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "stuck_bit",
+        "start": 1700000426.0,
+        "end": 1700000427.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "stuck_bit",
+        "start": 1700000427.0,
+        "end": 1700000428.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000427.0,
+        "end": 1700000428.0
+      },
+      {
+        "arb_id": 535,
+        "kind": "stuck_bit",
+        "start": 1700000429.0,
+        "end": 1700000430.0
+      },
+      {
+        "arb_id": 570,
+        "kind": "stuck_bit",
+        "start": 1700000429.0,
+        "end": 1700000432.0
+      },
+      {
+        "arb_id": 373,
+        "kind": "frozen",
+        "start": 1700000431.0,
+        "end": 1700000432.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "stuck_bit",
+        "start": 1700000431.0,
+        "end": 1700000432.0
+      }
+    ]
+  },
+  "facts": [
+    {
+      "id": "F1",
+      "text": "Message 0x7E stopped transmitting, first seen 400 s into the log. It deviated in 13 of 16 one-second windows around the failure, and in 0 healthy windows (score 0.90, confidence 0.79)."
+    },
+    {
+      "id": "F2",
+      "text": "The next suspect is message 0x204, which held a bit still that normally changes in every window (score 0.22)."
+    },
+    {
+      "id": "F3",
+      "text": "According to ford_lincoln_base_pt.dbc, 0x7E is SteeringPinion_Data, sent by PSCM every 10 ms, carrying 6 signals that are read by ABS_ESC, CMR_DSMC, ECM_Diesel, GWM, IPMA_ADAS, PCM, PCM_HEV, TCCM, TCM_DSL, VDM."
+    },
+    {
+      "id": "F4",
+      "text": "Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again."
+    }
+  ],
+  "brief_written_by": "template",
+  "brief_model_rejected": false,
+  "unsupported_in_model_text": []
+}

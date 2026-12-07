@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "errai-signals": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "errai_signals.mcp_server", "--dbc", "${workspaceFolder}/vehicle.dbc", "--src", "${workspaceFolder}"]
+    }
+  }
+}

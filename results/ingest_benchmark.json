@@ -1,0 +1,5335 @@
+{
+ "files": 236,
+ "source_bytes": 1122677749,
+ "parquet_bytes": 132597048,
+ "rows_kept": 23313171,
+ "wall_seconds": 34.8,
+ "rows_per_second": 669424,
+ "megabytes_per_second": 32.2,
+ "peak_rss_mb_per_worker": 386,
+ "workers": 2,
+ "reports": [
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_C/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_C/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 11213973,
+   "parquet_bytes": 1536495,
+   "seconds": 0.5444619689999399,
+   "rows_read": 244067,
+   "rows_kept": 244067,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 244067,
+    "first_ts": 1710579578.562257,
+    "last_ts": 1710579772.089897,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 448272,
+   "megabytes_per_second": 20.6
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_C/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_C/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 11548900,
+   "parquet_bytes": 1749568,
+   "seconds": 0.5451117969998904,
+   "rows_read": 244067,
+   "rows_kept": 244067,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 244067,
+    "first_ts": 1710579578.562257,
+    "last_ts": 1710579772.089897,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 447738,
+   "megabytes_per_second": 21.2
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_C/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_C/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 11537086,
+   "parquet_bytes": 1731476,
+   "seconds": 0.505976371000088,
+   "rows_read": 244067,
+   "rows_kept": 244067,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 244067,
+    "first_ts": 1710579578.562257,
+    "last_ts": 1710579772.089897,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 482368,
+   "megabytes_per_second": 22.8
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_C/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_C/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 11534143,
+   "parquet_bytes": 1732314,
+   "seconds": 0.5006924459999027,
+   "rows_read": 244567,
+   "rows_kept": 244567,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 244567,
+    "first_ts": 1710579578.5639548,
+    "last_ts": 1710579772.089897,
+    "out_of_order": 254,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 488458,
+   "megabytes_per_second": 23.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_C/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_C/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 11543167,
+   "parquet_bytes": 1709631,
+   "seconds": 0.5479244759999347,
+   "rows_read": 244067,
+   "rows_kept": 244067,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 244067,
+    "first_ts": 1710579578.562257,
+    "last_ts": 1710579772.089897,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 445439,
+   "megabytes_per_second": 21.1
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_D/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_D/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 45384358,
+   "parquet_bytes": 6136302,
+   "seconds": 2.23401418200001,
+   "rows_read": 973291,
+   "rows_kept": 973291,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 973291,
+    "first_ts": 1705822508.990842,
+    "last_ts": 1705823370.595081,
+    "out_of_order": 13,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 435669,
+   "megabytes_per_second": 20.3
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_D/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_D/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 46022626,
+   "parquet_bytes": 6433573,
+   "seconds": 2.189713286999904,
+   "rows_read": 973291,
+   "rows_kept": 973291,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 973291,
+    "first_ts": 1705822508.990842,
+    "last_ts": 1705823370.595081,
+    "out_of_order": 13,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 444483,
+   "megabytes_per_second": 21.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_D/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_D/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 45916391,
+   "parquet_bytes": 6365880,
+   "seconds": 2.1977507529998093,
+   "rows_read": 973291,
+   "rows_kept": 973291,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 973291,
+    "first_ts": 1705822508.990842,
+    "last_ts": 1705823370.595081,
+    "out_of_order": 13,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 442858,
+   "megabytes_per_second": 20.9
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_D/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_D/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 45832294,
+   "parquet_bytes": 6365932,
+   "seconds": 2.305972788999952,
+   "rows_read": 973791,
+   "rows_kept": 973791,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 973791,
+    "first_ts": 1705822508.996101,
+    "last_ts": 1705823370.595081,
+    "out_of_order": 257,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 422291,
+   "megabytes_per_second": 19.9
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_D/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_D/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 45964386,
+   "parquet_bytes": 6416767,
+   "seconds": 2.111446354000009,
+   "rows_read": 973291,
+   "rows_kept": 973291,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 973291,
+    "first_ts": 1705822508.990842,
+    "last_ts": 1705823370.595081,
+    "out_of_order": 13,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 460959,
+   "megabytes_per_second": 21.8
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_E/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_E/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 9310632,
+   "parquet_bytes": 899434,
+   "seconds": 0.4456905980000556,
+   "rows_read": 210573,
+   "rows_kept": 210573,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 210573,
+    "first_ts": 1708586687.61888,
+    "last_ts": 1708586947.6371,
+    "out_of_order": 6,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 472465,
+   "megabytes_per_second": 20.9
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_E/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_E/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 10049366,
+   "parquet_bytes": 1143069,
+   "seconds": 0.5148660900001687,
+   "rows_read": 210573,
+   "rows_kept": 210573,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 210573,
+    "first_ts": 1708586687.61888,
+    "last_ts": 1708586947.6371,
+    "out_of_order": 6,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 408986,
+   "megabytes_per_second": 19.5
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_E/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_E/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 9978396,
+   "parquet_bytes": 1064784,
+   "seconds": 0.3910981010001251,
+   "rows_read": 210573,
+   "rows_kept": 210573,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 210573,
+    "first_ts": 1708586687.61888,
+    "last_ts": 1708586947.6371,
+    "out_of_order": 6,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 538415,
+   "megabytes_per_second": 25.5
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_E/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_E/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 9979135,
+   "parquet_bytes": 1067299,
+   "seconds": 0.4038613129998794,
+   "rows_read": 211073,
+   "rows_kept": 211073,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 211073,
+    "first_ts": 1708586687.62812,
+    "last_ts": 1708586947.6371,
+    "out_of_order": 262,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 522637,
+   "megabytes_per_second": 24.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_E/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_E/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 10053730,
+   "parquet_bytes": 1178406,
+   "seconds": 0.4110583229999065,
+   "rows_read": 210573,
+   "rows_kept": 210573,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 210573,
+    "first_ts": 1708586687.61888,
+    "last_ts": 1708586947.6371,
+    "out_of_order": 6,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 512270,
+   "megabytes_per_second": 24.5
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_F/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_F/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 4189737,
+   "parquet_bytes": 542360,
+   "seconds": 0.21343448300012824,
+   "rows_read": 92330,
+   "rows_kept": 92330,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 92330,
+    "first_ts": 1708496751.582474,
+    "last_ts": 1708496846.020221,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 432592,
+   "megabytes_per_second": 19.6
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_F/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_F/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 4332394,
+   "parquet_bytes": 592476,
+   "seconds": 0.20964546899995185,
+   "rows_read": 92330,
+   "rows_kept": 92330,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 92330,
+    "first_ts": 1708496751.582474,
+    "last_ts": 1708496846.020221,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 440410,
+   "megabytes_per_second": 20.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_F/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_F/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 4329212,
+   "parquet_bytes": 583804,
+   "seconds": 0.1880054990001554,
+   "rows_read": 92330,
+   "rows_kept": 92330,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 92330,
+    "first_ts": 1708496751.582474,
+    "last_ts": 1708496846.020221,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 491103,
+   "megabytes_per_second": 23.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_F/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_F/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 4342725,
+   "parquet_bytes": 586316,
+   "seconds": 0.2058223999999882,
+   "rows_read": 92830,
+   "rows_kept": 92830,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 92830,
+    "first_ts": 1708496751.5911226,
+    "last_ts": 1708496846.020221,
+    "out_of_order": 251,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 451020,
+   "megabytes_per_second": 21.1
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Hyundai/Vehicle_F/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Hyundai/Vehicle_F/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 4333178,
+   "parquet_bytes": 590055,
+   "seconds": 0.1829681789999995,
+   "rows_read": 92330,
+   "rows_kept": 92330,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 92330,
+    "first_ts": 1708496751.582474,
+    "last_ts": 1708496846.020221,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 504623,
+   "megabytes_per_second": 23.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_G/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_G/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 10749862,
+   "parquet_bytes": 1086560,
+   "seconds": 0.4656361750000997,
+   "rows_read": 242178,
+   "rows_kept": 237712,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 4466
+   },
+   "quality": {
+    "rows": 237712,
+    "first_ts": 1708503023.685817,
+    "last_ts": 1708503470.196856,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 510510,
+   "megabytes_per_second": 23.1
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_G/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_G/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 11089739,
+   "parquet_bytes": 1205955,
+   "seconds": 0.5700884249999945,
+   "rows_read": 242178,
+   "rows_kept": 237712,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 4466
+   },
+   "quality": {
+    "rows": 237712,
+    "first_ts": 1708503023.685817,
+    "last_ts": 1708503470.196856,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 416974,
+   "megabytes_per_second": 19.5
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_G/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_G/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 10918735,
+   "parquet_bytes": 1124635,
+   "seconds": 0.49212756199995056,
+   "rows_read": 242178,
+   "rows_kept": 237712,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 4466
+   },
+   "quality": {
+    "rows": 237712,
+    "first_ts": 1708503023.685817,
+    "last_ts": 1708503470.196856,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 483029,
+   "megabytes_per_second": 22.2
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_G/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_G/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 10960693,
+   "parquet_bytes": 1129844,
+   "seconds": 0.4587423899999976,
+   "rows_read": 243678,
+   "rows_kept": 239182,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 4496
+   },
+   "quality": {
+    "rows": 239182,
+    "first_ts": 1708503023.6872103,
+    "last_ts": 1708503470.196856,
+    "out_of_order": 741,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 521386,
+   "megabytes_per_second": 23.9
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_G/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_G/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 11105032,
+   "parquet_bytes": 1177697,
+   "seconds": 0.5472035520001555,
+   "rows_read": 242178,
+   "rows_kept": 237712,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 4466
+   },
+   "quality": {
+    "rows": 237712,
+    "first_ts": 1708503023.685817,
+    "last_ts": 1708503470.196856,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 434412,
+   "megabytes_per_second": 20.3
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_H/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_H/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 28794187,
+   "parquet_bytes": 2258810,
+   "seconds": 1.442959299999984,
+   "rows_read": 575343,
+   "rows_kept": 550692,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 24651
+   },
+   "quality": {
+    "rows": 550692,
+    "first_ts": 1708598854.009269,
+    "last_ts": 1708599274.768594,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 381641,
+   "megabytes_per_second": 20.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_H/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_H/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 26491266,
+   "parquet_bytes": 2405068,
+   "seconds": 1.2685948660000577,
+   "rows_read": 575343,
+   "rows_kept": 550692,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 24651
+   },
+   "quality": {
+    "rows": 550692,
+    "first_ts": 1708598854.009269,
+    "last_ts": 1708599274.768594,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 434096,
+   "megabytes_per_second": 20.9
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_H/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_H/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 26228715,
+   "parquet_bytes": 2295429,
+   "seconds": 1.4391878839999208,
+   "rows_read": 575343,
+   "rows_kept": 550692,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 24651
+   },
+   "quality": {
+    "rows": 550692,
+    "first_ts": 1708598854.009269,
+    "last_ts": 1708599274.768594,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 382641,
+   "megabytes_per_second": 18.2
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_H/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_H/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 26234105,
+   "parquet_bytes": 2302261,
+   "seconds": 1.234414513000047,
+   "rows_read": 576843,
+   "rows_kept": 552132,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 24711
+   },
+   "quality": {
+    "rows": 552132,
+    "first_ts": 1708598854.014027,
+    "last_ts": 1708599274.768594,
+    "out_of_order": 748,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 447282,
+   "megabytes_per_second": 21.3
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_H/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_H/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 26323481,
+   "parquet_bytes": 2392701,
+   "seconds": 1.2720731680001336,
+   "rows_read": 575343,
+   "rows_kept": 550692,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 24651
+   },
+   "quality": {
+    "rows": 550692,
+    "first_ts": 1708598854.009269,
+    "last_ts": 1708599274.768594,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 432909,
+   "megabytes_per_second": 20.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_I/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_I/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 29502843,
+   "parquet_bytes": 3079090,
+   "seconds": 1.5847410290000425,
+   "rows_read": 649393,
+   "rows_kept": 630002,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 19391
+   },
+   "quality": {
+    "rows": 630002,
+    "first_ts": 1708684484.650279,
+    "last_ts": 1708684807.822782,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 397543,
+   "megabytes_per_second": 18.6
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_I/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_I/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 34598931,
+   "parquet_bytes": 3291465,
+   "seconds": 2.0949265940000714,
+   "rows_read": 649393,
+   "rows_kept": 630002,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 19391
+   },
+   "quality": {
+    "rows": 630002,
+    "first_ts": 1708684484.650279,
+    "last_ts": 1708684807.822782,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 300727,
+   "megabytes_per_second": 16.5
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_I/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_I/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 30110005,
+   "parquet_bytes": 3223869,
+   "seconds": 1.5024764150000465,
+   "rows_read": 649393,
+   "rows_kept": 630002,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 19391
+   },
+   "quality": {
+    "rows": 630002,
+    "first_ts": 1708684484.650279,
+    "last_ts": 1708684807.822782,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 419309,
+   "megabytes_per_second": 20.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_I/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_I/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 30108426,
+   "parquet_bytes": 3224490,
+   "seconds": 1.6115016179999202,
+   "rows_read": 650893,
+   "rows_kept": 631442,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 19451
+   },
+   "quality": {
+    "rows": 631442,
+    "first_ts": 1708684484.6550014,
+    "last_ts": 1708684807.822782,
+    "out_of_order": 737,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 391835,
+   "megabytes_per_second": 18.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_I/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_I/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 34644486,
+   "parquet_bytes": 3382239,
+   "seconds": 1.8265803609999693,
+   "rows_read": 649393,
+   "rows_kept": 630002,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 19391
+   },
+   "quality": {
+    "rows": 630002,
+    "first_ts": 1708684484.650279,
+    "last_ts": 1708684807.822782,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 344908,
+   "megabytes_per_second": 19.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_J/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_J/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 23231532,
+   "parquet_bytes": 2512433,
+   "seconds": 1.2641351640002085,
+   "rows_read": 510215,
+   "rows_kept": 491317,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 18898
+   },
+   "quality": {
+    "rows": 491317,
+    "first_ts": 1710050889.573934,
+    "last_ts": 1710051204.544168,
+    "out_of_order": 10,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 388659,
+   "megabytes_per_second": 18.4
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_J/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_J/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 27123444,
+   "parquet_bytes": 2675353,
+   "seconds": 1.5091880130000845,
+   "rows_read": 510215,
+   "rows_kept": 491317,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 18898
+   },
+   "quality": {
+    "rows": 491317,
+    "first_ts": 1710050889.573934,
+    "last_ts": 1710051204.544168,
+    "out_of_order": 10,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 325551,
+   "megabytes_per_second": 18.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_J/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_J/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 23527583,
+   "parquet_bytes": 2589245,
+   "seconds": 1.2766720910001368,
+   "rows_read": 510215,
+   "rows_kept": 491317,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 18898
+   },
+   "quality": {
+    "rows": 491317,
+    "first_ts": 1710050889.573934,
+    "last_ts": 1710051204.544168,
+    "out_of_order": 10,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 384842,
+   "megabytes_per_second": 18.4
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_J/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_J/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 23540951,
+   "parquet_bytes": 2598533,
+   "seconds": 1.4738969769998675,
+   "rows_read": 511715,
+   "rows_kept": 492787,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 18928
+   },
+   "quality": {
+    "rows": 492787,
+    "first_ts": 1710050889.5760462,
+    "last_ts": 1710051204.544168,
+    "out_of_order": 769,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 334343,
+   "megabytes_per_second": 16.0
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Maruti_Suzuki/Vehicle_J/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Maruti_Suzuki/Vehicle_J/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 23725933,
+   "parquet_bytes": 2713712,
+   "seconds": 1.0943120439999348,
+   "rows_read": 510215,
+   "rows_kept": 491317,
+   "rows_skipped": {
+    "id damaged by spreadsheet export or unparseable timestamp": 18898
+   },
+   "quality": {
+    "rows": 491317,
+    "first_ts": 1710050889.573934,
+    "last_ts": 1710051204.544168,
+    "out_of_order": 10,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 448973,
+   "megabytes_per_second": 21.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_A/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_A/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 4870442,
+   "parquet_bytes": 648027,
+   "seconds": 0.28117506700004924,
+   "rows_read": 111270,
+   "rows_kept": 111270,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 111270,
+    "first_ts": 1698500360.994991,
+    "last_ts": 1698500979.23957,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 395732,
+   "megabytes_per_second": 17.3
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_A/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_A/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 4954405,
+   "parquet_bytes": 673132,
+   "seconds": 0.3573289430000841,
+   "rows_read": 111270,
+   "rows_kept": 111270,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 111270,
+    "first_ts": 1698500360.994991,
+    "last_ts": 1698500979.23957,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 311394,
+   "megabytes_per_second": 13.9
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_A/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_A/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 4929813,
+   "parquet_bytes": 605403,
+   "seconds": 0.23826677100009874,
+   "rows_read": 111270,
+   "rows_kept": 111270,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 111270,
+    "first_ts": 1698500360.994991,
+    "last_ts": 1698500979.23957,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 466998,
+   "megabytes_per_second": 20.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_A/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_A/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 4929813,
+   "parquet_bytes": 618526,
+   "seconds": 0.3162578169999506,
+   "rows_read": 111270,
+   "rows_kept": 111270,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 111270,
+    "first_ts": 1698500360.994991,
+    "last_ts": 1698500979.23957,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 351833,
+   "megabytes_per_second": 15.6
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_A/Spoofing_106.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_A/Spoofing_106.parquet",
+   "format": "autocan",
+   "source_bytes": 4936010,
+   "parquet_bytes": 642340,
+   "seconds": 0.21170957800018186,
+   "rows_read": 111270,
+   "rows_kept": 111270,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 111270,
+    "first_ts": 1698500360.994991,
+    "last_ts": 1698500979.23957,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 525578,
+   "megabytes_per_second": 23.3
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_A/Spoofing_197.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_A/Spoofing_197.parquet",
+   "format": "autocan",
+   "source_bytes": 4940937,
+   "parquet_bytes": 634398,
+   "seconds": 0.26462406299992836,
+   "rows_read": 111270,
+   "rows_kept": 111270,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 111270,
+    "first_ts": 1698500360.994991,
+    "last_ts": 1698500979.23957,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 420483,
+   "megabytes_per_second": 18.7
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_A/Spoofing_280.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_A/Spoofing_280.parquet",
+   "format": "autocan",
+   "source_bytes": 4930305,
+   "parquet_bytes": 610820,
+   "seconds": 0.2652562040000248,
+   "rows_read": 111270,
+   "rows_kept": 111270,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 111270,
+    "first_ts": 1698500360.994991,
+    "last_ts": 1698500979.23957,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 419481,
+   "megabytes_per_second": 18.6
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_B/DoS_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_B/DoS_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 1730344,
+   "parquet_bytes": 233426,
+   "seconds": 0.14578748399981123,
+   "rows_read": 39835,
+   "rows_kept": 39835,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 39835,
+    "first_ts": 1709970799.77174,
+    "last_ts": 1709971021.098794,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 273240,
+   "megabytes_per_second": 11.9
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_B/Fuzzy_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_B/Fuzzy_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 1774765,
+   "parquet_bytes": 249076,
+   "seconds": 0.1433508109998911,
+   "rows_read": 39835,
+   "rows_kept": 39835,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 39835,
+    "first_ts": 1709970799.77174,
+    "last_ts": 1709971021.098794,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 277885,
+   "megabytes_per_second": 12.4
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_B/Normal.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_B/Normal.parquet",
+   "format": "autocan",
+   "source_bytes": 1764774,
+   "parquet_bytes": 221135,
+   "seconds": 0.08760434999999234,
+   "rows_read": 39835,
+   "rows_kept": 39835,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 39835,
+    "first_ts": 1709970799.77174,
+    "last_ts": 1709971021.098794,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 454715,
+   "megabytes_per_second": 20.1
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_B/Replay_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_B/Replay_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 1764774,
+   "parquet_bytes": 226134,
+   "seconds": 0.12160377099985453,
+   "rows_read": 39835,
+   "rows_kept": 39835,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 39835,
+    "first_ts": 1709970799.77174,
+    "last_ts": 1709971021.098794,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 327580,
+   "megabytes_per_second": 14.5
+  },
+  {
+   "source": "/tmp/repro/datasets/AutoCAN/Tata/Vehicle_B/Spoofing_Attack.csv",
+   "output": "/tmp/repro/work/parquet/AutoCAN/Tata/Vehicle_B/Spoofing_Attack.parquet",
+   "format": "autocan",
+   "source_bytes": 1765842,
+   "parquet_bytes": 230413,
+   "seconds": 0.08983725400003095,
+   "rows_read": 39835,
+   "rows_kept": 39835,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 39835,
+    "first_ts": 1709970799.77174,
+    "last_ts": 1709971021.098794,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 443413,
+   "megabytes_per_second": 19.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/1st_press_accept_carwings.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/1st_press_accept_carwings.parquet",
+   "format": "crtd",
+   "source_bytes": 196582,
+   "parquet_bytes": 22355,
+   "seconds": 0.0667335399998592,
+   "rows_read": 4098,
+   "rows_kept": 4098,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 4098,
+    "first_ts": 1754500244.107998,
+    "last_ts": 1754500248.701364,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 61408,
+   "megabytes_per_second": 2.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/1st_press_to_2nd_press.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/1st_press_to_2nd_press.parquet",
+   "format": "crtd",
+   "source_bytes": 2215905,
+   "parquet_bytes": 273468,
+   "seconds": 0.16287572800001726,
+   "rows_read": 45596,
+   "rows_kept": 45596,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 45596,
+    "first_ts": 1754500272.183754,
+    "last_ts": 1754500292.949061,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 279943,
+   "megabytes_per_second": 13.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/2nd_press_to_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/2nd_press_to_off.parquet",
+   "format": "crtd",
+   "source_bytes": 3280874,
+   "parquet_bytes": 358913,
+   "seconds": 0.21149137199995494,
+   "rows_read": 67870,
+   "rows_kept": 67870,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 67870,
+    "first_ts": 1754500326.885728,
+    "last_ts": 1754500391.69875,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 320911,
+   "megabytes_per_second": 15.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/AC_10min_while_driving.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/AC_10min_while_driving.parquet",
+   "format": "crtd",
+   "source_bytes": 5607402,
+   "parquet_bytes": 910902,
+   "seconds": 0.35768885500010583,
+   "rows_read": 115316,
+   "rows_kept": 115316,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 115316,
+    "first_ts": 1754597330.117192,
+    "last_ts": 1754597379.423176,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 322392,
+   "megabytes_per_second": 15.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/acc_parking_brake_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/acc_parking_brake_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 737258,
+   "parquet_bytes": 91428,
+   "seconds": 0.05114823799999613,
+   "rows_read": 15160,
+   "rows_kept": 15160,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 15160,
+    "first_ts": 1754504871.894929,
+    "last_ts": 1754504878.376217,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 296393,
+   "megabytes_per_second": 14.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/alarm_from_fob_w_cancel.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/alarm_from_fob_w_cancel.parquet",
+   "format": "crtd",
+   "source_bytes": 643028,
+   "parquet_bytes": 68597,
+   "seconds": 0.045267147000004115,
+   "rows_read": 13408,
+   "rows_kept": 13408,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 13408,
+    "first_ts": 1754584899.238782,
+    "last_ts": 1754584914.352909,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 296197,
+   "megabytes_per_second": 14.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/alarm_lf_door_with_cancel.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/alarm_lf_door_with_cancel.parquet",
+   "format": "crtd",
+   "source_bytes": 2863106,
+   "parquet_bytes": 372328,
+   "seconds": 0.198744533000081,
+   "rows_read": 59692,
+   "rows_kept": 59692,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 59692,
+    "first_ts": 1754585161.697837,
+    "last_ts": 1754585228.624699,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 300345,
+   "megabytes_per_second": 14.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/b_mode_0_to_31_to_0_light_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/b_mode_0_to_31_to_0_light_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 6082540,
+   "parquet_bytes": 992794,
+   "seconds": 0.34314993800012417,
+   "rows_read": 125082,
+   "rows_kept": 125082,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 125082,
+    "first_ts": 1754512727.730613,
+    "last_ts": 1754512781.230276,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 364511,
+   "megabytes_per_second": 17.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/b_mode_no_accel_brake_to_stop.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/b_mode_no_accel_brake_to_stop.parquet",
+   "format": "crtd",
+   "source_bytes": 1380331,
+   "parquet_bytes": 209537,
+   "seconds": 0.0846915849999732,
+   "rows_read": 28386,
+   "rows_kept": 28386,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 28386,
+    "first_ts": 1754511865.927919,
+    "last_ts": 1754511878.077348,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 335169,
+   "megabytes_per_second": 16.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/charge_timed_start.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/charge_timed_start.parquet",
+   "format": "crtd",
+   "source_bytes": 1376226,
+   "parquet_bytes": 151880,
+   "seconds": 0.07868409299999257,
+   "rows_read": 27884,
+   "rows_kept": 27884,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 27884,
+    "first_ts": 1754525344.027713,
+    "last_ts": 1754525394.029196,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [
+     {
+      "after_ts": 1754525363.86694,
+      "seconds": 17.75617003440857
+     }
+    ],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 354379,
+   "megabytes_per_second": 17.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/charge_timer1_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/charge_timer1_off.parquet",
+   "format": "crtd",
+   "source_bytes": 1196024,
+   "parquet_bytes": 148342,
+   "seconds": 0.07326447499985989,
+   "rows_read": 24595,
+   "rows_kept": 24595,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 24595,
+    "first_ts": 1754525258.701974,
+    "last_ts": 1754525269.18801,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 335702,
+   "megabytes_per_second": 16.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/chargee_timer1_on_18:10_to_3_00.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/chargee_timer1_on_18:10_to_3_00.parquet",
+   "format": "crtd",
+   "source_bytes": 1495018,
+   "parquet_bytes": 183392,
+   "seconds": 0.08848970500002906,
+   "rows_read": 30744,
+   "rows_kept": 30744,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 30744,
+    "first_ts": 1754525275.931291,
+    "last_ts": 1754525289.048697,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 347430,
+   "megabytes_per_second": 16.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/cli_hvac_pre_2hr_wakeup.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/cli_hvac_pre_2hr_wakeup.parquet",
+   "format": "crtd",
+   "source_bytes": 286691,
+   "parquet_bytes": 28046,
+   "seconds": 0.026420286999837117,
+   "rows_read": 5569,
+   "rows_kept": 5569,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 5569,
+    "first_ts": 1754600382.137769,
+    "last_ts": 1754600390.138746,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 210785,
+   "megabytes_per_second": 10.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/cli_hvac_timed_precool.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/cli_hvac_timed_precool.parquet",
+   "format": "crtd",
+   "source_bytes": 602082,
+   "parquet_bytes": 62624,
+   "seconds": 0.04195029899983638,
+   "rows_read": 11696,
+   "rows_kept": 11696,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11696,
+    "first_ts": 1754605182.142372,
+    "last_ts": 1754605490.912969,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [
+     {
+      "after_ts": 1754605190.403035,
+      "seconds": 291.73948407173157
+     }
+    ],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 278806,
+   "megabytes_per_second": 14.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/cli_timer1_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/cli_timer1_off.parquet",
+   "format": "crtd",
+   "source_bytes": 593908,
+   "parquet_bytes": 76611,
+   "seconds": 0.039823610999974335,
+   "rows_read": 12213,
+   "rows_kept": 12213,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12213,
+    "first_ts": 1754525051.434481,
+    "last_ts": 1754525056.638824,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 306677,
+   "megabytes_per_second": 14.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/cli_timer_pre_2hr_setup.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/cli_timer_pre_2hr_setup.parquet",
+   "format": "crtd",
+   "source_bytes": 892924,
+   "parquet_bytes": 88539,
+   "seconds": 0.054753184999981386,
+   "rows_read": 17346,
+   "rows_kept": 17346,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 17346,
+    "first_ts": 1754517581.878246,
+    "last_ts": 1754522690.702386,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [
+     {
+      "after_ts": 1754517590.138966,
+      "seconds": 4791.7418529987335
+     },
+     {
+      "after_ts": 1754522390.141468,
+      "seconds": 291.7393000125885
+     }
+    ],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 316803,
+   "megabytes_per_second": 16.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/connect_12v.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/connect_12v.parquet",
+   "format": "crtd",
+   "source_bytes": 589802,
+   "parquet_bytes": 62382,
+   "seconds": 0.03906944100003784,
+   "rows_read": 12295,
+   "rows_kept": 12295,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12295,
+    "first_ts": 1754496967.987421,
+    "last_ts": 1754496982.711222,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 314696,
+   "megabytes_per_second": 15.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/d_mode_0_to_32_to_0_light_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/d_mode_0_to_32_to_0_light_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 5103615,
+   "parquet_bytes": 845838,
+   "seconds": 0.2981549339999674,
+   "rows_read": 104951,
+   "rows_kept": 104951,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 104951,
+    "first_ts": 1754512587.931626,
+    "last_ts": 1754512632.819133,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 352002,
+   "megabytes_per_second": 17.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/d_mode_30_to_0_light_light_then_heavy_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/d_mode_30_to_0_light_light_then_heavy_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 5238754,
+   "parquet_bytes": 844704,
+   "seconds": 0.4166300830002001,
+   "rows_read": 107730,
+   "rows_kept": 107730,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 107730,
+    "first_ts": 1754513020.637399,
+    "last_ts": 1754513066.71655,
+    "out_of_order": 4,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 258575,
+   "megabytes_per_second": 12.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/d_mode_40_cruise_set_coast.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/d_mode_40_cruise_set_coast.parquet",
+   "format": "crtd",
+   "source_bytes": 1052670,
+   "parquet_bytes": 164604,
+   "seconds": 0.09476465300008385,
+   "rows_read": 21647,
+   "rows_kept": 21647,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 21647,
+    "first_ts": 1754513557.002721,
+    "last_ts": 1754513566.255609,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 228429,
+   "megabytes_per_second": 11.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/d_mode_left_turn_20.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/d_mode_left_turn_20.parquet",
+   "format": "crtd",
+   "source_bytes": 1449957,
+   "parquet_bytes": 230946,
+   "seconds": 0.09689535000006799,
+   "rows_read": 29816,
+   "rows_kept": 29816,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 29816,
+    "first_ts": 1754513896.984603,
+    "last_ts": 1754513909.736441,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 307713,
+   "megabytes_per_second": 15.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/d_mode_right_turn_25.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/d_mode_right_turn_25.parquet",
+   "format": "crtd",
+   "source_bytes": 733158,
+   "parquet_bytes": 127107,
+   "seconds": 0.05376993599998059,
+   "rows_read": 15077,
+   "rows_kept": 15077,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 15077,
+    "first_ts": 1754514034.876164,
+    "last_ts": 1754514041.325588,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 280398,
+   "megabytes_per_second": 13.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/d_no_eco_cruise_40_set_coast_res_accel_cancel.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/d_no_eco_cruise_40_set_coast_res_accel_cancel.parquet",
+   "format": "crtd",
+   "source_bytes": 2871282,
+   "parquet_bytes": 489283,
+   "seconds": 0.1846588429998519,
+   "rows_read": 59045,
+   "rows_kept": 59045,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 59045,
+    "first_ts": 1754513733.892866,
+    "last_ts": 1754513759.144904,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 319752,
+   "megabytes_per_second": 15.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/drive_mode_no_accel_brake_to_stop.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/drive_mode_no_accel_brake_to_stop.parquet",
+   "format": "crtd",
+   "source_bytes": 1568765,
+   "parquet_bytes": 237480,
+   "seconds": 0.10343431799992686,
+   "rows_read": 32260,
+   "rows_kept": 32260,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 32260,
+    "first_ts": 1754511681.978575,
+    "last_ts": 1754511695.777842,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 311889,
+   "megabytes_per_second": 15.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/fob_lock.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/fob_lock.parquet",
+   "format": "crtd",
+   "source_bytes": 249848,
+   "parquet_bytes": 28866,
+   "seconds": 0.024547137999888946,
+   "rows_read": 5209,
+   "rows_kept": 5209,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 5209,
+    "first_ts": 1754503060.313823,
+    "last_ts": 1754503066.154981,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 212204,
+   "megabytes_per_second": 10.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/fob_release_charge_door.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/fob_release_charge_door.parquet",
+   "format": "crtd",
+   "source_bytes": 212968,
+   "parquet_bytes": 24162,
+   "seconds": 0.023839670000143087,
+   "rows_read": 4443,
+   "rows_kept": 4443,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 4443,
+    "first_ts": 1754503385.071196,
+    "last_ts": 1754503390.126109,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 186370,
+   "megabytes_per_second": 8.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/fob_unlock_1press_wait_autoreloack.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/fob_unlock_1press_wait_autoreloack.parquet",
+   "format": "crtd",
+   "source_bytes": 3035134,
+   "parquet_bytes": 383619,
+   "seconds": 0.18622403199992732,
+   "rows_read": 63279,
+   "rows_kept": 63279,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 63279,
+    "first_ts": 1754502827.539824,
+    "last_ts": 1754502898.578012,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 339800,
+   "megabytes_per_second": 16.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/fob_unlock_2press.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/fob_unlock_2press.parquet",
+   "format": "crtd",
+   "source_bytes": 221184,
+   "parquet_bytes": 24825,
+   "seconds": 0.023287635000087903,
+   "rows_read": 4613,
+   "rows_kept": 4613,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 4613,
+    "first_ts": 1754503027.096694,
+    "last_ts": 1754503032.33337,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 198088,
+   "megabytes_per_second": 9.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_attempt_time_sync_with_fail.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_attempt_time_sync_with_fail.parquet",
+   "format": "crtd",
+   "source_bytes": 1609720,
+   "parquet_bytes": 199218,
+   "seconds": 0.10243102000004001,
+   "rows_read": 33102,
+   "rows_kept": 33102,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 33102,
+    "first_ts": 1754514939.181389,
+    "last_ts": 1754514953.305428,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 323164,
+   "megabytes_per_second": 15.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_auto_interior_illum_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_auto_interior_illum_off.parquet",
+   "format": "crtd",
+   "source_bytes": 1941491,
+   "parquet_bytes": 240295,
+   "seconds": 0.11321681999993416,
+   "rows_read": 39922,
+   "rows_kept": 39922,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 39922,
+    "first_ts": 1754608193.85355,
+    "last_ts": 1754608210.917076,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 352615,
+   "megabytes_per_second": 17.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_chg_timer_priority.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_chg_timer_priority.parquet",
+   "format": "crtd",
+   "source_bytes": 1449952,
+   "parquet_bytes": 180906,
+   "seconds": 0.08656780199999048,
+   "rows_read": 29817,
+   "rows_kept": 29817,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 29817,
+    "first_ts": 1754608012.071934,
+    "last_ts": 1754608024.813303,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 344435,
+   "megabytes_per_second": 16.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_cli_timer_priority.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_cli_timer_priority.parquet",
+   "format": "crtd",
+   "source_bytes": 2531318,
+   "parquet_bytes": 317072,
+   "seconds": 0.14977454299992132,
+   "rows_read": 52054,
+   "rows_kept": 52054,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 52054,
+    "first_ts": 1754607964.358017,
+    "last_ts": 1754607986.607725,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 347549,
+   "megabytes_per_second": 16.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_defaults.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_defaults.parquet",
+   "format": "crtd",
+   "source_bytes": 1056757,
+   "parquet_bytes": 130969,
+   "seconds": 0.07279206299995167,
+   "rows_read": 21729,
+   "rows_kept": 21729,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 21729,
+    "first_ts": 1754608473.978105,
+    "last_ts": 1754608483.2588,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 298508,
+   "megabytes_per_second": 14.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_intelligent_key_lock_control_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_intelligent_key_lock_control_off.parquet",
+   "format": "crtd",
+   "source_bytes": 479201,
+   "parquet_bytes": 61278,
+   "seconds": 0.036000399999920774,
+   "rows_read": 9853,
+   "rows_kept": 9853,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 9853,
+    "first_ts": 1754608446.131809,
+    "last_ts": 1754608450.343311,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 273691,
+   "megabytes_per_second": 13.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_light_off_delay_0_to_180sec.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_light_off_delay_0_to_180sec.parquet",
+   "format": "crtd",
+   "source_bytes": 864243,
+   "parquet_bytes": 109611,
+   "seconds": 0.05742934199997762,
+   "rows_read": 17765,
+   "rows_kept": 17765,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 17765,
+    "first_ts": 1754608364.71173,
+    "last_ts": 1754608372.263728,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 309337,
+   "megabytes_per_second": 15.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_light_sens_min_to_max.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_light_sens_min_to_max.parquet",
+   "format": "crtd",
+   "source_bytes": 782309,
+   "parquet_bytes": 95333,
+   "seconds": 0.0505649330000324,
+   "rows_read": 16084,
+   "rows_kept": 16084,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 16084,
+    "first_ts": 1754608241.807024,
+    "last_ts": 1754608248.666906,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 318086,
+   "megabytes_per_second": 15.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_sel_door_unlock_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_sel_door_unlock_off.parquet",
+   "format": "crtd",
+   "source_bytes": 733168,
+   "parquet_bytes": 89909,
+   "seconds": 0.049867953000102716,
+   "rows_read": 15075,
+   "rows_kept": 15075,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 15075,
+    "first_ts": 1754608402.834839,
+    "last_ts": 1754608409.270151,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 302298,
+   "megabytes_per_second": 14.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_speed_sensing_wiper.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_speed_sensing_wiper.parquet",
+   "format": "crtd",
+   "source_bytes": 622577,
+   "parquet_bytes": 81465,
+   "seconds": 0.04360950199998115,
+   "rows_read": 12802,
+   "rows_kept": 12802,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12802,
+    "first_ts": 1754608287.93616,
+    "last_ts": 1754608293.404556,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 293560,
+   "megabytes_per_second": 14.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_timer2_15_00.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_timer2_15_00.parquet",
+   "format": "crtd",
+   "source_bytes": 2404329,
+   "parquet_bytes": 292793,
+   "seconds": 0.1644100690000414,
+   "rows_read": 49442,
+   "rows_kept": 49442,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 49442,
+    "first_ts": 1754599313.40857,
+    "last_ts": 1754599334.524382,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 300724,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_set_timer_temp_75_to_72.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_set_timer_temp_75_to_72.parquet",
+   "format": "crtd",
+   "source_bytes": 851931,
+   "parquet_bytes": 107184,
+   "seconds": 0.056851745000130904,
+   "rows_read": 17519,
+   "rows_kept": 17519,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 17519,
+    "first_ts": 1754598729.093907,
+    "last_ts": 1754598736.585348,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 308152,
+   "megabytes_per_second": 15.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_phone_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_phone_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 298967,
+   "parquet_bytes": 38217,
+   "seconds": 0.024880963999976302,
+   "rows_read": 6148,
+   "rows_kept": 6148,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6148,
+    "first_ts": 1754510256.96741,
+    "last_ts": 1754510259.601038,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 247097,
+   "megabytes_per_second": 12.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_range_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_range_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 303069,
+   "parquet_bytes": 37740,
+   "seconds": 0.02754421400004503,
+   "rows_read": 6233,
+   "rows_kept": 6233,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6233,
+    "first_ts": 1754509477.73129,
+    "last_ts": 1754509480.394657,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 226291,
+   "megabytes_per_second": 11.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_srcdn_2x.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_srcdn_2x.parquet",
+   "format": "crtd",
+   "source_bytes": 294906,
+   "parquet_bytes": 37768,
+   "seconds": 0.04797767700006261,
+   "rows_read": 6065,
+   "rows_kept": 6065,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6065,
+    "first_ts": 1754510208.50987,
+    "last_ts": 1754510211.10475,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 126413,
+   "megabytes_per_second": 6.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_srcup_2x.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_srcup_2x.parquet",
+   "format": "crtd",
+   "source_bytes": 335844,
+   "parquet_bytes": 42967,
+   "seconds": 0.028308012999787024,
+   "rows_read": 6905,
+   "rows_kept": 6905,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6905,
+    "first_ts": 1754509908.000524,
+    "last_ts": 1754509910.952849,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 243924,
+   "megabytes_per_second": 11.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_voice_recognition_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_voice_recognition_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 372696,
+   "parquet_bytes": 47217,
+   "seconds": 0.028501961000074516,
+   "rows_read": 7664,
+   "rows_kept": 7664,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7664,
+    "first_ts": 1754509528.243483,
+    "last_ts": 1754509531.519282,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 268894,
+   "megabytes_per_second": 13.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_voir_cancel_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_voir_cancel_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 380906,
+   "parquet_bytes": 48025,
+   "seconds": 0.02911293200008913,
+   "rows_read": 7834,
+   "rows_kept": 7834,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7834,
+    "first_ts": 1754509559.780132,
+    "last_ts": 1754509563.125544,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 269090,
+   "megabytes_per_second": 13.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_voldn_then_hold.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_voldn_then_hold.parquet",
+   "format": "crtd",
+   "source_bytes": 581614,
+   "parquet_bytes": 73157,
+   "seconds": 0.039955756000154,
+   "rows_read": 11961,
+   "rows_kept": 11961,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11961,
+    "first_ts": 1754509829.067841,
+    "last_ts": 1754509834.181608,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 299356,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/infotainment_sw_volup_2x_then_hold.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/infotainment_sw_volup_2x_then_hold.parquet",
+   "format": "crtd",
+   "source_bytes": 557017,
+   "parquet_bytes": 66476,
+   "seconds": 0.039926946999912616,
+   "rows_read": 11454,
+   "rows_kept": 11454,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11454,
+    "first_ts": 1754509810.974768,
+    "last_ts": 1754509815.874164,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 286874,
+   "megabytes_per_second": 14.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/kessy_relock_after_no_entry.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/kessy_relock_after_no_entry.parquet",
+   "format": "crtd",
+   "source_bytes": 716775,
+   "parquet_bytes": 74550,
+   "seconds": 0.04633656600003633,
+   "rows_read": 14942,
+   "rows_kept": 14942,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14942,
+    "first_ts": 1754508561.5316,
+    "last_ts": 1754508578.350416,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 322467,
+   "megabytes_per_second": 15.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/kessy_unlock_lf_dorr.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/kessy_unlock_lf_dorr.parquet",
+   "format": "crtd",
+   "source_bytes": 217054,
+   "parquet_bytes": 24435,
+   "seconds": 0.020290717000079894,
+   "rows_read": 4527,
+   "rows_kept": 4527,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 4527,
+    "first_ts": 1754505547.313711,
+    "last_ts": 1754505552.460712,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 223107,
+   "megabytes_per_second": 10.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/kessy_unlock_rf_dorr.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/kessy_unlock_rf_dorr.parquet",
+   "format": "crtd",
+   "source_bytes": 626688,
+   "parquet_bytes": 66861,
+   "seconds": 0.042979618000117625,
+   "rows_read": 13067,
+   "rows_kept": 13067,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 13067,
+    "first_ts": 1754507450.039539,
+    "last_ts": 1754507464.764317,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 304028,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/kessy_unlock_trunk.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/kessy_unlock_trunk.parquet",
+   "format": "crtd",
+   "source_bytes": 708604,
+   "parquet_bytes": 74520,
+   "seconds": 0.04506854600003862,
+   "rows_read": 14775,
+   "rows_kept": 14775,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14775,
+    "first_ts": 1754507499.584334,
+    "last_ts": 1754507516.224355,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 327834,
+   "megabytes_per_second": 15.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/l1_charge_start.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/l1_charge_start.parquet",
+   "format": "crtd",
+   "source_bytes": 987110,
+   "parquet_bytes": 111983,
+   "seconds": 0.05615391199989972,
+   "rows_read": 19321,
+   "rows_kept": 19321,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 19321,
+    "first_ts": 1754514547.982936,
+    "last_ts": 1754514570.892897,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 344072,
+   "megabytes_per_second": 17.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/l1_charge_stop.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/l1_charge_stop.parquet",
+   "format": "crtd",
+   "source_bytes": 380902,
+   "parquet_bytes": 40340,
+   "seconds": 0.0272595450001063,
+   "rows_read": 7398,
+   "rows_kept": 7398,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7398,
+    "first_ts": 1754514586.571789,
+    "last_ts": 1754514596.971257,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 271391,
+   "megabytes_per_second": 14.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/meter_brighness_btn_min_to_max.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/meter_brighness_btn_min_to_max.parquet",
+   "format": "crtd",
+   "source_bytes": 684030,
+   "parquet_bytes": 84749,
+   "seconds": 0.044176115000027494,
+   "rows_read": 14066,
+   "rows_kept": 14066,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14066,
+    "first_ts": 1754512028.454267,
+    "last_ts": 1754512034.474351,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 318407,
+   "megabytes_per_second": 15.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_brake_press_release.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_brake_press_release.parquet",
+   "format": "crtd",
+   "source_bytes": 532472,
+   "parquet_bytes": 56613,
+   "seconds": 0.036465930000076696,
+   "rows_read": 11101,
+   "rows_kept": 11101,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11101,
+    "first_ts": 1754500499.832756,
+    "last_ts": 1754500512.442692,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 304421,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_charge_port_open_button.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_charge_port_open_button.parquet",
+   "format": "crtd",
+   "source_bytes": 61434,
+   "parquet_bytes": 9252,
+   "seconds": 0.012873496999873169,
+   "rows_read": 1283,
+   "rows_kept": 1283,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 1283,
+    "first_ts": 1754503887.149679,
+    "last_ts": 1754503888.720892,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 99662,
+   "megabytes_per_second": 4.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_charge_timer_off_button.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_charge_timer_off_button.parquet",
+   "format": "crtd",
+   "source_bytes": 286710,
+   "parquet_bytes": 28435,
+   "seconds": 0.023363577000054647,
+   "rows_read": 5570,
+   "rows_kept": 5570,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 5570,
+    "first_ts": 1754504085.379467,
+    "last_ts": 1754504093.430098,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 238405,
+   "megabytes_per_second": 12.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_flash_brights.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_flash_brights.parquet",
+   "format": "crtd",
+   "source_bytes": 77823,
+   "parquet_bytes": 10509,
+   "seconds": 0.012368851999781327,
+   "rows_read": 1625,
+   "rows_kept": 1625,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 1625,
+    "first_ts": 1754503725.386065,
+    "last_ts": 1754503727.273612,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 131378,
+   "megabytes_per_second": 6.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_hazard_on_then_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_hazard_on_then_off.parquet",
+   "format": "crtd",
+   "source_bytes": 704501,
+   "parquet_bytes": 73826,
+   "seconds": 0.04762359699998342,
+   "rows_read": 14689,
+   "rows_kept": 14689,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14689,
+    "first_ts": 1754583247.42749,
+    "last_ts": 1754583263.964961,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 308440,
+   "megabytes_per_second": 14.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_headlights_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_headlights_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 135151,
+   "parquet_bytes": 17437,
+   "seconds": 0.015416703000028065,
+   "rows_read": 2820,
+   "rows_kept": 2820,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 2820,
+    "first_ts": 1754503807.53483,
+    "last_ts": 1754503810.766177,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 182918,
+   "megabytes_per_second": 8.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_press_brake_pedal.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_press_brake_pedal.parquet",
+   "format": "crtd",
+   "source_bytes": 561140,
+   "parquet_bytes": 59976,
+   "seconds": 0.03878881499986164,
+   "rows_read": 11701,
+   "rows_kept": 11701,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11701,
+    "first_ts": 1754583678.087263,
+    "last_ts": 1754583691.275932,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 301659,
+   "megabytes_per_second": 14.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_running_lights_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_running_lights_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 143332,
+   "parquet_bytes": 17600,
+   "seconds": 0.016319267999961085,
+   "rows_read": 2991,
+   "rows_kept": 2991,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 2991,
+    "first_ts": 1754503757.690532,
+    "last_ts": 1754503761.121408,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 183280,
+   "megabytes_per_second": 8.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_to_brake_to_ready.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_to_brake_to_ready.parquet",
+   "format": "crtd",
+   "source_bytes": 1789930,
+   "parquet_bytes": 236050,
+   "seconds": 0.11453571400011242,
+   "rows_read": 36828,
+   "rows_kept": 36828,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 36828,
+    "first_ts": 1754500762.910534,
+    "last_ts": 1754500779.633677,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 321542,
+   "megabytes_per_second": 15.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_to_on_1st_press.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_to_on_1st_press.parquet",
+   "format": "crtd",
+   "source_bytes": 1327076,
+   "parquet_bytes": 140950,
+   "seconds": 0.08964678999996067,
+   "rows_read": 27670,
+   "rows_kept": 27670,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 27670,
+    "first_ts": 1754500185.053929,
+    "last_ts": 1754500216.15095,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 308656,
+   "megabytes_per_second": 14.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_unlocked_open_close_hahatch.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_unlocked_open_close_hahatch.parquet",
+   "format": "crtd",
+   "source_bytes": 520179,
+   "parquet_bytes": 55014,
+   "seconds": 0.03787479899983737,
+   "rows_read": 10847,
+   "rows_kept": 10847,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10847,
+    "first_ts": 1754504655.726593,
+    "last_ts": 1754504667.957187,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 286391,
+   "megabytes_per_second": 13.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_unlocked_open_close_lf_door.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_unlocked_open_close_lf_door.parquet",
+   "format": "crtd",
+   "source_bytes": 634872,
+   "parquet_bytes": 67734,
+   "seconds": 0.042594077000103425,
+   "rows_read": 13238,
+   "rows_kept": 13238,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 13238,
+    "first_ts": 1754504212.468665,
+    "last_ts": 1754504227.38571,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 310794,
+   "megabytes_per_second": 14.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_unlocked_open_close_lr_door.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_unlocked_open_close_lr_door.parquet",
+   "format": "crtd",
+   "source_bytes": 483305,
+   "parquet_bytes": 51418,
+   "seconds": 0.03385179299993979,
+   "rows_read": 10078,
+   "rows_kept": 10078,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10078,
+    "first_ts": 1754504596.957632,
+    "last_ts": 1754504608.328234,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 297709,
+   "megabytes_per_second": 14.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_unlocked_open_close_rf_door.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_unlocked_open_close_rf_door.parquet",
+   "format": "crtd",
+   "source_bytes": 602101,
+   "parquet_bytes": 64318,
+   "seconds": 0.04002687299998797,
+   "rows_read": 12555,
+   "rows_kept": 12555,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12555,
+    "first_ts": 1754504346.747806,
+    "last_ts": 1754504360.899764,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 313664,
+   "megabytes_per_second": 15.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/off_unlocked_open_close_rr_door.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/off_unlocked_open_close_rr_door.parquet",
+   "format": "crtd",
+   "source_bytes": 593917,
+   "parquet_bytes": 63397,
+   "seconds": 0.040786928999978045,
+   "rows_read": 12384,
+   "rows_kept": 12384,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12384,
+    "first_ts": 1754504547.402822,
+    "last_ts": 1754504561.361551,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 303627,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_cruise_cancel_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_cruise_cancel_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 245747,
+   "parquet_bytes": 32447,
+   "seconds": 0.02104213100005836,
+   "rows_read": 5053,
+   "rows_kept": 5053,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 5053,
+    "first_ts": 1754513368.877994,
+    "last_ts": 1754513371.035767,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 240137,
+   "megabytes_per_second": 11.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_cruise_on_then_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_cruise_on_then_off.parquet",
+   "format": "crtd",
+   "source_bytes": 491510,
+   "parquet_bytes": 61554,
+   "seconds": 0.04583217899994452,
+   "rows_read": 10108,
+   "rows_kept": 10108,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10108,
+    "first_ts": 1754513204.925187,
+    "last_ts": 1754513209.249393,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 220544,
+   "megabytes_per_second": 10.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_cruise_res_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_cruise_res_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 266209,
+   "parquet_bytes": 34503,
+   "seconds": 0.024614003000124285,
+   "rows_read": 5475,
+   "rows_kept": 5475,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 5475,
+    "first_ts": 1754513355.434721,
+    "last_ts": 1754513357.777587,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 222434,
+   "megabytes_per_second": 10.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_cruise_set_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_cruise_set_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 188389,
+   "parquet_bytes": 25424,
+   "seconds": 0.019343519999893033,
+   "rows_read": 3873,
+   "rows_kept": 3873,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 3873,
+    "first_ts": 1754513343.36323,
+    "last_ts": 1754513345.016697,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 200222,
+   "megabytes_per_second": 9.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_dcdc_14_35_to_13_05v.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_dcdc_14_35_to_13_05v.parquet",
+   "format": "crtd",
+   "source_bytes": 2494424,
+   "parquet_bytes": 310019,
+   "seconds": 0.16303591399992,
+   "rows_read": 51295,
+   "rows_kept": 51295,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 51295,
+    "first_ts": 1754583976.532151,
+    "last_ts": 1754583998.468681,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 314624,
+   "megabytes_per_second": 15.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_defrost_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_defrost_off.parquet",
+   "format": "crtd",
+   "source_bytes": 503804,
+   "parquet_bytes": 63230,
+   "seconds": 0.04419490400005088,
+   "rows_read": 10360,
+   "rows_kept": 10360,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10360,
+    "first_ts": 1754510929.911982,
+    "last_ts": 1754510934.346694,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 234416,
+   "megabytes_per_second": 11.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_off_press_defrost.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_off_press_defrost.parquet",
+   "format": "crtd",
+   "source_bytes": 2949122,
+   "parquet_bytes": 365620,
+   "seconds": 0.1715755910001917,
+   "rows_read": 60646,
+   "rows_kept": 60646,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 60646,
+    "first_ts": 1754510889.850993,
+    "last_ts": 1754510915.784353,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 353465,
+   "megabytes_per_second": 17.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_on_72F_AC_auto_then_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_on_72F_AC_auto_then_off.parquet",
+   "format": "crtd",
+   "source_bytes": 5869564,
+   "parquet_bytes": 724873,
+   "seconds": 0.4328233429998818,
+   "rows_read": 120702,
+   "rows_kept": 120702,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 120702,
+    "first_ts": 1754510364.59489,
+    "last_ts": 1754510416.22461,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 278871,
+   "megabytes_per_second": 13.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_on_72F_AC_fan_lo_to_hi.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_on_72F_AC_fan_lo_to_hi.parquet",
+   "format": "crtd",
+   "source_bytes": 2752504,
+   "parquet_bytes": 332169,
+   "seconds": 0.2427765489999274,
+   "rows_read": 56604,
+   "rows_kept": 56604,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 56604,
+    "first_ts": 1754510744.979162,
+    "last_ts": 1754510769.186811,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 233153,
+   "megabytes_per_second": 11.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_on_72F_AC_man_to_auto.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_on_72F_AC_man_to_auto.parquet",
+   "format": "crtd",
+   "source_bytes": 413670,
+   "parquet_bytes": 51364,
+   "seconds": 0.05038442800014309,
+   "rows_read": 8507,
+   "rows_kept": 8507,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 8507,
+    "first_ts": 1754510809.158094,
+    "last_ts": 1754510812.793639,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 168842,
+   "megabytes_per_second": 8.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_on_80F_heat_on_then_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_on_80F_heat_on_then_off.parquet",
+   "format": "crtd",
+   "source_bytes": 4902873,
+   "parquet_bytes": 610102,
+   "seconds": 0.3364988579999135,
+   "rows_read": 100823,
+   "rows_kept": 100823,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 100823,
+    "first_ts": 1754510581.211389,
+    "last_ts": 1754510624.334544,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 299624,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_on_80F_heat_to_72F_AC.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_on_80F_heat_to_72F_AC.parquet",
+   "format": "crtd",
+   "source_bytes": 1974229,
+   "parquet_bytes": 242901,
+   "seconds": 0.11329799000009189,
+   "rows_read": 40599,
+   "rows_kept": 40599,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 40599,
+    "first_ts": 1754510702.883387,
+    "last_ts": 1754510720.242844,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 358338,
+   "megabytes_per_second": 17.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_hvac_rear_defrost_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_hvac_rear_defrost_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 663514,
+   "parquet_bytes": 84432,
+   "seconds": 0.05138822399999299,
+   "rows_read": 13644,
+   "rows_kept": 13644,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 13644,
+    "first_ts": 1754510956.345928,
+    "last_ts": 1754510962.178257,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 265508,
+   "megabytes_per_second": 12.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_sw_left_1_turn_then_back.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_sw_left_1_turn_then_back.parquet",
+   "format": "crtd",
+   "source_bytes": 835568,
+   "parquet_bytes": 109796,
+   "seconds": 0.0525516879999941,
+   "rows_read": 17182,
+   "rows_kept": 17182,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 17182,
+    "first_ts": 1754511146.242903,
+    "last_ts": 1754511153.591455,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 326954,
+   "megabytes_per_second": 15.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/park_sw_right_1_turn_then_back.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/park_sw_right_1_turn_then_back.parquet",
+   "format": "crtd",
+   "source_bytes": 925676,
+   "parquet_bytes": 120557,
+   "seconds": 0.058225795999987895,
+   "rows_read": 19036,
+   "rows_kept": 19036,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 19036,
+    "first_ts": 1754511120.806607,
+    "last_ts": 1754511128.947771,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 326934,
+   "megabytes_per_second": 15.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready.parquet",
+   "format": "crtd",
+   "source_bytes": 3342321,
+   "parquet_bytes": 409959,
+   "seconds": 0.20252791000007164,
+   "rows_read": 68732,
+   "rows_kept": 68732,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 68732,
+    "first_ts": 1754500804.306281,
+    "last_ts": 1754500833.705572,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 339371,
+   "megabytes_per_second": 16.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_b_to_d.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_b_to_d.parquet",
+   "format": "crtd",
+   "source_bytes": 245762,
+   "parquet_bytes": 32892,
+   "seconds": 0.026186416999962603,
+   "rows_read": 5054,
+   "rows_kept": 5054,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 5054,
+    "first_ts": 1754509334.657658,
+    "last_ts": 1754509336.812532,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 193001,
+   "megabytes_per_second": 9.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_d_to_b.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_d_to_b.parquet",
+   "format": "crtd",
+   "source_bytes": 294896,
+   "parquet_bytes": 38195,
+   "seconds": 0.02462075299990829,
+   "rows_read": 6064,
+   "rows_kept": 6064,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6064,
+    "first_ts": 1754509316.892882,
+    "last_ts": 1754509319.485964,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 246296,
+   "megabytes_per_second": 12.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_d_to_n.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_d_to_n.parquet",
+   "format": "crtd",
+   "source_bytes": 298983,
+   "parquet_bytes": 39839,
+   "seconds": 0.02726442500011217,
+   "rows_read": 6149,
+   "rows_kept": 6149,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6149,
+    "first_ts": 1754509250.047517,
+    "last_ts": 1754509252.67652,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 225532,
+   "megabytes_per_second": 11.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_eco_off_on.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_eco_off_on.parquet",
+   "format": "crtd",
+   "source_bytes": 499679,
+   "parquet_bytes": 61892,
+   "seconds": 0.03568315400002575,
+   "rows_read": 10276,
+   "rows_kept": 10276,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10276,
+    "first_ts": 1754508696.247383,
+    "last_ts": 1754508700.645477,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 287979,
+   "megabytes_per_second": 14.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_n_to_d.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_n_to_d.parquet",
+   "format": "crtd",
+   "source_bytes": 307173,
+   "parquet_bytes": 41369,
+   "seconds": 0.02542237800003022,
+   "rows_read": 6317,
+   "rows_kept": 6317,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6317,
+    "first_ts": 1754509232.765833,
+    "last_ts": 1754509235.465614,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 248482,
+   "megabytes_per_second": 12.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_n_to_d_no_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_n_to_d_no_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 311267,
+   "parquet_bytes": 39200,
+   "seconds": 0.024629521999941062,
+   "rows_read": 6400,
+   "rows_kept": 6400,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6400,
+    "first_ts": 1754509120.840727,
+    "last_ts": 1754509123.577807,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 259851,
+   "megabytes_per_second": 12.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_n_to_p.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_n_to_p.parquet",
+   "format": "crtd",
+   "source_bytes": 385003,
+   "parquet_bytes": 48689,
+   "seconds": 0.028943886000206476,
+   "rows_read": 7917,
+   "rows_kept": 7917,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7917,
+    "first_ts": 1754509044.260079,
+    "last_ts": 1754509047.64346,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 273529,
+   "megabytes_per_second": 13.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_n_to_p_no_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_n_to_p_no_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 344043,
+   "parquet_bytes": 44335,
+   "seconds": 0.029032803000063723,
+   "rows_read": 7076,
+   "rows_kept": 7076,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7076,
+    "first_ts": 1754509079.922127,
+    "last_ts": 1754509082.950303,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 243724,
+   "megabytes_per_second": 11.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_n_to_r.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_n_to_r.parquet",
+   "format": "crtd",
+   "source_bytes": 364512,
+   "parquet_bytes": 49341,
+   "seconds": 0.027116892000094595,
+   "rows_read": 7496,
+   "rows_kept": 7496,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7496,
+    "first_ts": 1754509147.495655,
+    "last_ts": 1754509150.698965,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 276433,
+   "megabytes_per_second": 13.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_n_to_r_no_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_n_to_r_no_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 344024,
+   "parquet_bytes": 41845,
+   "seconds": 0.028284999000106836,
+   "rows_read": 7075,
+   "rows_kept": 7075,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7075,
+    "first_ts": 1754509105.663216,
+    "last_ts": 1754509108.685149,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 250133,
+   "megabytes_per_second": 12.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_p_to_n.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_p_to_n.parquet",
+   "format": "crtd",
+   "source_bytes": 585713,
+   "parquet_bytes": 77272,
+   "seconds": 0.04208156300001065,
+   "rows_read": 12046,
+   "rows_kept": 12046,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12046,
+    "first_ts": 1754509013.588002,
+    "last_ts": 1754509018.742107,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 286254,
+   "megabytes_per_second": 13.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_r_to_p.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_r_to_p.parquet",
+   "format": "crtd",
+   "source_bytes": 360432,
+   "parquet_bytes": 47047,
+   "seconds": 0.02964613799986182,
+   "rows_read": 7412,
+   "rows_kept": 7412,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 7412,
+    "first_ts": 1754509184.928327,
+    "last_ts": 1754509188.098882,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 250016,
+   "megabytes_per_second": 12.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/ready_to_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/ready_to_off.parquet",
+   "format": "crtd",
+   "source_bytes": 3432400,
+   "parquet_bytes": 395526,
+   "seconds": 0.23481163599990396,
+   "rows_read": 70887,
+   "rows_kept": 70887,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 70887,
+    "first_ts": 1754500863.794778,
+    "last_ts": 1754500928.175451,
+    "out_of_order": 4,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 301889,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/rev_accel_light_then_heavy_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/rev_accel_light_then_heavy_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 1236973,
+   "parquet_bytes": 204774,
+   "seconds": 0.0927000130000124,
+   "rows_read": 25437,
+   "rows_kept": 25437,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 25437,
+    "first_ts": 1754514205.927532,
+    "last_ts": 1754514216.80647,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 274401,
+   "megabytes_per_second": 13.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/reverse_no_accel_brake_to_stop.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/reverse_no_accel_brake_to_stop.parquet",
+   "format": "crtd",
+   "source_bytes": 1216512,
+   "parquet_bytes": 186642,
+   "seconds": 0.10914786900002582,
+   "rows_read": 25016,
+   "rows_kept": 25016,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 25016,
+    "first_ts": 1754511611.615626,
+    "last_ts": 1754511622.314133,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 229194,
+   "megabytes_per_second": 11.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/save_cli_timer_15_50_wed.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/save_cli_timer_15_50_wed.parquet",
+   "format": "crtd",
+   "source_bytes": 1294334,
+   "parquet_bytes": 158121,
+   "seconds": 0.14134546600007525,
+   "rows_read": 26617,
+   "rows_kept": 26617,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 26617,
+    "first_ts": 1754516574.94401,
+    "last_ts": 1754516586.30116,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 188312,
+   "megabytes_per_second": 9.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/save_cli_timer_18_00_wed.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/save_cli_timer_18_00_wed.parquet",
+   "format": "crtd",
+   "source_bytes": 1306623,
+   "parquet_bytes": 160039,
+   "seconds": 0.08656445499991605,
+   "rows_read": 26870,
+   "rows_kept": 26870,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 26870,
+    "first_ts": 1754517138.669338,
+    "last_ts": 1754517150.142289,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 310405,
+   "megabytes_per_second": 15.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/timed_charge_end.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/timed_charge_end.parquet",
+   "format": "crtd",
+   "source_bytes": 1773523,
+   "parquet_bytes": 200160,
+   "seconds": 0.10811442299996088,
+   "rows_read": 34446,
+   "rows_kept": 34446,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 34446,
+    "first_ts": 1754557140.748307,
+    "last_ts": 1754557187.242395,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 318607,
+   "megabytes_per_second": 16.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2015_leaf_candumps/timed_charging_in_process.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2015_leaf_candumps/timed_charging_in_process.parquet",
+   "format": "crtd",
+   "source_bytes": 655338,
+   "parquet_bytes": 59511,
+   "seconds": 0.061842310999963956,
+   "rows_read": 12728,
+   "rows_kept": 12728,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12728,
+    "first_ts": 1754537610.340575,
+    "last_ts": 1754537627.308278,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 205814,
+   "megabytes_per_second": 10.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/acc_to_on.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/acc_to_on.parquet",
+   "format": "crtd",
+   "source_bytes": 3850240,
+   "parquet_bytes": 491662,
+   "seconds": 0.2541549310001301,
+   "rows_read": 78590,
+   "rows_kept": 78590,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 78590,
+    "first_ts": 1777049199.207211,
+    "last_ts": 1777049233.563035,
+    "out_of_order": 10,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 309221,
+   "megabytes_per_second": 15.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/acc_to_on_no_brake.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/acc_to_on_no_brake.parquet",
+   "format": "crtd",
+   "source_bytes": 2490368,
+   "parquet_bytes": 317832,
+   "seconds": 0.23519938599997658,
+   "rows_read": 50806,
+   "rows_kept": 50806,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 50806,
+    "first_ts": 1777048879.46387,
+    "last_ts": 1777048899.932319,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 216012,
+   "megabytes_per_second": 10.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/apply_12v.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/apply_12v.parquet",
+   "format": "crtd",
+   "source_bytes": 696297,
+   "parquet_bytes": 69891,
+   "seconds": 0.046122658000058436,
+   "rows_read": 14343,
+   "rows_kept": 14343,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14343,
+    "first_ts": 1777047934.407454,
+    "last_ts": 1777047948.722087,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 310975,
+   "megabytes_per_second": 15.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/ev_info_torque.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/ev_info_torque.parquet",
+   "format": "crtd",
+   "source_bytes": 1044446,
+   "parquet_bytes": 130443,
+   "seconds": 0.061720380999986446,
+   "rows_read": 21893,
+   "rows_kept": 21893,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 21893,
+    "first_ts": 1777947040.991457,
+    "last_ts": 1777947053.56693,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 354713,
+   "megabytes_per_second": 16.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/ev_info_torque_ble.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/ev_info_torque_ble.parquet",
+   "format": "crtd",
+   "source_bytes": 884719,
+   "parquet_bytes": 108791,
+   "seconds": 0.05477184999995188,
+   "rows_read": 18568,
+   "rows_kept": 18568,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 18568,
+    "first_ts": 1777992162.283514,
+    "last_ts": 1777992173.098904,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 339006,
+   "megabytes_per_second": 16.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/ev_info_torque_wifi.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/ev_info_torque_wifi.parquet",
+   "format": "crtd",
+   "source_bytes": 1118191,
+   "parquet_bytes": 135409,
+   "seconds": 0.07393000000001848,
+   "rows_read": 23458,
+   "rows_kept": 23458,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 23458,
+    "first_ts": 1777992823.855829,
+    "last_ts": 1777992837.449825,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 317300,
+   "megabytes_per_second": 15.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/hvac_blower_up_down.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/hvac_blower_up_down.parquet",
+   "format": "crtd",
+   "source_bytes": 3379200,
+   "parquet_bytes": 422552,
+   "seconds": 0.24279559999990852,
+   "rows_read": 68917,
+   "rows_kept": 68916,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 68916,
+    "first_ts": 1777384777.757409,
+    "last_ts": 1777384804.505885,
+    "out_of_order": 9,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 283844,
+   "megabytes_per_second": 13.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/hvac_blowerhalf_recirc_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/hvac_blowerhalf_recirc_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 2404352,
+   "parquet_bytes": 301227,
+   "seconds": 0.2562853960000666,
+   "rows_read": 49034,
+   "rows_kept": 49033,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 49033,
+    "first_ts": 1777384738.668011,
+    "last_ts": 1777384757.701419,
+    "out_of_order": 10,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 191322,
+   "megabytes_per_second": 9.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/hvac_heat90_eco_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/hvac_heat90_eco_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 5566464,
+   "parquet_bytes": 699416,
+   "seconds": 0.3064796579999438,
+   "rows_read": 113533,
+   "rows_kept": 113533,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 113533,
+    "first_ts": 1777384461.314151,
+    "last_ts": 1777384505.461266,
+    "out_of_order": 20,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 370442,
+   "megabytes_per_second": 18.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/hvac_heat90_mode_mode_changes.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/hvac_heat90_mode_mode_changes.parquet",
+   "format": "crtd",
+   "source_bytes": 4509696,
+   "parquet_bytes": 574440,
+   "seconds": 0.35910066199994617,
+   "rows_read": 91980,
+   "rows_kept": 91980,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 91980,
+    "first_ts": 1777384641.165041,
+    "last_ts": 1777384676.918028,
+    "out_of_order": 38,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 256140,
+   "megabytes_per_second": 12.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/hvac_on_heaton_heatup_heatoff_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/hvac_on_heaton_heatup_heatoff_off.parquet",
+   "format": "crtd",
+   "source_bytes": 15527936,
+   "parquet_bytes": 1596245,
+   "seconds": 1.084511883999994,
+   "rows_read": 316700,
+   "rows_kept": 316700,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 316700,
+    "first_ts": 1777384046.975065,
+    "last_ts": 1777384170.061504,
+    "out_of_order": 75,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 292021,
+   "megabytes_per_second": 14.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/hvac_on_off_twice.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/hvac_on_off_twice.parquet",
+   "format": "crtd",
+   "source_bytes": 2428928,
+   "parquet_bytes": 306601,
+   "seconds": 0.19243525999991107,
+   "rows_read": 49536,
+   "rows_kept": 49536,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 49536,
+    "first_ts": 1777383978.25498,
+    "last_ts": 1777383997.476298,
+    "out_of_order": 12,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 257416,
+   "megabytes_per_second": 12.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_keyfob_charge_door.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_keyfob_charge_door.parquet",
+   "format": "crtd",
+   "source_bytes": 573440,
+   "parquet_bytes": 58661,
+   "seconds": 0.05875573399998757,
+   "rows_read": 11812,
+   "rows_kept": 11812,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11812,
+    "first_ts": 1777143850.143797,
+    "last_ts": 1777143862.13341,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 201036,
+   "megabytes_per_second": 9.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_keyfob_lock.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_keyfob_lock.parquet",
+   "format": "crtd",
+   "source_bytes": 897024,
+   "parquet_bytes": 91284,
+   "seconds": 0.08484508099991217,
+   "rows_read": 18479,
+   "rows_kept": 18479,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 18479,
+    "first_ts": 1777143806.278745,
+    "last_ts": 1777143824.09012,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 217797,
+   "megabytes_per_second": 10.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_keyfob_panic_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_keyfob_panic_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 827392,
+   "parquet_bytes": 85245,
+   "seconds": 0.07422267900005863,
+   "rows_read": 17046,
+   "rows_kept": 17046,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 17046,
+    "first_ts": 1777143878.525289,
+    "last_ts": 1777143894.947576,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 229660,
+   "megabytes_per_second": 11.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_keyfob_unlock.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_keyfob_unlock.parquet",
+   "format": "crtd",
+   "source_bytes": 565248,
+   "parquet_bytes": 57651,
+   "seconds": 0.062430395000092176,
+   "rows_read": 11644,
+   "rows_kept": 11644,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11644,
+    "first_ts": 1777143771.91746,
+    "last_ts": 1777143783.338314,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 186512,
+   "megabytes_per_second": 9.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_left_front_open_alarm_keyfob_unlock.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_left_front_open_alarm_keyfob_unlock.parquet",
+   "format": "crtd",
+   "source_bytes": 2097152,
+   "parquet_bytes": 238622,
+   "seconds": 0.17513148900002307,
+   "rows_read": 43199,
+   "rows_kept": 43199,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 43199,
+    "first_ts": 1777144206.774399,
+    "last_ts": 1777144250.090517,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 246666,
+   "megabytes_per_second": 12.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_timer_off_pressed_charge_start_fail.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_timer_off_pressed_charge_start_fail.parquet",
+   "format": "crtd",
+   "source_bytes": 311296,
+   "parquet_bytes": 31176,
+   "seconds": 0.06488223499991363,
+   "rows_read": 6012,
+   "rows_kept": 6012,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 6012,
+    "first_ts": 1777388585.341564,
+    "last_ts": 1777388593.302095,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 92660,
+   "megabytes_per_second": 4.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_to_acc.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_to_acc.parquet",
+   "format": "crtd",
+   "source_bytes": 1216512,
+   "parquet_bytes": 125258,
+   "seconds": 0.10709882199989806,
+   "rows_read": 25062,
+   "rows_kept": 25062,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 25062,
+    "first_ts": 1777048815.635783,
+    "last_ts": 1777048839.755908,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 234008,
+   "megabytes_per_second": 11.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_to_charge8A_fail.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_to_charge8A_fail.parquet",
+   "format": "crtd",
+   "source_bytes": 364544,
+   "parquet_bytes": 40437,
+   "seconds": 0.0464024390000759,
+   "rows_read": 7098,
+   "rows_kept": 7097,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 7097,
+    "first_ts": 1777049744.302207,
+    "last_ts": 1777049752.458982,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 152945,
+   "megabytes_per_second": 7.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_to_charge8A_start_stop.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_to_charge8A_start_stop.parquet",
+   "format": "crtd",
+   "source_bytes": 3702784,
+   "parquet_bytes": 397857,
+   "seconds": 0.3047379299998738,
+   "rows_read": 72003,
+   "rows_kept": 72003,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 72003,
+    "first_ts": 1777050845.529484,
+    "last_ts": 1777050924.188973,
+    "out_of_order": 30,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 236278,
+   "megabytes_per_second": 12.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_to_on.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_to_on.parquet",
+   "format": "crtd",
+   "source_bytes": 3571712,
+   "parquet_bytes": 459360,
+   "seconds": 0.23480295500007742,
+   "rows_read": 72858,
+   "rows_kept": 72858,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 72858,
+    "first_ts": 1777048052.644374,
+    "last_ts": 1777048081.793358,
+    "out_of_order": 22,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 310294,
+   "megabytes_per_second": 15.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/off_to_on_fail.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/off_to_on_fail.parquet",
+   "format": "crtd",
+   "source_bytes": 5275648,
+   "parquet_bytes": 673309,
+   "seconds": 0.3821978299999955,
+   "rows_read": 107629,
+   "rows_kept": 107628,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 107628,
+    "first_ts": 1777048264.551998,
+    "last_ts": 1777048308.324902,
+    "out_of_order": 35,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 281603,
+   "megabytes_per_second": 13.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_brake_n_to_p.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_brake_n_to_p.parquet",
+   "format": "crtd",
+   "source_bytes": 1449984,
+   "parquet_bytes": 188966,
+   "seconds": 0.1558413269999619,
+   "rows_read": 29571,
+   "rows_kept": 29570,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 29570,
+    "first_ts": 1777051916.804698,
+    "last_ts": 1777051928.278066,
+    "out_of_order": 19,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 189744,
+   "megabytes_per_second": 9.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_brake_p_to_n.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_brake_p_to_n.parquet",
+   "format": "crtd",
+   "source_bytes": 1761280,
+   "parquet_bytes": 222365,
+   "seconds": 0.14329759899987948,
+   "rows_read": 35919,
+   "rows_kept": 35918,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 35918,
+    "first_ts": 1777051856.829005,
+    "last_ts": 1777051870.766696,
+    "out_of_order": 16,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 250653,
+   "megabytes_per_second": 12.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_brake_press_release.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_brake_press_release.parquet",
+   "format": "crtd",
+   "source_bytes": 1970176,
+   "parquet_bytes": 252293,
+   "seconds": 0.17892001699988214,
+   "rows_read": 40182,
+   "rows_kept": 40181,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 40181,
+    "first_ts": 1777051786.64853,
+    "last_ts": 1777051802.262901,
+    "out_of_order": 26,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 224575,
+   "megabytes_per_second": 11.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_charge_door_open.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_charge_door_open.parquet",
+   "format": "crtd",
+   "source_bytes": 503808,
+   "parquet_bytes": 64306,
+   "seconds": 0.045677405000105864,
+   "rows_read": 10274,
+   "rows_kept": 10274,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10274,
+    "first_ts": 1777140319.491588,
+    "last_ts": 1777140323.476384,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 224925,
+   "megabytes_per_second": 11.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_charge_sw_mid_lock_mid_auto.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_charge_sw_mid_lock_mid_auto.parquet",
+   "format": "crtd",
+   "source_bytes": 790528,
+   "parquet_bytes": 101040,
+   "seconds": 0.05955153600007179,
+   "rows_read": 16122,
+   "rows_kept": 16121,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 16121,
+    "first_ts": 1777140424.737863,
+    "last_ts": 1777140431.000817,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 270707,
+   "megabytes_per_second": 13.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_charge_timer_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_charge_timer_off.parquet",
+   "format": "crtd",
+   "source_bytes": 499712,
+   "parquet_bytes": 63554,
+   "seconds": 0.0419430529998408,
+   "rows_read": 10191,
+   "rows_kept": 10190,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 10190,
+    "first_ts": 1777140388.252413,
+    "last_ts": 1777140392.201201,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 242948,
+   "megabytes_per_second": 11.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_cruise_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_cruise_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 503808,
+   "parquet_bytes": 64389,
+   "seconds": 0.05142012199985402,
+   "rows_read": 10275,
+   "rows_kept": 10275,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10275,
+    "first_ts": 1777142935.136482,
+    "last_ts": 1777142939.125949,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 199824,
+   "megabytes_per_second": 9.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_eco_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_eco_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 913408,
+   "parquet_bytes": 116479,
+   "seconds": 0.08217650200003845,
+   "rows_read": 18627,
+   "rows_kept": 18627,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 18627,
+    "first_ts": 1777139445.277398,
+    "last_ts": 1777139452.509982,
+    "out_of_order": 3,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 226671,
+   "megabytes_per_second": 11.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_f_ww_off_int_low_high_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_f_ww_off_int_low_high_off.parquet",
+   "format": "crtd",
+   "source_bytes": 1724416,
+   "parquet_bytes": 217836,
+   "seconds": 0.14997876400002497,
+   "rows_read": 35168,
+   "rows_kept": 35167,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 35167,
+    "first_ts": 1777141827.530996,
+    "last_ts": 1777141841.171526,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 234480,
+   "megabytes_per_second": 11.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_f_ww_off_mist_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_f_ww_off_mist_off.parquet",
+   "format": "crtd",
+   "source_bytes": 724992,
+   "parquet_bytes": 93312,
+   "seconds": 0.12089878200004023,
+   "rows_read": 14785,
+   "rows_kept": 14784,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 14784,
+    "first_ts": 1777140500.803872,
+    "last_ts": 1777140506.544226,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 122284,
+   "megabytes_per_second": 6.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_flash_brights.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_flash_brights.parquet",
+   "format": "crtd",
+   "source_bytes": 393216,
+   "parquet_bytes": 50273,
+   "seconds": 0.033186433000082616,
+   "rows_read": 8020,
+   "rows_kept": 8019,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 8019,
+    "first_ts": 1777139675.505505,
+    "last_ts": 1777139678.60917,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 241635,
+   "megabytes_per_second": 11.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_front_right_door_open_close.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_front_right_door_open_close.parquet",
+   "format": "crtd",
+   "source_bytes": 634880,
+   "parquet_bytes": 83729,
+   "seconds": 0.06777152899985595,
+   "rows_read": 12948,
+   "rows_kept": 12947,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 12947,
+    "first_ts": 1777142737.894461,
+    "last_ts": 1777142742.913047,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 191039,
+   "megabytes_per_second": 9.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_headlight_1_2_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_headlight_1_2_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 794624,
+   "parquet_bytes": 101113,
+   "seconds": 0.07993318999979238,
+   "rows_read": 16206,
+   "rows_kept": 16205,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 16205,
+    "first_ts": 1777139885.521485,
+    "last_ts": 1777139891.80797,
+    "out_of_order": 3,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 202732,
+   "megabytes_per_second": 9.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_headlight_1_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_headlight_1_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 606208,
+   "parquet_bytes": 75793,
+   "seconds": 0.06559560000005149,
+   "rows_read": 12364,
+   "rows_kept": 12363,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 12363,
+    "first_ts": 1777139841.609656,
+    "last_ts": 1777139846.409251,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 188473,
+   "megabytes_per_second": 9.2
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_headlight_off_1_2_brights.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_headlight_off_1_2_brights.parquet",
+   "format": "crtd",
+   "source_bytes": 720896,
+   "parquet_bytes": 93157,
+   "seconds": 0.06382377499994618,
+   "rows_read": 14701,
+   "rows_kept": 14701,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14701,
+    "first_ts": 1777142039.901459,
+    "last_ts": 1777142045.622206,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 230337,
+   "megabytes_per_second": 11.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_keyfob_charge_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_keyfob_charge_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 876544,
+   "parquet_bytes": 112322,
+   "seconds": 0.07907429500005492,
+   "rows_read": 17876,
+   "rows_kept": 17876,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 17876,
+    "first_ts": 1777142181.82531,
+    "last_ts": 1777142188.771681,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 226066,
+   "megabytes_per_second": 11.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_keyfob_panic_btn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_keyfob_panic_btn.parquet",
+   "format": "crtd",
+   "source_bytes": 1060864,
+   "parquet_bytes": 136110,
+   "seconds": 0.09665017700012868,
+   "rows_read": 21634,
+   "rows_kept": 21634,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 21634,
+    "first_ts": 1777142199.532301,
+    "last_ts": 1777142207.926223,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 223838,
+   "megabytes_per_second": 11.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_keyfob_unlock_lock.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_keyfob_unlock_lock.parquet",
+   "format": "crtd",
+   "source_bytes": 561152,
+   "parquet_bytes": 71300,
+   "seconds": 0.05720971100004135,
+   "rows_read": 11442,
+   "rows_kept": 11442,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11442,
+    "first_ts": 1777142148.767512,
+    "last_ts": 1777142153.204819,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 200001,
+   "megabytes_per_second": 9.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_left_blinker_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_left_blinker_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 565248,
+   "parquet_bytes": 71354,
+   "seconds": 0.06236990999991576,
+   "rows_read": 11528,
+   "rows_kept": 11528,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11528,
+    "first_ts": 1777139932.944983,
+    "last_ts": 1777139937.415837,
+    "out_of_order": 2,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 184833,
+   "megabytes_per_second": 9.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_left_front_door_open_close.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_left_front_door_open_close.parquet",
+   "format": "crtd",
+   "source_bytes": 913408,
+   "parquet_bytes": 116305,
+   "seconds": 0.09305547500002831,
+   "rows_read": 18629,
+   "rows_kept": 18628,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 18628,
+    "first_ts": 1777142573.015171,
+    "last_ts": 1777142580.238789,
+    "out_of_order": 4,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 200182,
+   "megabytes_per_second": 9.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_left_rear_door_open_close.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_left_rear_door_open_close.parquet",
+   "format": "crtd",
+   "source_bytes": 909312,
+   "parquet_bytes": 118289,
+   "seconds": 0.07596791299988581,
+   "rows_read": 18544,
+   "rows_kept": 18543,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 18543,
+    "first_ts": 1777142598.69195,
+    "last_ts": 1777142605.881898,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 244090,
+   "megabytes_per_second": 12.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_no_brake_to_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_no_brake_to_off.parquet",
+   "format": "crtd",
+   "source_bytes": 3555328,
+   "parquet_bytes": 382474,
+   "seconds": 0.2481406069998684,
+   "rows_read": 72781,
+   "rows_kept": 72781,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 72781,
+    "first_ts": 1777048933.970761,
+    "last_ts": 1777048996.176906,
+    "out_of_order": 6,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 293305,
+   "megabytes_per_second": 14.3
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_plug_in_charge8A.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_plug_in_charge8A.parquet",
+   "format": "crtd",
+   "source_bytes": 2408448,
+   "parquet_bytes": 303518,
+   "seconds": 0.17554362200007745,
+   "rows_read": 49116,
+   "rows_kept": 49116,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 49116,
+    "first_ts": 1777049510.503131,
+    "last_ts": 1777049529.561072,
+    "out_of_order": 7,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 279794,
+   "megabytes_per_second": 13.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_r_ww_off_int_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_r_ww_off_int_off.parquet",
+   "format": "crtd",
+   "source_bytes": 3940352,
+   "parquet_bytes": 499154,
+   "seconds": 0.2488902089999101,
+   "rows_read": 80359,
+   "rows_kept": 80359,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 80359,
+    "first_ts": 1777141893.025872,
+    "last_ts": 1777141924.225345,
+    "out_of_order": 13,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 322869,
+   "megabytes_per_second": 15.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_r_ww_off_int_on_int_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_r_ww_off_int_on_int_off.parquet",
+   "format": "crtd",
+   "source_bytes": 2842624,
+   "parquet_bytes": 354376,
+   "seconds": 0.18970316900004036,
+   "rows_read": 57972,
+   "rows_kept": 57971,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 57971,
+    "first_ts": 1777141942.21055,
+    "last_ts": 1777141964.717219,
+    "out_of_order": 4,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 305588,
+   "megabytes_per_second": 15.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_rear_hatch_open_close.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_rear_hatch_open_close.parquet",
+   "format": "crtd",
+   "source_bytes": 962560,
+   "parquet_bytes": 121681,
+   "seconds": 0.07461424300004182,
+   "rows_read": 19631,
+   "rows_kept": 19631,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 19631,
+    "first_ts": 1777142709.797863,
+    "last_ts": 1777142717.411751,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 263100,
+   "megabytes_per_second": 12.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_rear_right_door_open_close.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_rear_right_door_open_close.parquet",
+   "format": "crtd",
+   "source_bytes": 962560,
+   "parquet_bytes": 122391,
+   "seconds": 0.06146384800013038,
+   "rows_read": 19628,
+   "rows_kept": 19628,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 19628,
+    "first_ts": 1777142839.607874,
+    "last_ts": 1777142847.228976,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 319342,
+   "megabytes_per_second": 15.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_right_blinker_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_right_blinker_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 659456,
+   "parquet_bytes": 84431,
+   "seconds": 0.050724510000009104,
+   "rows_read": 13450,
+   "rows_kept": 13449,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 13449,
+    "first_ts": 1777139961.781942,
+    "last_ts": 1777139966.99842,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 265138,
+   "megabytes_per_second": 13.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_set_charge_timer_8_30.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_set_charge_timer_8_30.parquet",
+   "format": "crtd",
+   "source_bytes": 2756608,
+   "parquet_bytes": 347749,
+   "seconds": 0.20597874600002797,
+   "rows_read": 56218,
+   "rows_kept": 56217,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 56217,
+    "first_ts": 1777385085.936918,
+    "last_ts": 1777385107.751771,
+    "out_of_order": 11,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 272926,
+   "megabytes_per_second": 13.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_set_charge_timer_8_50.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_set_charge_timer_8_50.parquet",
+   "format": "crtd",
+   "source_bytes": 2437120,
+   "parquet_bytes": 308881,
+   "seconds": 0.18818023800008632,
+   "rows_read": 49701,
+   "rows_kept": 49700,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 49700,
+    "first_ts": 1777387424.448066,
+    "last_ts": 1777387443.729459,
+    "out_of_order": 3,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 264108,
+   "megabytes_per_second": 13.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_set_clock_8_07.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_set_clock_8_07.parquet",
+   "format": "crtd",
+   "source_bytes": 6549504,
+   "parquet_bytes": 818106,
+   "seconds": 0.43598954399999457,
+   "rows_read": 133567,
+   "rows_kept": 133567,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 133567,
+    "first_ts": 1777385136.636278,
+    "last_ts": 1777385188.473517,
+    "out_of_order": 13,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 306354,
+   "megabytes_per_second": 15.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_steering_sensor_turn_both_ways_180.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_steering_sensor_turn_both_ways_180.parquet",
+   "format": "crtd",
+   "source_bytes": 708608,
+   "parquet_bytes": 92500,
+   "seconds": 0.050129241999911756,
+   "rows_read": 14451,
+   "rows_kept": 14451,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14451,
+    "first_ts": 1777143145.753164,
+    "last_ts": 1777143151.355086,
+    "out_of_order": 7,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 288275,
+   "megabytes_per_second": 14.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_steering_wheel_left_turn.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_steering_wheel_left_turn.parquet",
+   "format": "crtd",
+   "source_bytes": 724992,
+   "parquet_bytes": 92669,
+   "seconds": 0.04957840799988844,
+   "rows_read": 14782,
+   "rows_kept": 14782,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 14782,
+    "first_ts": 1777143108.331154,
+    "last_ts": 1777143114.071449,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 298154,
+   "megabytes_per_second": 14.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_to_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_to_off.parquet",
+   "format": "crtd",
+   "source_bytes": 3772416,
+   "parquet_bytes": 419084,
+   "seconds": 0.22784397200007334,
+   "rows_read": 77092,
+   "rows_kept": 77092,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 77092,
+    "first_ts": 1777048132.905938,
+    "last_ts": 1777048196.348772,
+    "out_of_order": 3,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 338354,
+   "megabytes_per_second": 16.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_to_off_2nd.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_to_off_2nd.parquet",
+   "format": "crtd",
+   "source_bytes": 3772416,
+   "parquet_bytes": 414736,
+   "seconds": 0.23870048799994947,
+   "rows_read": 77451,
+   "rows_kept": 77451,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 77451,
+    "first_ts": 1777048323.349841,
+    "last_ts": 1777048388.747499,
+    "out_of_order": 6,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 324469,
+   "megabytes_per_second": 15.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_to_off_to_charge8A_start_stop.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_to_off_to_charge8A_start_stop.parquet",
+   "format": "crtd",
+   "source_bytes": 4599808,
+   "parquet_bytes": 539918,
+   "seconds": 0.2780095919999894,
+   "rows_read": 93064,
+   "rows_kept": 93063,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 93063,
+    "first_ts": 1777049604.58579,
+    "last_ts": 1777049666.9829,
+    "out_of_order": 3,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 334747,
+   "megabytes_per_second": 16.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/on_trac_off_on.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/on_trac_off_on.parquet",
+   "format": "crtd",
+   "source_bytes": 614400,
+   "parquet_bytes": 80791,
+   "seconds": 0.04429142399999364,
+   "rows_read": 12529,
+   "rows_kept": 12529,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 12529,
+    "first_ts": 1777140088.026012,
+    "last_ts": 1777140092.88638,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 282876,
+   "megabytes_per_second": 13.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2017_leaf_candumps/set_clock_9_10AM.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2017_leaf_candumps/set_clock_9_10AM.parquet",
+   "format": "crtd",
+   "source_bytes": 1228800,
+   "parquet_bytes": 154652,
+   "seconds": 0.07983258199988086,
+   "rows_read": 25058,
+   "rows_kept": 25058,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 25058,
+    "first_ts": 1777389056.1468,
+    "last_ts": 1777389065.859719,
+    "out_of_order": 1,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 313882,
+   "megabytes_per_second": 15.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/gps_tracker/gps_tracker.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/gps_tracker/gps_tracker.parquet",
+   "format": "crtd",
+   "source_bytes": 618,
+   "parquet_bytes": 2108,
+   "seconds": 0.01977336999993895,
+   "rows_read": 11,
+   "rows_kept": 11,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 11,
+    "first_ts": 1749851026.823827,
+    "last_ts": 1749851116.843715,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [
+     {
+      "after_ts": 1749851026.831945,
+      "seconds": 16.992664098739624
+     },
+     {
+      "after_ts": 1749851043.824609,
+      "seconds": 27.998825073242188
+     },
+     {
+      "after_ts": 1749851071.832496,
+      "seconds": 16.991719007492065
+     },
+     {
+      "after_ts": 1749851088.824215,
+      "seconds": 27.99981713294983
+     }
+    ],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 556,
+   "megabytes_per_second": 0.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_battery.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_battery.parquet",
+   "format": "crtd",
+   "source_bytes": 20480,
+   "parquet_bytes": 5052,
+   "seconds": 0.021973451000121713,
+   "rows_read": 394,
+   "rows_kept": 394,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 394,
+    "first_ts": 1751747499.814867,
+    "last_ts": 1751747517.214308,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 17931,
+   "megabytes_per_second": 0.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_graph.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_graph.parquet",
+   "format": "crtd",
+   "source_bytes": 36864,
+   "parquet_bytes": 6033,
+   "seconds": 0.023502411999970718,
+   "rows_read": 709,
+   "rows_kept": 709,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 709,
+    "first_ts": 1751747431.208138,
+    "last_ts": 1751747472.674154,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 30167,
+   "megabytes_per_second": 1.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_graph_AC_goes_on_off.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_graph_AC_goes_on_off.parquet",
+   "format": "crtd",
+   "source_bytes": 57344,
+   "parquet_bytes": 8270,
+   "seconds": 0.012247166000179277,
+   "rows_read": 1103,
+   "rows_kept": 1103,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 1103,
+    "first_ts": 1751748204.913747,
+    "last_ts": 1751748269.864257,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 90062,
+   "megabytes_per_second": 4.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_graph_histo.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_graph_histo.parquet",
+   "format": "crtd",
+   "source_bytes": 16384,
+   "parquet_bytes": 4615,
+   "seconds": 0.009605968999949255,
+   "rows_read": 316,
+   "rows_kept": 315,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 315,
+    "first_ts": 1751748770.831473,
+    "last_ts": 1751748783.5399,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 32792,
+   "megabytes_per_second": 1.7
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary.parquet",
+   "format": "crtd",
+   "source_bytes": 28672,
+   "parquet_bytes": 5433,
+   "seconds": 0.009382666999954381,
+   "rows_read": 552,
+   "rows_kept": 551,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 551,
+    "first_ts": 1751747561.31531,
+    "last_ts": 1751747593.886039,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 58725,
+   "megabytes_per_second": 3.1
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_chrg.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_chrg.parquet",
+   "format": "crtd",
+   "source_bytes": 16384,
+   "parquet_bytes": 4268,
+   "seconds": 0.0086299270001291,
+   "rows_read": 316,
+   "rows_kept": 315,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 315,
+    "first_ts": 1751748691.061676,
+    "last_ts": 1751748709.51674,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 36501,
+   "megabytes_per_second": 1.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_mph.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_mph.parquet",
+   "format": "crtd",
+   "source_bytes": 12288,
+   "parquet_bytes": 3827,
+   "seconds": 0.008071753999956854,
+   "rows_read": 237,
+   "rows_kept": 236,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 236,
+    "first_ts": 1751748631.903283,
+    "last_ts": 1751748645.706449,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 29238,
+   "megabytes_per_second": 1.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_odo.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_odo.parquet",
+   "format": "crtd",
+   "source_bytes": 8192,
+   "parquet_bytes": 3377,
+   "seconds": 0.00869341199995688,
+   "rows_read": 158,
+   "rows_kept": 158,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 158,
+    "first_ts": 1751748660.086095,
+    "last_ts": 1751748669.312407,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 18175,
+   "megabytes_per_second": 0.9
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_rpm.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_summary_rpm.parquet",
+   "format": "crtd",
+   "source_bytes": 4096,
+   "parquet_bytes": 2896,
+   "seconds": 0.007602677000022595,
+   "rows_read": 79,
+   "rows_kept": 79,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 79,
+    "first_ts": 1751748604.513689,
+    "last_ts": 1751748609.073567,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 10391,
+   "megabytes_per_second": 0.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_table.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/charging/logfiles/leafspy_charge_table.parquet",
+   "format": "crtd",
+   "source_bytes": 45056,
+   "parquet_bytes": 7025,
+   "seconds": 0.016035590999990745,
+   "rows_read": 867,
+   "rows_kept": 867,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 867,
+    "first_ts": 1751747700.392646,
+    "last_ts": 1751747715.723396,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 54067,
+   "megabytes_per_second": 2.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_batt_idle.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_batt_idle.parquet",
+   "format": "crtd",
+   "source_bytes": 36864,
+   "parquet_bytes": 7280,
+   "seconds": 0.022672609999972337,
+   "rows_read": 709,
+   "rows_kept": 709,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 709,
+    "first_ts": 1751852370.191675,
+    "last_ts": 1751852401.42105,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 31271,
+   "megabytes_per_second": 1.6
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_batt_temp.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_batt_temp.parquet",
+   "format": "crtd",
+   "source_bytes": 16384,
+   "parquet_bytes": 4545,
+   "seconds": 0.021731170000066413,
+   "rows_read": 316,
+   "rows_kept": 315,
+   "rows_skipped": {
+    "not a data frame line (events, comments)": 1
+   },
+   "quality": {
+    "rows": 315,
+    "first_ts": 1751852434.510446,
+    "last_ts": 1751852448.571844,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 14495,
+   "megabytes_per_second": 0.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_read_dtcs.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_read_dtcs.parquet",
+   "format": "crtd",
+   "source_bytes": 4096,
+   "parquet_bytes": 2860,
+   "seconds": 0.00915914300003351,
+   "rows_read": 79,
+   "rows_kept": 79,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 79,
+    "first_ts": 1751853222.787342,
+    "last_ts": 1751853228.500447,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 8625,
+   "megabytes_per_second": 0.4
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_read_ecu_versions.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_read_ecu_versions.parquet",
+   "format": "crtd",
+   "source_bytes": 16381,
+   "parquet_bytes": 5010,
+   "seconds": 0.008335496999961833,
+   "rows_read": 315,
+   "rows_kept": 315,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 315,
+    "first_ts": 1749416950.463536,
+    "last_ts": 1749416972.90184,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 37790,
+   "megabytes_per_second": 2.0
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_summary.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_summary.parquet",
+   "format": "crtd",
+   "source_bytes": 24576,
+   "parquet_bytes": 4946,
+   "seconds": 0.00994009099986215,
+   "rows_read": 473,
+   "rows_kept": 473,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 473,
+    "first_ts": 1751853142.536893,
+    "last_ts": 1751853167.591794,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 47585,
+   "megabytes_per_second": 2.5
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_table_climb_regen.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_table_climb_regen.parquet",
+   "format": "crtd",
+   "source_bytes": 569344,
+   "parquet_bytes": 92349,
+   "seconds": 0.04449959600015063,
+   "rows_read": 10949,
+   "rows_kept": 10949,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 10949,
+    "first_ts": 1751852632.600693,
+    "last_ts": 1751852909.343267,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 246047,
+   "megabytes_per_second": 12.8
+  },
+  {
+   "source": "/tmp/repro/datasets/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_table_climb_regen2.crtd",
+   "output": "/tmp/repro/work/parquet/can_logs/2019_leaf_candumps/leafspy/driving/logfiles/leafspy_table_climb_regen2.parquet",
+   "format": "crtd",
+   "source_bytes": 307200,
+   "parquet_bytes": 37451,
+   "seconds": 0.02856825599997137,
+   "rows_read": 5908,
+   "rows_kept": 5908,
+   "rows_skipped": {},
+   "quality": {
+    "rows": 5908,
+    "first_ts": 1751853546.034724,
+    "last_ts": 1751853863.746858,
+    "out_of_order": 0,
+    "exact_duplicates": 0,
+    "gaps": [],
+    "unseen_dlc_over_8": 0
+   },
+   "rows_per_second": 206803,
+   "megabytes_per_second": 10.8
+  }
+ ]
+}

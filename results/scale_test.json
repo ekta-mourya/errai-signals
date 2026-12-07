@@ -1,0 +1,21 @@
+{
+ "input": {
+  "tiles": 130,
+  "rows": 81900260,
+  "hours": 11.67,
+  "bytes": 3767411960
+ },
+ "ingest": {
+  "phase": "ingest",
+  "seconds": 239.1,
+  "peak_rss_mb": 537,
+  "parquet_bytes": 390757591
+ },
+ "analysis": {
+  "phase": "baseline + healthy flags over the whole log",
+  "seconds": 5.9,
+  "peak_rss_mb": 465
+ },
+ "rows_per_second_ingest": 342536,
+ "megabytes_per_second_ingest": 15.8
+}

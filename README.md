@@ -1,0 +1,103 @@
+# Errai Signals
+
+[![tests](https://github.com/ekta-mourya/errai-signals/actions/workflows/tests.yml/badge.svg)](https://github.com/ekta-mourya/errai-signals/actions/workflows/tests.yml)
+
+**From raw vehicle logs to a ranked list of suspects, an architecture-aware brief, and a timeline. Runs on your own machines, offline.**
+
+Errai Signals reads the logs an automotive R&D team already has (CAN traces, DLT logs, MDF4
+recordings), cleans them without throwing anything away, and answers one question: *which
+message or ECU should we look at first for this failure, and what test would settle it?*
+It sits beside [errai-replay](https://github.com/ekta-mourya/errai-replay) (finds the code
+behind a failing test) and [errai-trace](https://github.com/ekta-mourya/errai-trace)
+(requirements and architecture options). It uses Replay's Ochiai scoring on signals instead of code lines.
+
+<!-- headline:start -->
+| Measured on public logs, details in [docs/RESULTS.md](docs/RESULTS.md) | |
+|---|---|
+| Right message ranked 1st, injected fault, 8 vehicles never used for tuning (1,600 trials) | **97%** (random: 9%) |
+| Same, in the top 3 | **99%** |
+| Labelled attacks: first suspect is an attack id | DoS **10 of 10**, spoofing **12 of 12**, fuzzy **10 of 10**, replay **9 of 10** |
+| One 3.8 GB log, 81.9 million frames, 11.7 hours | ingest 239 s, **537 MB** peak memory; baseline and analysis over the whole log 6 s, 465 MB |
+| Public logs read without failing | 236 CAN logs (1.12 GB, 23.3 M frames), 59 of 59 DBC files, 2 of 4 COVESA DLT sample files (the other two, DLT v2 and one with no storage header, are reported as skipped) |
+<!-- headline:end -->
+
+Injected faults are easy cases by design (the answer is known, so it can be scored). They show the
+method works and where it breaks. They are not a promise about your ECU. [docs/RESULTS.md](docs/RESULTS.md)
+lists the cases where it fails.
+
+## What goes in, what comes out
+
+| | |
+|---|---|
+| **In** | CAN logs: `candump`/SocketCAN `.log`, OVMS `.crtd`, AutoCAN-style `.csv`, Vector `.asc`/`.blf`, PEAK `.trc`. DLT `.dlt` logs. MDF4 `.mf4`. DBC files. A *healthy* log of the same vehicle |
+| **Out** | `findings.json` (ranked suspects with the evidence behind each), `brief.md` (the language layer), `timeline.svg`, `*.quality.json` (what was wrong with the data) |
+| **Runs on** | a laptop or a cluster node, no network, no GPU, no language model required |
+
+Example from the demo (synthetic traffic generated from a real DBC, see
+[examples/](examples/)): one ECU's steering message goes quiet.
+
+```
+- Message 0x7E stopped transmitting, first seen 400 s into the log. It deviated in 13 of 16
+  one-second windows around the failure, and in 0 healthy windows (score 0.90, confidence 0.79). [F1]
+- According to ford_lincoln_base_pt.dbc, 0x7E is SteeringPinion_Data, sent by PSCM every 10 ms,
+  carrying 6 signals that are read by ABS_ESC, CMR_DSMC, ECM_Diesel, GWM, IPMA_ADAS, PCM,
+  PCM_HEV, TCCM, TCM_DSL, VDM. [F3]
+- Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again. [F4]
+```
+
+![timeline](examples/demo_output/timeline.svg)
+
+## Try it
+
+```bash
+pip install -r requirements.txt
+python -m pytest tests -q                                   # 23 tests
+
+# 1. logs -> Parquet plus a data-quality report
+python -m errai_signals ingest drive.blf healthy.blf ecu.dlt --out parquet/
+
+# 2. which message first? needs a healthy log of the same vehicle and when the failure was noticed
+python -m errai_signals rca --failing parquet/drive.parquet --healthy parquet/healthy.parquet \
+    --t0 1700000402.0 --dbc vehicle.dbc --dlt parquet/ecu.dlt.parquet --out out/
+
+# 3. architecture notes from any DBC (and `errai_signals.mcp_server` to use these facts from Copilot / VS Code: docs/COPILOT.md)
+python -m errai_signals architecture --dbc vehicle.dbc            # add --log <parquet> to compare declared vs observed rates
+python -m errai_signals ask --dbc vehicle.dbc "What happens if PSCM goes silent?"   # lookup from the DBC, no model needed
+
+# the published benchmark, and the multi-GB test
+python -m errai_signals bench --parquet parquet/ --out results/rca_benchmark.json
+python benchmarks/scale_test.py parquet/Normal.parquet work/ 130
+```
+
+## How it works
+
+1. **Read** each format as a stream into one table: time, bus, id, length, payload, label. Nothing is
+   loaded whole; memory depends on the chunk size, not the file size. Rows it cannot read are counted by reason.
+2. **Check the data**: out-of-order timestamps, duplicates, silent stretches, ids damaged by exports. Flag, never delete.
+3. **Learn what healthy looks like** for this vehicle from a healthy log: how often each message arrives,
+   which payload bits ever change, which move in nearly every window.
+4. **Flag deviations** per message per second: stopped, much slower or faster, bits never seen in healthy
+   operation, payload frozen, a bit that always moves stuck, message never seen before.
+5. **Rank**: Errai Replay's Ochiai score over seconds instead of tests: a deviation that appears in the
+   failing seconds and not in healthy seconds ranks first. Output: suspects, evidence, the next test.
+6. **Say it in words** (the language layer): every sentence comes from a numbered fact; a brief is accepted
+   only if every number and message id in it appears in those facts. A local model can be plugged in
+   to improve the wording, and it passes through the same check. [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
+
+## What it does not do
+
+It names where to look and what to test. It does not name a root cause with certainty, does not
+change code, and does not see faults that leave no trace in the logs it is given.
+Limits and roadmap: [docs/LIMITS.md](docs/LIMITS.md). Datasets, and which ones were actually tested:
+[docs/DATASETS.md](docs/DATASETS.md). Running on a company cluster: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+How the numbers were produced: [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
+
+## Licence
+
+Apache-2.0. Data sources and their terms: [NOTICE](NOTICE).
+
+## Where it is weak
+
+On 142 labelled ORNL ROAD captures (never used for tuning), with one healthy drive as the baseline, the first suspect is an attack id in 24 captures, which is what random guessing gives (25.9). The top 3 holds an attack id in 51 (chance 33.1). A baseline from a different drive makes the same few ids look abnormal in every capture.
+
+Learning the baseline from all six healthy captures together lifts this to 80 first and 87 in the top 3. That change was made after seeing the first result, on the same attack captures, so treat it as promising, not proven: it needs a test on data it has not seen. It helps least on masquerade-style attacks (about 5 to 7 of 14 first for rpm, speed, force-neutral and standstill) and not at all on the rpm-accessory captures (0 of 4). The 97% figure above is for injected faults, a much easier test. Details: `docs/RESULTS.md`.

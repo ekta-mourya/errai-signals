@@ -1,0 +1,8 @@
+VERSION ""
+NS_ :
+BS_:
+BU_: PSCM ABS
+BO_ 126 SteeringPinion_Data: 8 PSCM
+ SG_ Angle : 0|16@1+ (1,0) [0|0] "" ABS
+BA_DEF_ BO_ "GenMsgCycleTime" INT 0 65535;
+BA_ "GenMsgCycleTime" BO_ 126 10;

@@ -1,0 +1,21 @@
+Errai Signals
+Copyright 2026 Errai Labs
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+It reads, but does not include, data and files from these public sources:
+
+* danjulio/can_logs (CC0-1.0): Nissan Leaf CRTD logs.
+* Rrai997/AutoCAN: normal and attack CAN logs from ten vehicles. The repository
+  states no licence; Errai Signals does not redistribute it. Only counts and
+  scores derived from it appear in results/ and docs/.
+* commaai/opendbc (MIT) and open-vehicle-control-system/dbc: DBC files, read
+  for architecture notes and for the demo traffic in examples/.
+
+tests/data/covesa_testfile_extended.dlt is a 5 KB test file from COVESA/dlt-daemon
+(MPL-2.0, https://github.com/COVESA/dlt-daemon), included unmodified so the DLT
+reader is tested on a file written by the reference implementation.
+
+Datasets named in the project brief but not bundled or tested here (CANdid, the
+DTU CAN datasets, ORNL ROAD and Intermittent Fault, ECUPrint recordings) are
+research datasets with their own terms. See docs/DATASETS.md.
