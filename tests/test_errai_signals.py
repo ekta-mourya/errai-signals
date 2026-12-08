@@ -321,3 +321,16 @@ def test_ask_answers_from_dbc_and_refuses_unknown_names():
     text = answer_question(model, "What happens if PSCM goes silent?")
     assert "ABS, GWM" in text and "SteerData" in text
     assert "No ECU or message" in answer_question(model, "what about the brakes?")
+
+
+def test_ids_on_several_buses_are_counted_not_hidden(tmp_path):
+    from errai_signals.ingest import ingest_file
+    lines = []
+    for i in range(10):
+        t = 1.0 + i * 0.1
+        lines += [f"({t:.6f}) can0 123#0102", f"({t + 0.01:.6f}) can1 123#FFFF", f"({t + 0.02:.6f}) can1 00000123#AA", f"({t + 0.03:.6f}) can0 456#00"]
+    log = tmp_path / "two_buses.log"
+    log.write_text("\n".join(lines) + "\n")
+    report = ingest_file(log, tmp_path / "out")
+    assert report.quality.ids_on_several_streams == 1          # only 0x123 is on several streams; 0x456 is not
+    assert report.quality.ids_on_several_streams_examples == [0x123]

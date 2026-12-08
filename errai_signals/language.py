@@ -110,6 +110,8 @@ def build_facts(
             notes.append(f"{len(quality['gaps'])} stretches where the bus was silent for over 1 s")
         if quality.get("out_of_order"):
             notes.append(f"{quality['out_of_order']} frames with a timestamp earlier than the one before")
+        if quality.get("ids_on_several_streams"):
+            notes.append(f"{quality['ids_on_several_streams']} ids appear on more than one bus (or as both 11-bit and 29-bit) and were analysed as one message each")
         skipped = quality.get("rows_skipped") or {}
         if skipped:
             notes.append(f"{sum(skipped.values())} rows that could not be read")
