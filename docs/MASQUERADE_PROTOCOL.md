@@ -22,3 +22,14 @@ Baselines, each 60 % learned / 40 % healthy windows, as in `run_road_ornl.py`:
 
 Score: rank of the attacked id (miss if not in the first ten). Random: 1 / ids in the capture.
 The held-out numbers are published whatever they are.
+
+## Changes made during development (on the 4 development captures only), before the freeze
+
+1. Several healthy recordings are split 60/40 **each**, not 60/40 over the joined timeline, so whole recordings never end
+   up only on the checking side (they made normal values look out of range).
+2. A deviation **no more frequent during the failure than before it is not ranked** (`rca.rank_flags`). Also applied
+   to the message-level ranker; its own benchmarks were rerun (RESULTS.md).
+3. A signal counts as breaking its relations only when **more than half** of them break (the first version said
+   "at least half", which let a partner with one of two relations broken tie with the impostor).
+
+The method was then frozen (commit `ff689f8`) and the 9 held-out captures were run once. When the series was rebased onto the GitHub history it became commit `9a18000`; the code (`errai_signals/`, `benchmarks/`, `tests/`) is identical, which `git diff ff689f8 9a18000 -- errai_signals benchmarks tests` would show as empty.

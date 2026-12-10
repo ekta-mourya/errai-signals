@@ -16,6 +16,7 @@ from .dlt import dlt_context
 from .benchmark import AFTER, BEFORE, DETECTION_DELAY
 from .language import LanguageModel, build_facts, write_brief
 from .rca import locate
+from .signals import build_signal_baseline, decode_frames, locate_signals, windows_of
 from .timeline import render_timeline
 from .windows import Axis, count_healthy_flags, learn_baseline, parquet_source, time_span
 
@@ -72,8 +73,9 @@ def analyse(
 
     quality = _load_quality(failing_path)
     architecture = load_dbc(dbc_path) if dbc_path else None
+    signal_result = _signal_level(failing_path, healthy_path, architecture, axis, t0) if architecture else None
     context = dlt_context(dlt_path, t0, BEFORE, AFTER, dlt_offset) if dlt_path else None
-    facts = build_facts(result, architecture, quality, dlt=context)
+    facts = build_facts(result, architecture, quality, dlt=context, signal_result=signal_result)
     brief = write_brief(facts, model)
     findings = {
         "failing": str(failing_path),
@@ -81,6 +83,7 @@ def analyse(
         "t0": t0,
         "parameters": {"window_s": 1.0, "before_s": BEFORE, "after_s": AFTER, "baseline_share": HEALTHY_LEARN_SHARE},
         "result": result.to_dict(),
+        "signal_result": signal_result.to_dict() if signal_result else None,
         "facts": [{"id": f.id, "text": f.text} for f in facts],
         "brief_written_by": brief.written_by,
         "brief_model_rejected": brief.rejected_model_text is not None,
@@ -94,6 +97,22 @@ def analyse(
         (out / "timeline.svg").write_text(render_timeline(result, title=f"{Path(failing_path).stem}: suspects over time"))
     findings["brief"] = brief.text
     return findings
+
+
+def _signal_level(failing_path, healthy_path, architecture, axis: Axis, t0: float):
+    """Rank by decoded signal values (see signals.py). The healthy log is read whole, the failing log
+    only around the failure. Returns None when the DBC decodes no signal of these logs."""
+    from .benchmark import load_all
+
+    healthy = decode_frames(load_all(healthy_path), architecture.database)
+    failing_chunks = list(parquet_source(failing_path)(axis.start, axis.start + axis.count))
+    if not len(healthy) or not failing_chunks:
+        return None
+    failing = decode_frames({k: np.concatenate([c[k] for c in failing_chunks]) for k in failing_chunks[0]}, architecture.database)
+    if not len(failing):
+        return None
+    baseline, passing = build_signal_baseline(windows_of(healthy), HEALTHY_LEARN_SHARE)
+    return locate_signals(failing, baseline, passing, axis, t0, BEFORE, AFTER)
 
 
 def _load_quality(parquet_path: Path | str) -> dict | None:

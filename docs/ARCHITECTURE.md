@@ -63,3 +63,10 @@ Replay ranks code lines for a failing test; Trace links requirements to architec
 names a sender ECU (from the DBC); that ECU names a software component; Replay can then rank functions in
 that component's tests and Trace can list the requirements that component derives from. The first link
 (message to ECU) is built. The other two are interfaces to build once a customer provides the component mapping.
+
+## Two rankings
+
+`rca.locate` ranks message ids from timing and payload bits (`windows.py`). With a DBC, `signals.locate_signals` ranks
+them again from decoded values: what a masquerade (an impostor keeping the timing) changes. Both use `rca.rank_flags`:
+Ochiai over failure windows against healthy windows plus the failing log's own earlier windows (self-reference). The
+brief states the signal-level lead and whether it agrees with the message-level one.

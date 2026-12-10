@@ -450,3 +450,19 @@ def test_deviation_no_more_frequent_than_before_is_not_ranked():
     failing = inject(other_drive(), "drop", 0x200, 300.0, np.random.default_rng(0))
     result = locate([failing.chunk], baseline, passing, Axis(0.0, 1.0, 400), 302.0)
     assert 0x500 not in result.top_ids(10)  # flagged in every second before and during: never a suspect
+
+
+def test_brief_reports_signal_level_lead_and_how_it_compares():
+    from errai_signals.signals import build_signal_baseline, locate_signals, windows_of
+
+    baseline, passing = build_signal_baseline(windows_of(signal_drive(600, 0)))
+    signal_result = locate_signals(signal_drive(300, 1, state_break_from=200.0), baseline, passing, Axis(0.0, 1.0, 301), 202.0)
+    capture = traffic()
+    source = memory_source(capture)
+    message_baseline = learn_baseline(source, 0.0, 200.0)
+    message_passing = count_healthy_flags(source, message_baseline, 200.0, 400.0)
+    failing = inject({k: v[capture["ts"] >= 200.0] for k, v in capture.items()}, "drop", 0x200, 300.0, np.random.default_rng(0))
+    result = locate([failing.chunk], message_baseline, message_passing, Axis(200.0, 1.0, 200), 302.0)
+    texts = [f.text for f in build_facts(result, signal_result=signal_result)]
+    line = next(t for t in texts if t.startswith("Decoded with the DBC"))
+    assert "0x30" in line and "a different message" in line

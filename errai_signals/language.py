@@ -58,6 +58,7 @@ def build_facts(
     quality: dict | None = None,
     failure_label: str = "the failure",
     dlt: DltContext | None = None,
+    signal_result: RcaResult | None = None,
 ) -> list[Fact]:
     """Atomic statements, each carrying every number it will ever be quoted with."""
     facts: list[Fact] = []
@@ -114,6 +115,22 @@ def build_facts(
     else:
         add("No DBC was supplied, so the sender and readers of this message are unknown.")
     add(result.next_test)
+    if signal_result is not None:
+        if signal_result.suspects:
+            lead = signal_result.suspects[0]
+            name = model.messages[lead.arb_id].name if model is not None and lead.arb_id in model.messages else f"0x{lead.arb_id:X}"
+            if lead.arb_id == top.arb_id:
+                verdict = "the same message as above, found independently"
+            elif lead.score < top.score:
+                verdict = "a different message, on weaker evidence than the suspect above"
+            else:
+                verdict = "a different message, on stronger evidence than the suspect above: check it too"
+            add(
+                f"Decoded with the DBC, message 0x{lead.arb_id:X} ({name}) {KIND_PHRASE[lead.kind]} "
+                f"(score {lead.score:.2f}); {verdict}."
+            )
+        else:
+            add("Decoded with the DBC, no signal deviated from its healthy behaviour around the failure more than before it.")
     if dlt is not None:
         if dlt.groups:
             top_group = dlt.groups[0]

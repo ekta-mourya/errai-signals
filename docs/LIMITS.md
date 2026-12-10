@@ -4,7 +4,7 @@
 
 - **Needs a healthy log of the same vehicle or test.** Without one there is no baseline and no ranking.
 - **Self-reference works best with at least 40 s of log before the failure** (30 s guard plus 10 windows). With 3 to 39 s, those seconds are used without the guard and the brief says so; a failure that began before them is then discounted. With under 3 s, differences between the two drives may be ranked too high, and the brief says that too.
-- **The healthy log must match the test conditions.** On ORNL ROAD, one healthy road drive as the baseline for attacks recorded on a dyno ranked the injected message in the top 10 for none of 26 captures. Use a healthy run from the same rig and test script.
+- **The healthy log must match the test conditions.** On ORNL ROAD, one healthy road drive as the baseline for attacks recorded on a dyno ranked the injected message first in none of 26 captures before self-reference could run (9 of 26 after it, from code 0109afd). Use a healthy run from the same rig and test script.
 - **Masquerade attacks** (a message replaced, its timing unchanged, its values within the healthy range) are weak at message level. Signal-level ranking (`errai_signals/signals.py`, needs a DBC) looks at decoded values instead; see RESULTS.md for ROAD. It finds an impostor through the signals it normally tracks: a signal with a single related partner ties with that partner, and a signal with no learned relation or state constraint can only be caught by leaving its healthy range.
 - **A failure that starts more than 30 s before it is noticed** is partly treated as normal for this drive. On the different-vehicle test, noticing 60 s late gives 68% first place instead of 87%.
 - **Bursty or scripted logs.** On a 309 s Nissan Leaf log the method found 0% of dropped messages: its messages
@@ -22,6 +22,8 @@
 - **The Dockerfile has not been run on a cluster.** It builds from `requirements.txt` and starts the CLI; nothing more is claimed.
 
 - **Signal-level `sig_frozen` is noisy on a parked or idling vehicle**: signals that move while driving stop legitimately and outrank a real impostor. **Attacks shorter than the 15 s failure window** are diluted. Both showed on the ROAD reverse-light test.
+
+- **Signal-level ranking reads the whole healthy log into memory** (the failing log only around the failure) and decodes each distinct payload once with cantools. Not yet measured on a multi-GB log.
 
 ## Next, in order
 

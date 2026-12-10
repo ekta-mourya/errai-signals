@@ -35,6 +35,7 @@ class ArchitectureModel:
     source: str
     messages: dict[int, MessageInfo] = field(default_factory=dict)
     repairs: list[str] = field(default_factory=list)  # edits needed before the file could be read
+    database: object = field(default=None, repr=False, compare=False)  # the cantools database, for decoding signals
 
     @property
     def nodes(self) -> list[str]:
@@ -117,7 +118,7 @@ def load_dbc(path: Path | str) -> ArchitectureModel:
     except Exception:
         text, repairs = _repair(text)
         database = cantools.database.load_string(text, "dbc", strict=False)
-    model = ArchitectureModel(source=Path(path).name, repairs=repairs)
+    model = ArchitectureModel(source=Path(path).name, repairs=repairs, database=database)
     for message in database.messages:
         receivers = sorted({r for signal in message.signals for r in (signal.receivers or [])})
         sender = message.senders[0] if message.senders else None

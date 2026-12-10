@@ -32,15 +32,6 @@
         "note": ""
       },
       {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "score": 0.1355815361366601,
-        "failing_windows": 10,
-        "passing_windows": 330,
-        "first_flag_time": 1700000399.0,
-        "note": ""
-      },
-      {
         "arb_id": 369,
         "kind": "frozen",
         "score": 0.1091089451179962,
@@ -50,57 +41,12 @@
         "note": ""
       },
       {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "score": 0.1013606067599229,
-        "failing_windows": 6,
-        "passing_windows": 213,
-        "first_flag_time": 1700000401.0,
-        "note": ""
-      },
-      {
         "arb_id": 72,
         "kind": "stuck_bit",
         "score": 0.09901475429766744,
         "failing_windows": 4,
         "passing_windows": 98,
         "first_flag_time": 1700000405.0,
-        "note": ""
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "score": 0.07580980435789034,
-        "failing_windows": 4,
-        "passing_windows": 170,
-        "first_flag_time": 1700000398.0,
-        "note": ""
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "score": 0.05157106231293967,
-        "failing_windows": 2,
-        "passing_windows": 92,
-        "first_flag_time": 1700000399.0,
-        "note": ""
-      },
-      {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "score": 0.03077287274483318,
-        "failing_windows": 1,
-        "passing_windows": 65,
-        "first_flag_time": 1700000398.0,
-        "note": ""
-      },
-      {
-        "arb_id": 373,
-        "kind": "frozen",
-        "score": 0.026352313834736494,
-        "failing_windows": 1,
-        "passing_windows": 89,
-        "first_flag_time": 1700000397.0,
         "note": ""
       }
     ],
@@ -115,61 +61,13 @@
         "end": 1700000378.0
       },
       {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000372.0,
-        "end": 1700000373.0
-      },
-      {
-        "arb_id": 373,
-        "kind": "frozen",
-        "start": 1700000373.0,
-        "end": 1700000374.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000373.0,
-        "end": 1700000374.0
-      },
-      {
         "arb_id": 126,
         "kind": "stuck_bit",
         "start": 1700000374.0,
         "end": 1700000376.0
       },
       {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000374.0,
-        "end": 1700000376.0
-      },
-      {
         "arb_id": 72,
-        "kind": "stuck_bit",
-        "start": 1700000375.0,
-        "end": 1700000376.0
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000375.0,
-        "end": 1700000376.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000375.0,
-        "end": 1700000376.0
-      },
-      {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000375.0,
-        "end": 1700000376.0
-      },
-      {
-        "arb_id": 943,
         "kind": "stuck_bit",
         "start": 1700000375.0,
         "end": 1700000376.0
@@ -179,36 +77,6 @@
         "kind": "stuck_bit",
         "start": 1700000377.0,
         "end": 1700000378.0
-      },
-      {
-        "arb_id": 373,
-        "kind": "frozen",
-        "start": 1700000377.0,
-        "end": 1700000378.0
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000377.0,
-        "end": 1700000378.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000377.0,
-        "end": 1700000378.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000377.0,
-        "end": 1700000378.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000377.0,
-        "end": 1700000380.0
       },
       {
         "arb_id": 369,
@@ -223,46 +91,10 @@
         "end": 1700000380.0
       },
       {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000379.0,
-        "end": 1700000380.0
-      },
-      {
-        "arb_id": 373,
-        "kind": "frozen",
-        "start": 1700000380.0,
-        "end": 1700000381.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000381.0,
-        "end": 1700000382.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000382.0,
-        "end": 1700000383.0
-      },
-      {
         "arb_id": 126,
         "kind": "stuck_bit",
         "start": 1700000383.0,
         "end": 1700000384.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000383.0,
-        "end": 1700000390.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000384.0,
-        "end": 1700000386.0
       },
       {
         "arb_id": 126,
@@ -289,40 +121,10 @@
         "end": 1700000402.0
       },
       {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000388.0,
-        "end": 1700000389.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000388.0,
-        "end": 1700000389.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000389.0,
-        "end": 1700000390.0
-      },
-      {
         "arb_id": 72,
         "kind": "stuck_bit",
         "start": 1700000391.0,
         "end": 1700000392.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000391.0,
-        "end": 1700000392.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000392.0,
-        "end": 1700000397.0
       },
       {
         "arb_id": 72,
@@ -337,46 +139,10 @@
         "end": 1700000395.0
       },
       {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000393.0,
-        "end": 1700000394.0
-      },
-      {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000393.0,
-        "end": 1700000394.0
-      },
-      {
         "arb_id": 72,
         "kind": "stuck_bit",
         "start": 1700000395.0,
         "end": 1700000396.0
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000395.0,
-        "end": 1700000396.0
-      },
-      {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000395.0,
-        "end": 1700000397.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000395.0,
-        "end": 1700000397.0
-      },
-      {
-        "arb_id": 373,
-        "kind": "frozen",
-        "start": 1700000396.0,
-        "end": 1700000398.0
       },
       {
         "arb_id": 369,
@@ -397,52 +163,10 @@
         "end": 1700000399.0
       },
       {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000398.0,
-        "end": 1700000399.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000398.0,
-        "end": 1700000399.0
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000399.0,
-        "end": 1700000400.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000399.0,
-        "end": 1700000400.0
-      },
-      {
         "arb_id": 126,
         "kind": "silent",
         "start": 1700000400.0,
         "end": 1700000432.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000401.0,
-        "end": 1700000402.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000401.0,
-        "end": 1700000402.0
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000402.0,
-        "end": 1700000403.0
       },
       {
         "arb_id": 516,
@@ -451,37 +175,13 @@
         "end": 1700000405.0
       },
       {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000403.0,
-        "end": 1700000406.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000403.0,
-        "end": 1700000404.0
-      },
-      {
         "arb_id": 72,
         "kind": "stuck_bit",
         "start": 1700000405.0,
         "end": 1700000406.0
       },
       {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000405.0,
-        "end": 1700000412.0
-      },
-      {
         "arb_id": 516,
-        "kind": "stuck_bit",
-        "start": 1700000406.0,
-        "end": 1700000407.0
-      },
-      {
-        "arb_id": 943,
         "kind": "stuck_bit",
         "start": 1700000406.0,
         "end": 1700000407.0
@@ -493,12 +193,6 @@
         "end": 1700000408.0
       },
       {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000407.0,
-        "end": 1700000408.0
-      },
-      {
         "arb_id": 72,
         "kind": "stuck_bit",
         "start": 1700000408.0,
@@ -515,18 +209,6 @@
         "kind": "stuck_bit",
         "start": 1700000408.0,
         "end": 1700000409.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000408.0,
-        "end": 1700000410.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000409.0,
-        "end": 1700000410.0
       },
       {
         "arb_id": 516,
@@ -547,46 +229,10 @@
         "end": 1700000413.0
       },
       {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000413.0,
-        "end": 1700000415.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000413.0,
-        "end": 1700000418.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000413.0,
-        "end": 1700000414.0
-      },
-      {
         "arb_id": 516,
         "kind": "stuck_bit",
         "start": 1700000414.0,
         "end": 1700000415.0
-      },
-      {
-        "arb_id": 373,
-        "kind": "frozen",
-        "start": 1700000415.0,
-        "end": 1700000417.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000415.0,
-        "end": 1700000416.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000415.0,
-        "end": 1700000418.0
       },
       {
         "arb_id": 369,
@@ -601,55 +247,19 @@
         "end": 1700000419.0
       },
       {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000416.0,
-        "end": 1700000417.0
-      },
-      {
         "arb_id": 369,
         "kind": "stuck_bit",
         "start": 1700000417.0,
         "end": 1700000418.0
       },
       {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000418.0,
-        "end": 1700000421.0
-      },
-      {
-        "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000419.0,
-        "end": 1700000420.0
-      },
-      {
         "arb_id": 516,
         "kind": "stuck_bit",
         "start": 1700000420.0,
         "end": 1700000423.0
       },
       {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000420.0,
-        "end": 1700000421.0
-      },
-      {
         "arb_id": 72,
-        "kind": "stuck_bit",
-        "start": 1700000422.0,
-        "end": 1700000423.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000422.0,
-        "end": 1700000424.0
-      },
-      {
-        "arb_id": 943,
         "kind": "stuck_bit",
         "start": 1700000422.0,
         "end": 1700000423.0
@@ -665,24 +275,6 @@
         "kind": "stuck_bit",
         "start": 1700000424.0,
         "end": 1700000430.0
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000424.0,
-        "end": 1700000425.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000424.0,
-        "end": 1700000425.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000424.0,
-        "end": 1700000425.0
       },
       {
         "arb_id": 72,
@@ -695,42 +287,6 @@
         "kind": "stuck_bit",
         "start": 1700000426.0,
         "end": 1700000427.0
-      },
-      {
-        "arb_id": 943,
-        "kind": "stuck_bit",
-        "start": 1700000426.0,
-        "end": 1700000427.0
-      },
-      {
-        "arb_id": 524,
-        "kind": "stuck_bit",
-        "start": 1700000427.0,
-        "end": 1700000428.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000427.0,
-        "end": 1700000428.0
-      },
-      {
-        "arb_id": 535,
-        "kind": "stuck_bit",
-        "start": 1700000429.0,
-        "end": 1700000430.0
-      },
-      {
-        "arb_id": 570,
-        "kind": "stuck_bit",
-        "start": 1700000429.0,
-        "end": 1700000432.0
-      },
-      {
-        "arb_id": 373,
-        "kind": "frozen",
-        "start": 1700000431.0,
-        "end": 1700000432.0
       },
       {
         "arb_id": 516,
@@ -740,8 +296,1570 @@
       }
     ],
     "reference_windows": 265,
+    "reference_mode": "long",
     "drive_specific_ids": [
       516,
+      570
+    ]
+  },
+  "signal_result": {
+    "t0": 1700000402.0,
+    "failing_window_count": 16,
+    "passing_window_count": 505,
+    "suspects": [
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "score": 0.23483410915693106,
+        "failing_windows": 15,
+        "passing_windows": 240,
+        "first_flag_time": 1700000397.0,
+        "note": ""
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "score": 0.17407765595569785,
+        "failing_windows": 8,
+        "passing_windows": 124,
+        "first_flag_time": 1700000397.0,
+        "note": ""
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "score": 0.15843755557440742,
+        "failing_windows": 7,
+        "passing_windows": 115,
+        "first_flag_time": 1700000399.0,
+        "note": ""
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "score": 0.10309826235529032,
+        "failing_windows": 5,
+        "passing_windows": 142,
+        "first_flag_time": 1700000400.0,
+        "note": ""
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "score": 0.10138838820672659,
+        "failing_windows": 5,
+        "passing_windows": 147,
+        "first_flag_time": 1700000406.0,
+        "note": ""
+      }
+    ],
+    "confidence": 0.148,
+    "log_start": 1700000102.0,
+    "next_test": "Verify id 0x20C first (sig_relation): compare this signal with the signals it normally tracks; check which source disagrees with the others.",
+    "episodes": [
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000102.0,
+        "end": 1700000103.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000102.0,
+        "end": 1700000105.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000102.0,
+        "end": 1700000105.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000104.0,
+        "end": 1700000110.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000105.0,
+        "end": 1700000107.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000106.0,
+        "end": 1700000110.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000106.0,
+        "end": 1700000115.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000106.0,
+        "end": 1700000112.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000109.0,
+        "end": 1700000113.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000110.0,
+        "end": 1700000115.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000115.0,
+        "end": 1700000116.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000115.0,
+        "end": 1700000118.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000116.0,
+        "end": 1700000124.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000116.0,
+        "end": 1700000122.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000119.0,
+        "end": 1700000124.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000120.0,
+        "end": 1700000121.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000122.0,
+        "end": 1700000128.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000122.0,
+        "end": 1700000126.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000124.0,
+        "end": 1700000126.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000125.0,
+        "end": 1700000134.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000125.0,
+        "end": 1700000129.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000126.0,
+        "end": 1700000130.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000129.0,
+        "end": 1700000135.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000131.0,
+        "end": 1700000137.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000133.0,
+        "end": 1700000135.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000135.0,
+        "end": 1700000140.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000135.0,
+        "end": 1700000143.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000137.0,
+        "end": 1700000141.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000139.0,
+        "end": 1700000140.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000140.0,
+        "end": 1700000143.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000141.0,
+        "end": 1700000144.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000141.0,
+        "end": 1700000147.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000142.0,
+        "end": 1700000143.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000143.0,
+        "end": 1700000145.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000144.0,
+        "end": 1700000162.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000144.0,
+        "end": 1700000150.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000145.0,
+        "end": 1700000147.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000145.0,
+        "end": 1700000146.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000147.0,
+        "end": 1700000153.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000152.0,
+        "end": 1700000154.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000153.0,
+        "end": 1700000155.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000153.0,
+        "end": 1700000157.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000154.0,
+        "end": 1700000160.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000156.0,
+        "end": 1700000160.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000156.0,
+        "end": 1700000162.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000160.0,
+        "end": 1700000165.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000162.0,
+        "end": 1700000164.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000163.0,
+        "end": 1700000171.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000165.0,
+        "end": 1700000168.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000166.0,
+        "end": 1700000172.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000169.0,
+        "end": 1700000173.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000169.0,
+        "end": 1700000175.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000171.0,
+        "end": 1700000173.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000172.0,
+        "end": 1700000181.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000172.0,
+        "end": 1700000176.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000173.0,
+        "end": 1700000178.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000174.0,
+        "end": 1700000175.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000178.0,
+        "end": 1700000181.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000179.0,
+        "end": 1700000185.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000181.0,
+        "end": 1700000182.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000181.0,
+        "end": 1700000187.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000182.0,
+        "end": 1700000190.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000183.0,
+        "end": 1700000184.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000184.0,
+        "end": 1700000185.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000185.0,
+        "end": 1700000191.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000185.0,
+        "end": 1700000188.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000185.0,
+        "end": 1700000187.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000188.0,
+        "end": 1700000192.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000189.0,
+        "end": 1700000190.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000190.0,
+        "end": 1700000192.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000190.0,
+        "end": 1700000193.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000191.0,
+        "end": 1700000200.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000192.0,
+        "end": 1700000197.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000194.0,
+        "end": 1700000200.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000198.0,
+        "end": 1700000203.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000199.0,
+        "end": 1700000201.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000200.0,
+        "end": 1700000204.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000201.0,
+        "end": 1700000209.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000202.0,
+        "end": 1700000206.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000202.0,
+        "end": 1700000203.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000204.0,
+        "end": 1700000207.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000204.0,
+        "end": 1700000210.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000207.0,
+        "end": 1700000212.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000208.0,
+        "end": 1700000209.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000209.0,
+        "end": 1700000211.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000210.0,
+        "end": 1700000216.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000210.0,
+        "end": 1700000228.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000215.0,
+        "end": 1700000218.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000216.0,
+        "end": 1700000220.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000217.0,
+        "end": 1700000223.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000218.0,
+        "end": 1700000220.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000219.0,
+        "end": 1700000223.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000219.0,
+        "end": 1700000225.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000223.0,
+        "end": 1700000228.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000228.0,
+        "end": 1700000230.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000228.0,
+        "end": 1700000231.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000229.0,
+        "end": 1700000237.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000229.0,
+        "end": 1700000235.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000230.0,
+        "end": 1700000231.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000232.0,
+        "end": 1700000237.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000232.0,
+        "end": 1700000238.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000235.0,
+        "end": 1700000241.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000235.0,
+        "end": 1700000239.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000237.0,
+        "end": 1700000239.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000238.0,
+        "end": 1700000247.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000241.0,
+        "end": 1700000243.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000242.0,
+        "end": 1700000248.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000244.0,
+        "end": 1700000250.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000246.0,
+        "end": 1700000248.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000247.0,
+        "end": 1700000251.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000248.0,
+        "end": 1700000253.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000248.0,
+        "end": 1700000256.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000249.0,
+        "end": 1700000250.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000251.0,
+        "end": 1700000254.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000252.0,
+        "end": 1700000253.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000253.0,
+        "end": 1700000256.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000254.0,
+        "end": 1700000260.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000255.0,
+        "end": 1700000256.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000256.0,
+        "end": 1700000258.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000257.0,
+        "end": 1700000266.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000257.0,
+        "end": 1700000263.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000258.0,
+        "end": 1700000260.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000261.0,
+        "end": 1700000266.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000263.0,
+        "end": 1700000267.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000265.0,
+        "end": 1700000267.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000266.0,
+        "end": 1700000269.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000266.0,
+        "end": 1700000270.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000267.0,
+        "end": 1700000275.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000267.0,
+        "end": 1700000273.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000269.0,
+        "end": 1700000275.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000273.0,
+        "end": 1700000279.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000275.0,
+        "end": 1700000277.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000276.0,
+        "end": 1700000294.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000278.0,
+        "end": 1700000281.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000279.0,
+        "end": 1700000283.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000280.0,
+        "end": 1700000285.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000282.0,
+        "end": 1700000286.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000282.0,
+        "end": 1700000288.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000284.0,
+        "end": 1700000286.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000286.0,
+        "end": 1700000291.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000287.0,
+        "end": 1700000288.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000291.0,
+        "end": 1700000294.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000292.0,
+        "end": 1700000298.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000293.0,
+        "end": 1700000294.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000294.0,
+        "end": 1700000296.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000294.0,
+        "end": 1700000300.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000295.0,
+        "end": 1700000298.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000295.0,
+        "end": 1700000303.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000296.0,
+        "end": 1700000297.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000297.0,
+        "end": 1700000298.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000298.0,
+        "end": 1700000304.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000298.0,
+        "end": 1700000303.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000299.0,
+        "end": 1700000300.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000303.0,
+        "end": 1700000305.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000303.0,
+        "end": 1700000306.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000304.0,
+        "end": 1700000313.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000305.0,
+        "end": 1700000311.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000307.0,
+        "end": 1700000313.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000310.0,
+        "end": 1700000314.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000311.0,
+        "end": 1700000316.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000312.0,
+        "end": 1700000314.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000313.0,
+        "end": 1700000317.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000314.0,
+        "end": 1700000322.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000315.0,
+        "end": 1700000319.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000317.0,
+        "end": 1700000323.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000318.0,
+        "end": 1700000319.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000320.0,
+        "end": 1700000326.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000322.0,
+        "end": 1700000324.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000323.0,
+        "end": 1700000329.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000323.0,
+        "end": 1700000332.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000326.0,
+        "end": 1700000330.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000329.0,
+        "end": 1700000331.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000329.0,
+        "end": 1700000333.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000330.0,
+        "end": 1700000336.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000331.0,
+        "end": 1700000333.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000332.0,
+        "end": 1700000338.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000333.0,
+        "end": 1700000341.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000336.0,
+        "end": 1700000341.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000340.0,
+        "end": 1700000341.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000341.0,
+        "end": 1700000343.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000341.0,
+        "end": 1700000344.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000342.0,
+        "end": 1700000345.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000342.0,
+        "end": 1700000350.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000342.0,
+        "end": 1700000348.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000345.0,
+        "end": 1700000349.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000345.0,
+        "end": 1700000351.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000346.0,
+        "end": 1700000347.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000349.0,
+        "end": 1700000354.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000350.0,
+        "end": 1700000352.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000351.0,
+        "end": 1700000360.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000354.0,
+        "end": 1700000358.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000355.0,
+        "end": 1700000361.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000357.0,
+        "end": 1700000361.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000357.0,
+        "end": 1700000363.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000359.0,
+        "end": 1700000360.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000360.0,
+        "end": 1700000361.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000361.0,
+        "end": 1700000367.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000361.0,
+        "end": 1700000369.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000361.0,
+        "end": 1700000364.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000365.0,
+        "end": 1700000366.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000366.0,
+        "end": 1700000369.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000368.0,
+        "end": 1700000373.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000369.0,
+        "end": 1700000371.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000370.0,
+        "end": 1700000379.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000370.0,
+        "end": 1700000376.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000371.0,
+        "end": 1700000373.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000373.0,
+        "end": 1700000377.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000374.0,
+        "end": 1700000379.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000376.0,
+        "end": 1700000380.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000378.0,
+        "end": 1700000380.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000379.0,
+        "end": 1700000382.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000380.0,
+        "end": 1700000388.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000380.0,
+        "end": 1700000386.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000382.0,
+        "end": 1700000388.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000386.0,
+        "end": 1700000392.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000388.0,
+        "end": 1700000390.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000389.0,
+        "end": 1700000393.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000389.0,
+        "end": 1700000407.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000391.0,
+        "end": 1700000394.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000392.0,
+        "end": 1700000396.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000393.0,
+        "end": 1700000399.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_state",
+        "start": 1700000395.0,
+        "end": 1700000401.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000397.0,
+        "end": 1700000399.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000399.0,
+        "end": 1700000404.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000400.0,
+        "end": 1700000401.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000403.0,
+        "end": 1700000404.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000404.0,
+        "end": 1700000407.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000405.0,
+        "end": 1700000408.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000405.0,
+        "end": 1700000411.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000406.0,
+        "end": 1700000407.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000407.0,
+        "end": 1700000409.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000408.0,
+        "end": 1700000416.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000408.0,
+        "end": 1700000411.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000409.0,
+        "end": 1700000410.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000410.0,
+        "end": 1700000411.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000411.0,
+        "end": 1700000417.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000412.0,
+        "end": 1700000413.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000415.0,
+        "end": 1700000416.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000416.0,
+        "end": 1700000418.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000417.0,
+        "end": 1700000419.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000417.0,
+        "end": 1700000426.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000418.0,
+        "end": 1700000424.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_frozen",
+        "start": 1700000420.0,
+        "end": 1700000424.0
+      },
+      {
+        "arb_id": 560,
+        "kind": "sig_frozen",
+        "start": 1700000423.0,
+        "end": 1700000427.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_state",
+        "start": 1700000424.0,
+        "end": 1700000429.0
+      },
+      {
+        "arb_id": 369,
+        "kind": "sig_frozen",
+        "start": 1700000426.0,
+        "end": 1700000427.0
+      },
+      {
+        "arb_id": 524,
+        "kind": "sig_relation",
+        "start": 1700000427.0,
+        "end": 1700000432.0
+      },
+      {
+        "arb_id": 516,
+        "kind": "sig_frozen",
+        "start": 1700000428.0,
+        "end": 1700000432.0
+      },
+      {
+        "arb_id": 943,
+        "kind": "sig_state",
+        "start": 1700000430.0,
+        "end": 1700000432.0
+      }
+    ],
+    "reference_windows": 265,
+    "reference_mode": "long",
+    "drive_specific_ids": [
+      72,
+      126,
+      373,
+      524,
+      535,
       570
     ]
   },
@@ -765,6 +1883,10 @@
     {
       "id": "F5",
       "text": "Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again."
+    },
+    {
+      "id": "F6",
+      "text": "Decoded with the DBC, message 0x20C (AWD_Torque_Data) carried a decoded signal that no longer tracked the signals it normally follows (score 0.23); a different message, on weaker evidence than the suspect above."
     }
   ],
   "brief_written_by": "template",

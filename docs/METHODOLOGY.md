@@ -60,3 +60,18 @@ A message's score is the best of its deviation types. Confidence is half the top
 - **Parameters** (window 1 s, +2 s notice delay, 5 s and 10 s margins) were set once and are not tuned per vehicle.
 - **Attack files with many attack ids** (fuzzy, replay) are easy by chance; the random column shows how easy.
 - **The scored half-capture baseline fails on bursty, event-driven logs** (see the Leaf result in RESULTS.md).
+
+## 7. Self-reference and the no-increase rule (10 Dec 2026)
+
+The healthy log is usually another drive. Windows of the failing log before the failure are added to the passing
+windows: 30 s before the failing windows when at least 10 such windows exist ("long"), otherwise all windows before
+the failing windows if there are at least 3 ("short"). A deviation no more frequent during the failure than in those
+reference windows is not ranked. Tests: `benchmarks/run_cross_capture.py` (sibling-vehicle baseline; `--early` for a
+short lead-in), ORNL ROAD (`benchmarks/run_road_ornl.py`).
+
+## 8. Signal-level ranking (10 Dec 2026)
+
+With a DBC, frames are decoded (`signals.decode_frames`) and ranked on decoded values (`signals.py`): range, frozen,
+broken relations between continuous signals (|r| >= 0.95, residual over 3x the healthy 99.9th percentile), and state
+combinations never seen together (where the missing combination was expected at least 20 times). Same scoring and
+self-reference. Protocol and the development/test split: `docs/MASQUERADE_PROTOCOL.md`.

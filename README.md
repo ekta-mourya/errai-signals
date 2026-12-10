@@ -43,7 +43,7 @@ on ROAD ranks the right message first in about 0.2 of 26 captures. [docs/RESULTS
 | | |
 |---|---|
 | **In** | CAN logs: `candump`/SocketCAN `.log`, OVMS `.crtd`, AutoCAN-style `.csv`, Vector `.asc`/`.blf`, PEAK `.trc`. DLT `.dlt` logs. MDF4 `.mf4`. DBC files. A *healthy* log of the same vehicle, recorded under the same conditions |
-| **Out** | `findings.json` (ranked suspects with the evidence behind each), `brief.md` (the language layer), `timeline.svg`, `*.quality.json` (what was wrong with the data) |
+| **Out** | `findings.json` (ranked suspects with the evidence behind each; with `--dbc`, a second, signal-level ranking from decoded values), `brief.md` (the language layer), `timeline.svg`, `*.quality.json` (what was wrong with the data) |
 | **Runs on** | a laptop or a cluster node, no network, no GPU, no language model required |
 
 Example from the demo (synthetic traffic generated from a real DBC, see
@@ -67,7 +67,7 @@ Example from the demo (synthetic traffic generated from a real DBC, see
 
 ```bash
 pip install -r requirements.txt
-python -m pytest tests -q                                   # 33 tests
+python -m pytest tests -q                                   # 38 tests
 
 # 1. logs -> Parquet plus a data-quality report
 python -m errai_signals ingest drive.blf healthy.blf ecu.dlt --out parquet/
