@@ -109,3 +109,18 @@ These figures come from the code of 7 Dec 2026, before self-reference (section 3
 | Top 3, captures with 3 or fewer attack ids | 31 of 116 | 62 of 116 | 7.5 |
 
 Most common first suspect, A: 0x2 (42), 0xAA (38), 0xC7 (32). B: 0x2 (42), 0xC9 (16), 0x3E9 (14).
+
+## ORNL ROAD: held-out test
+
+Protocol fixed before the run (`benchmarks/run_road_ornl.py`); nothing was designed or tuned on ROAD. Truth is the injected id from `capture_metadata.json`. The failure is noticed 2 s after the injection starts. Single baseline: the longest ambient drive (`ambient_highway_street_driving_long`). Pooled: all 12 ambient drives.
+
+Scored 26 attack captures; skipped 7 with no injected message id (accelerator attacks inject none; fuzzing injects random ids).
+
+| Baseline | Self-reference | Injected id ranked first | In the top 3 |
+|---|---|---|---|
+| one ambient drive | off (7 Dec) | 0 of 26 | 0 of 26 |
+| one ambient drive | **on** | 0 of 26 | 0 of 26 |
+| all ambient drives | off | 13 of 26 | 19 of 26 |
+| all ambient drives | on | 13 of 26 | 19 of 26 |
+
+Random guessing: 0.2 first. 26 captures start less than 40 s before the injection, so self-reference could not be used on them and they are scored as without it.

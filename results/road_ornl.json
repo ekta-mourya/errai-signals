@@ -1,0 +1,745 @@
+{
+ "baseline_single": "ambient_highway_street_driving_long",
+ "ambient_captures": 12,
+ "rows": [
+  {
+   "capture": "correlated_signal_attack_1",
+   "truth": "0x6E0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 9.2,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_1_masquerade",
+   "truth": "0x6E0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 9.2,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_2",
+   "truth": "0x6E0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 6.8,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_2_masquerade",
+   "truth": "0x6E0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 6.8,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_3",
+   "truth": "0x6E0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 4.3,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_3_masquerade",
+   "truth": "0x6E0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 4.3,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 2,
+    "top": "0x6FC",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_engine_coolant_temp_attack",
+   "truth": "0x4E7",
+   "ids_in_run": 106,
+   "seconds_before_injection": 20.0,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0x4E7",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0x4E7",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_engine_coolant_temp_attack_masquerade",
+   "truth": "0x4E7",
+   "ids_in_run": 106,
+   "seconds_before_injection": 20.0,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x2A3",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x2A3",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_1",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 42.0,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_1_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 42.0,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_2",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 16.0,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_2_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 16.0,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_3",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 9.5,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_3_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 9.5,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_1",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 16.6,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0xBA",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0xBA",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_1_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 16.6,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0xBA",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0xBA",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_2",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 13.2,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_2_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 13.2,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_3",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 16.5,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_3_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 16.5,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_1",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 18.9,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_1_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 18.9,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_2",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 20.4,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_2_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 20.4,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x207",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_3",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 23.1,
+   "masquerade": false,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 0
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_3_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 106,
+   "seconds_before_injection": 23.1,
+   "masquerade": true,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "reference_windows": 0
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x125",
+    "reference_windows": 0
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x125",
+    "reference_windows": 0
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "capture": "accelerator_attack_drive_1",
+   "reason": "no injected id",
+   "injection_id": null
+  },
+  {
+   "capture": "accelerator_attack_drive_2",
+   "reason": "no injected id",
+   "injection_id": null
+  },
+  {
+   "capture": "accelerator_attack_reverse_1",
+   "reason": "no injected id",
+   "injection_id": null
+  },
+  {
+   "capture": "accelerator_attack_reverse_2",
+   "reason": "no injected id",
+   "injection_id": null
+  },
+  {
+   "capture": "fuzzing_attack_1",
+   "reason": "no injected id",
+   "injection_id": "XXX"
+  },
+  {
+   "capture": "fuzzing_attack_2",
+   "reason": "no injected id",
+   "injection_id": "XXX"
+  },
+  {
+   "capture": "fuzzing_attack_3",
+   "reason": "no injected id",
+   "injection_id": "XXX"
+  }
+ ]
+}
