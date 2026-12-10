@@ -1,4 +1,5 @@
 {
+ "code_version": "0109afd",
  "baseline_single": "ambient_highway_street_driving_long",
  "ambient_captures": 12,
  "rows": [
@@ -11,22 +12,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 2,
+    "top": "0x280",
+    "reference_windows": 6,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
-    "rank": 2,
-    "top": "0x6FC",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0x6E0",
+    "reference_windows": 6,
+    "reference_mode": "short"
    }
   },
   {
@@ -38,22 +43,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 2,
+    "top": "0x280",
+    "reference_windows": 6,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
-    "rank": 2,
-    "top": "0x6FC",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0x6E0",
+    "reference_windows": 6,
+    "reference_mode": "short"
    }
   },
   {
@@ -65,22 +74,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 3,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 3,
+    "reference_mode": "short"
    }
   },
   {
@@ -92,22 +105,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 3,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 3,
+    "reference_mode": "short"
    }
   },
   {
@@ -119,22 +136,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_plain": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    }
   },
   {
@@ -146,22 +167,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_plain": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 2,
     "top": "0x6FC",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    }
   },
   {
@@ -173,22 +198,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0x4E7",
+    "reference_windows": 16,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0x4E7",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0x4E7",
-    "reference_windows": 0
+    "reference_windows": 16,
+    "reference_mode": "short"
    }
   },
   {
@@ -200,22 +229,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 16,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": null,
     "top": "0x2A3",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": null,
     "top": "0x2A3",
-    "reference_windows": 0
+    "reference_windows": 16,
+    "reference_mode": "short"
    }
   },
   {
@@ -227,22 +260,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 39,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 39,
+    "reference_mode": "short"
    }
   },
   {
@@ -254,22 +291,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "top": "0x280",
+    "reference_windows": 39,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 39,
+    "reference_mode": "short"
    }
   },
   {
@@ -281,22 +322,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 13,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    }
   },
   {
@@ -308,22 +353,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "top": "0x4FD",
+    "reference_windows": 13,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    }
   },
   {
@@ -335,22 +384,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 6,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 6,
+    "reference_mode": "short"
    }
   },
   {
@@ -362,22 +415,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 6,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 6,
+    "reference_mode": "short"
    }
   },
   {
@@ -389,22 +446,26 @@
    "single_plain": {
     "rank": null,
     "top": "0xBA",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0xBA",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    }
   },
   {
@@ -416,22 +477,26 @@
    "single_plain": {
     "rank": null,
     "top": "0xBA",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
     "top": "0xBA",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    }
   },
   {
@@ -443,22 +508,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 10,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 10,
+    "reference_mode": "short"
    }
   },
   {
@@ -470,22 +539,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "top": "0x274",
+    "reference_windows": 10,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 10,
+    "reference_mode": "short"
    }
   },
   {
@@ -497,22 +570,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 13,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    }
   },
   {
@@ -524,22 +601,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "top": "0x274",
+    "reference_windows": 13,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 13,
+    "reference_mode": "short"
    }
   },
   {
@@ -551,22 +632,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 15,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 15,
+    "reference_mode": "short"
    }
   },
   {
@@ -578,22 +663,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "top": "0x4FD",
+    "reference_windows": 15,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 15,
+    "reference_mode": "short"
    }
   },
   {
@@ -605,22 +694,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 17,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 17,
+    "reference_mode": "short"
    }
   },
   {
@@ -632,22 +725,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "top": "0x4FD",
+    "reference_windows": 17,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": null,
     "top": "0x207",
-    "reference_windows": 0
+    "reference_windows": 17,
+    "reference_mode": "short"
    }
   },
   {
@@ -659,22 +756,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "rank": 1,
+    "top": "0xD0",
+    "reference_windows": 20,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": 1,
     "top": "0xD0",
-    "reference_windows": 0
+    "reference_windows": 20,
+    "reference_mode": "short"
    }
   },
   {
@@ -686,22 +787,26 @@
    "single_plain": {
     "rank": null,
     "top": "0x3A",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "single_self": {
     "rank": null,
-    "top": "0x3A",
-    "reference_windows": 0
+    "top": "0x4FD",
+    "reference_windows": 20,
+    "reference_mode": "short"
    },
    "pooled_plain": {
     "rank": null,
     "top": "0x125",
-    "reference_windows": 0
+    "reference_windows": 0,
+    "reference_mode": "none"
    },
    "pooled_self": {
     "rank": null,
     "top": "0x125",
-    "reference_windows": 0
+    "reference_windows": 20,
+    "reference_mode": "short"
    }
   }
  ],
