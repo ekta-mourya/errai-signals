@@ -391,3 +391,62 @@ def test_ids_on_several_buses_are_counted_not_hidden(tmp_path):
     report = ingest_file(log, tmp_path / "out")
     assert report.quality.ids_on_several_streams == 1          # only 0x123 is on several streams; 0x456 is not
     assert report.quality.ids_on_several_streams_examples == [0x123]
+
+
+def signal_drive(seconds: int, seed: int, impostor_from: float | None = None, state_break_from: float | None = None):
+    """Four messages: 0x10, 0x18 and 0x20 carry speeds that track each other, 0x30 carries gear and light states.
+
+    With `impostor_from`, 0x20's speed is replaced by a value inside its healthy range that no longer tracks 0x10.
+    With `state_break_from`, 0x30 reports the light on while the gear is not reverse."""
+    from errai_signals.signals import SignalTable
+
+    rng = np.random.default_rng(seed)
+    t = np.arange(0, seconds, 0.05)
+    speed = 60 + 40 * np.sin(t / 15 + seed)
+    rows_ts, rows_id, rows_val = [], [], []
+    for arb_id, value in ((0x10, speed), (0x18, 0.5 * speed - 3), (0x20, 2.0 * speed + 5)):
+        v = value + rng.normal(0, 0.2, len(t))
+        if arb_id == 0x20 and impostor_from is not None:
+            late = t >= impostor_from
+            v[late] = 2.0 * 60 + 5  # constant, inside the healthy range
+        rows_ts.append(t)
+        rows_id.append(np.full(len(t), arb_id))
+        rows_val.append(np.stack([v, np.full(len(t), np.nan)], axis=1))
+    gear = (np.floor(t / 20) % 2).astype(np.float32)  # 1 = reverse
+    light = gear.copy()
+    if state_break_from is not None:
+        light[(t >= state_break_from) & (gear == 0)] = 1
+    rows_ts.append(t)
+    rows_id.append(np.full(len(t), 0x30))
+    rows_val.append(np.stack([gear, light], axis=1))
+    ts = np.concatenate(rows_ts)
+    order = np.argsort(ts, kind="stable")
+    return SignalTable(ts[order], np.concatenate(rows_id)[order], np.concatenate(rows_val).astype(np.float32)[order])
+
+
+@pytest.mark.parametrize("which", ["impostor", "state"])
+def test_signal_level_finds_a_masquerade(which):
+    from errai_signals.signals import build_signal_baseline, locate_signals, windows_of
+
+    healthy = windows_of(signal_drive(600, 0))
+    baseline, passing = build_signal_baseline(healthy)
+    assert baseline.relations and baseline.constraints
+    kwargs = {"impostor_from": 200.0} if which == "impostor" else {"state_break_from": 200.0}
+    run = signal_drive(300, 1, **kwargs)
+    axis = Axis(0.0, 1.0, 301)
+    result = locate_signals(run, baseline, passing, axis, 202.0)
+    if which == "impostor":
+        assert result.suspects[0].arb_id == 0x20  # the impostor, not 0x10 or 0x18 whose single broken relation is outvoted
+        assert {0x10, 0x18}.isdisjoint(result.top_ids(1))
+    else:
+        assert (result.suspects[0].arb_id, result.suspects[0].kind) == (0x30, "sig_state")
+
+
+def test_deviation_no_more_frequent_than_before_is_not_ranked():
+    healthy = traffic()
+    source = memory_source(healthy)
+    baseline = learn_baseline(source, 0.0, 240.0)
+    passing = count_healthy_flags(source, baseline, 240.0, 400.0)
+    failing = inject(other_drive(), "drop", 0x200, 300.0, np.random.default_rng(0))
+    result = locate([failing.chunk], baseline, passing, Axis(0.0, 1.0, 400), 302.0)
+    assert 0x500 not in result.top_ids(10)  # flagged in every second before and during: never a suspect

@@ -31,6 +31,10 @@ KIND_PHRASE = {
     "frozen": "kept sending an unchanging payload although it normally changes",
     "stuck_bit": "held a bit still that normally changes in every window",
     "new_id": "appeared although it never appears in healthy operation",
+    "sig_range": "carried a decoded signal value outside the range seen in healthy operation",
+    "sig_frozen": "carried a decoded signal that stopped changing although it normally moves",
+    "sig_relation": "carried a decoded signal that no longer tracked the signals it normally follows",
+    "sig_state": "carried a decoded signal state that never occurs together with the other signals' states",
 }
 
 

@@ -19,7 +19,8 @@ Those flags are on for the whole failing drive, before the failure too. The
 windows of the failing run that end well before the failure (`guard` seconds
 before the failing windows start) are therefore also counted as passing
 windows. A deviation present before the failure is a property of this drive,
-not of the failure. If the failing run has fewer than `MIN_REFERENCE` such
+not of the failure; one no more frequent during the failure than before it
+is not ranked at all. If the failing run has fewer than `MIN_REFERENCE` such
 windows, the windows just before the failing windows are used without the
 guard (`reference_mode` = "short"), as long as there are `MIN_SHORT_REFERENCE`
 of them: a short look is better than none when the healthy log is a poor match,
@@ -103,20 +104,39 @@ def locate(
     """
     failing = WindowFeatures(axis)
     accumulate(failing, failing_chunks, learn_masks=False, baseline_masks=(baseline.or_mask, baseline.and_mask))
+    occupied = np.zeros(axis.count, dtype=bool)
+    for counts in failing.count.values():
+        occupied |= counts > 0
+    return rank_flags(flag_windows(failing, baseline), occupied, passing, axis, t0, before, after, top, guard, self_reference)
 
+
+def rank_flags(
+    failing_flags: dict[tuple[int, str], np.ndarray],
+    occupied: np.ndarray,
+    passing,
+    axis: Axis,
+    t0: float,
+    before: float = 5.0,
+    after: float = 10.0,
+    top: int = 10,
+    guard: float = GUARD_S,
+    self_reference: bool = True,
+) -> RcaResult:
+    """Score (id, kind) flags of a failing run against passing windows and rank the ids.
+
+    Shared by the message-level ranker (`locate`) and the signal-level one (`signals.py`).
+    `occupied` marks the windows of the failing run that hold any data. `passing` needs
+    `hits(arb_id, kind)` and `windows`.
+    """
     first = max(0, int(math.floor((t0 - before - axis.start) / axis.size)))
     last = min(axis.count - 1, int(math.floor((t0 + after - axis.start) / axis.size)))
-    failing_flags = flag_windows(failing, baseline)
     failing_total = last - first + 1
 
     # Reference windows: inside the log (some frame arrived) and ending `guard` seconds before the failing windows.
     reference = np.zeros(axis.count, dtype=bool)
     mode = "none"
-    if self_reference and failing.count:
-        occupied = np.zeros(axis.count, dtype=bool)
-        for counts in failing.count.values():
-            occupied |= counts > 0
-        log_first = int(np.argmax(occupied)) if occupied.any() else axis.count
+    if self_reference and occupied.any():
+        log_first = int(np.argmax(occupied))
         reference_end = first - int(math.ceil(guard / axis.size))
         if reference_end - log_first >= MIN_REFERENCE:
             reference[log_first:reference_end] = True
@@ -136,6 +156,8 @@ def locate(
         failing_hit = int(in_failure.sum())
         if not failing_hit:
             continue
+        if reference_total and failing_hit / failing_total <= reference_hit / reference_total:
+            continue  # no more frequent during the failure than before it: it cannot explain the failure
         passing_hit = passing.hits(arb_id, kind) + reference_hit
         score = ochiai(failing_hit, passing_hit, failing_total)
         onset = first + int(np.argmax(in_failure))
@@ -167,6 +189,10 @@ def _next_test(ranked: list[Suspect]) -> str:
         "frozen": "check the sender's input signal and its watchdog; confirm the payload moves when the input moves",
         "stuck_bit": "check the sensor or input behind the stuck bit; confirm it toggles when the physical input changes",
         "new_id": "identify which node sends this id; it did not appear in healthy operation",
+        "sig_range": "check the sender's input for this signal; its value left the range seen in healthy operation",
+        "sig_frozen": "check the sender's input for this signal; it stopped changing although it normally moves",
+        "sig_relation": "compare this signal with the signals it normally tracks; check which source disagrees with the others",
+        "sig_state": "check the sender of this signal; it took a value that never occurs together with the other signals' states",
     }[top.kind]
     text = f"Verify id 0x{top.arb_id:X} first ({top.kind}): {action}."
     if len(ranked) > 1 and ranked[1].score >= 0.8 * top.score:
