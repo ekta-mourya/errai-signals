@@ -166,6 +166,48 @@ def test_healthy_data_raises_no_confident_suspect():
     assert result.confidence < 0.3
 
 
+def other_drive(seconds: int = 400) -> dict:
+    """The same four messages recorded on another day, plus an id the healthy drive never sent."""
+    drive = traffic(seconds, seed=1)
+    extra_ts = np.arange(0, seconds, 0.05)
+    merged = {
+        "ts": np.concatenate([drive["ts"], extra_ts]),
+        "arb_id": np.concatenate([drive["arb_id"], np.full(len(extra_ts), 0x500, dtype=np.uint32)]),
+        "data": np.concatenate([drive["data"], np.zeros(len(extra_ts), dtype=np.uint64)]),
+        "label": np.concatenate([drive["label"], np.full(len(extra_ts), -1, dtype=np.int8)]),
+    }
+    order = np.argsort(merged["ts"], kind="stable")
+    return {k: v[order] for k, v in merged.items()}
+
+
+def test_difference_present_before_the_failure_is_discounted():
+    healthy = traffic()
+    source = memory_source(healthy)
+    baseline = learn_baseline(source, 0.0, 240.0)
+    passing = count_healthy_flags(source, baseline, 240.0, 400.0)
+    run = other_drive()
+    failing = inject(run, "drop", 0x200, 300.0, np.random.default_rng(0))
+    axis = Axis(0.0, 1.0, 400)
+    without = locate([failing.chunk], baseline, passing, axis, 302.0, self_reference=False)
+    assert without.suspects[0].arb_id == 0x500  # the id the healthy drive never sent ties the culprit and wins
+    result = locate([failing.chunk], baseline, passing, axis, 302.0)
+    assert result.suspects[0].arb_id == 0x200
+    assert result.reference_windows > 0 and 0x500 in result.drive_specific_ids
+    assert any("already differed from the healthy log" in f.text for f in build_facts(result))
+
+
+def test_short_log_before_failure_falls_back_and_says_so():
+    healthy = traffic()
+    source = memory_source(healthy)
+    baseline = learn_baseline(source, 0.0, 240.0)
+    passing = count_healthy_flags(source, baseline, 240.0, 400.0)
+    run = other_drive()
+    failing = inject(run, "drop", 0x200, 20.0, np.random.default_rng(0))
+    result = locate([failing.chunk], baseline, passing, Axis(0.0, 1.0, 400), 22.0)
+    assert result.reference_windows == 0
+    assert any("too short to check" in f.text for f in build_facts(result))
+
+
 def test_ochiai_matches_replay_formula():
     assert ochiai(failing_hit=10, passing_hit=0, failing_total=10) == pytest.approx(1.0)
     assert ochiai(10, 10, 10) == pytest.approx(10 / (10 * 20) ** 0.5)

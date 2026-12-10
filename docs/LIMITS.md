@@ -3,6 +3,8 @@
 ## Known limits, measured or by design
 
 - **Needs a healthy log of the same vehicle or test.** Without one there is no baseline and no ranking.
+- **Self-reference needs the failing log to start at least 40 s before the failure** (30 s guard plus 10 windows). With less, the brief says so and differences between the two drives may be ranked too high.
+- **A failure that starts more than 30 s before it is noticed** is partly treated as normal for this drive. On the different-vehicle test, noticing 60 s late gives 68% first place instead of 87%.
 - **Bursty or scripted logs.** On a 309 s Nissan Leaf log the method found 0% of dropped messages: its messages
   arrive in bursts, so a half-capture baseline cannot say when silence is abnormal. Longer healthy captures of the same activity are needed.
 - **Faults invisible on the bus.** A payload that never changes cannot be seen to freeze. The benchmark injects only visible faults.

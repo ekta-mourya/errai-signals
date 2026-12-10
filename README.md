@@ -14,15 +14,18 @@ behind a failing test) and [errai-trace](https://github.com/ekta-mourya/errai-tr
 <!-- headline:start -->
 | Measured on public logs, details in [docs/RESULTS.md](docs/RESULTS.md) | |
 |---|---|
-| Right message ranked 1st, injected fault, 8 vehicles never used for tuning (1,600 trials) | **97%** (random: 9%) |
-| Same, in the top 3 | **99%** |
+| Right message ranked 1st, injected fault, **baseline from a different vehicle of the same platform** (1,200 trials) | **87%** (before self-reference: 25%; random: 9%) |
+| Same, in the top 3 | **94%** |
+| Right message ranked 1st, injected fault, baseline from the first half of the same drive, 8 vehicles never used for tuning (1,600 trials) | **96%** (random: 9%) |
 | Labelled attacks: first suspect is an attack id | DoS **10 of 10**, spoofing **12 of 12**, fuzzy **10 of 10**, replay **9 of 10** |
 | One 3.8 GB log, 81.9 million frames, 11.7 hours | ingest 239 s, **537 MB** peak memory; baseline and analysis over the whole log 6 s, 465 MB |
 | Public logs read without failing | 236 CAN logs (1.12 GB, 23.3 M frames), 59 of 59 DBC files, 2 of 4 COVESA DLT sample files (the other two, DLT v2 and one with no storage header, are reported as skipped) |
 <!-- headline:end -->
 
 Injected faults are easy cases by design (the answer is known, so it can be scored). They show the
-method works and where it breaks. They are not a promise about your ECU. [docs/RESULTS.md](docs/RESULTS.md)
+method works and where it breaks. They are not a promise about your ECU. The same-drive figure is the easy
+version of the test; the different-vehicle figure is closer to real use, where the healthy log is another drive.
+The attack rows are the same drive too: the AutoCAN attack files are the normal capture with attack frames added. [docs/RESULTS.md](docs/RESULTS.md)
 lists the cases where it fails.
 
 ## What goes in, what comes out
@@ -38,11 +41,14 @@ Example from the demo (synthetic traffic generated from a real DBC, see
 
 ```
 - Message 0x7E stopped transmitting, first seen 400 s into the log. It deviated in 13 of 16
-  one-second windows around the failure, and in 0 healthy windows (score 0.90, confidence 0.79). [F1]
+  one-second windows around the failure, and in 0 windows without the failure (score 0.90, confidence 0.82). [F1]
+- 2 messages (for example 0x204, 0x23A) already differed from the healthy log in most of the 265 seconds
+  checked before the failure, so they were discounted; if this number is large, the healthy log is a poor
+  match for this drive. [F2]
 - According to ford_lincoln_base_pt.dbc, 0x7E is SteeringPinion_Data, sent by PSCM every 10 ms,
   carrying 6 signals that are read by ABS_ESC, CMR_DSMC, ECM_Diesel, GWM, IPMA_ADAS, PCM,
-  PCM_HEV, TCCM, TCM_DSL, VDM. [F3]
-- Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again. [F4]
+  PCM_HEV, TCCM, TCM_DSL, VDM. [F4]
+- Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again. [F5]
 ```
 
 ![timeline](examples/demo_output/timeline.svg)
@@ -51,7 +57,7 @@ Example from the demo (synthetic traffic generated from a real DBC, see
 
 ```bash
 pip install -r requirements.txt
-python -m pytest tests -q                                   # 23 tests
+python -m pytest tests -q                                   # 33 tests
 
 # 1. logs -> Parquet plus a data-quality report
 python -m errai_signals ingest drive.blf healthy.blf ecu.dlt --out parquet/
@@ -79,7 +85,9 @@ python benchmarks/scale_test.py parquet/Normal.parquet work/ 130
 4. **Flag deviations** per message per second: stopped, much slower or faster, bits never seen in healthy
    operation, payload frozen, a bit that always moves stuck, message never seen before.
 5. **Rank**: Errai Replay's Ochiai score over seconds instead of tests: a deviation that appears in the
-   failing seconds and not in healthy seconds ranks first. Output: suspects, evidence, the next test.
+   failing seconds and not in healthy seconds ranks first. Healthy seconds come from the healthy log **and from
+   the failing drive itself, up to 30 s before the failure** (self-reference): a difference that was already there
+   before the failure belongs to this drive, not to the failure. Output: suspects, evidence, the next test.
 6. **Say it in words** (the language layer): every sentence comes from a numbered fact; a brief is accepted
    only if every number and message id in it appears in those facts. A local model can be plugged in
    to improve the wording, and it passes through the same check. [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
@@ -98,8 +106,8 @@ Apache-2.0. Data sources and their terms: [NOTICE](NOTICE).
 
 ## Where it is weak
 
-On 142 labelled ORNL ROAD captures (never used for tuning), with one healthy drive as the baseline, the first suspect is an attack id in 24 captures, which is what random guessing gives (25.9). The top 3 holds an attack id in 51 (chance 33.1). A baseline from a different drive makes the same few ids look abnormal in every capture.
+*Measured on 7 Dec, before self-reference; not rerun yet.* On 142 labelled ORNL ROAD captures (never used for tuning), with one healthy drive as the baseline, the first suspect is an attack id in 24 captures, which is what random guessing gives (25.9). The top 3 holds an attack id in 51 (chance 33.1). A baseline from a different drive makes the same few ids look abnormal in every capture.
 
-Learning the baseline from all six healthy captures together lifts this to 80 first and 87 in the top 3. That change was made after seeing the first result, on the same attack captures, so treat it as promising, not proven: it needs a test on data it has not seen. It helps least on masquerade-style attacks (about 5 to 7 of 14 first for rpm, speed, force-neutral and standstill) and not at all on the rpm-accessory captures (0 of 4). The 97% figure above is for injected faults, a much easier test. Details: `docs/RESULTS.md`.
+Learning the baseline from all six healthy captures together lifts this to 80 first and 87 in the top 3. That change was made after seeing the first result, on the same attack captures, so treat it as promising, not proven: it needs a test on data it has not seen. It helps least on masquerade-style attacks (about 5 to 7 of 14 first for rpm, speed, force-neutral and standstill) and not at all on the rpm-accessory captures (0 of 4). Comparing a drive with a different healthy drive is what broke it: ids that simply differ between the two drives were flagged in every second and tied with the real culprit. Self-reference is the fix (87% instead of 25% on the different-vehicle test); the ROAD rerun is the next check. Details: `docs/RESULTS.md`.
 
 **Several buses in one log.** The features treat each arbitration id as one message. If the same id appears on two buses, or as both an 11-bit and a 29-bit id, the streams are merged, and a fault on one of them is diluted by the other. Ingest counts these ids (`ids_on_several_streams` in the quality report, and a data-quality line in the brief) so the merge is visible. Keying every feature by bus and id is not done yet. The ROAD captures have no bus column, so the figures above are not affected.

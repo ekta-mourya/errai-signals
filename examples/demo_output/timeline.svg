@@ -26,7 +26,6 @@
 <rect x="874.4" y="94" width="11.9" height="18" rx="3" fill="#7C3AED"><title>0x204 stuck_bit</title></rect>
 <line x1="150" x2="910" y1="152" y2="152" stroke="#D9DBD0"/>
 <text x="16" y="142" fill="#18241D" font-weight="600">#3  0x23A</text>
-<rect x="173.8" y="128" width="11.9" height="18" rx="3" fill="#7C3AED"><title>0x23A stuck_bit</title></rect>
 <rect x="197.5" y="128" width="23.8" height="18" rx="3" fill="#7C3AED"><title>0x23A stuck_bit</title></rect>
 <rect x="233.1" y="128" width="11.9" height="18" rx="3" fill="#7C3AED"><title>0x23A stuck_bit</title></rect>
 <rect x="280.6" y="128" width="11.9" height="18" rx="3" fill="#7C3AED"><title>0x23A stuck_bit</title></rect>

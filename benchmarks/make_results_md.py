@@ -150,6 +150,57 @@ def main() -> None:
         "Attacks are a proxy for failures: they are real injected anomalies with known culprits, but they are not ECU defects.",
         "",
     ]
+    cross_path = REPO / "results" / "cross_capture.json"
+    if cross_path.exists():
+        after_rows = json.loads(cross_path.read_text())
+        before_path = REPO / "results" / "cross_capture_before.json"
+        before_rows = json.loads(before_path.read_text()) if before_path.exists() else []
+
+        def rate(rows, k, **match):
+            rows = [r for r in rows if all(r[key] == value for key, value in match.items())]
+            return (sum(1 for r in rows if r["rank"] is not None and r["rank"] <= k) / len(rows)) if rows else None
+
+        chance1 = sum(1 / r["active_ids"] for r in after_rows) / len(after_rows)
+        lines += [
+            "## 3b. Injected fault, baseline from a different capture",
+            "",
+            "Every test above compares a drive with itself: section 3 learns the baseline from the first half of the same capture, "
+            "and the AutoCAN attack files in section 4 are the normal capture with attack frames added (86 to 93 % of their frames "
+            "are identical to `Normal.csv`). Real use compares a failing drive with a healthy drive recorded at another time.",
+            "",
+            "Here the baseline comes from a **sibling vehicle of the same platform** (AutoCAN Hyundai C, D, F and Tata A, B; "
+            "ids active at 5 Hz or more overlap by 71 to 100 %), and the fault is injected into the other vehicle's drive, 40 to 90 % "
+            "of the way through it. This is harder than the same car on another day. The protocol was written before the change it "
+            "measures and was run once on each version: `benchmarks/run_cross_capture.py`.",
+            "",
+            "The change: **self-reference**. Windows of the failing drive that end 30 s before the failure windows also count as passing "
+            "windows, so a difference that was already there before the failure (an id the healthy drive never sent, a value it never "
+            "reached) is treated as a property of this drive, not of the failure. See `errai_signals/rca.py`.",
+            "",
+            "| Fault | Trials | 1st, before | 1st, with self-reference | Top 3, with self-reference |",
+            "|---|---|---|---|---|",
+        ]
+        for fault in ("drop", "rate_halved", "freeze", "stuck_bit"):
+            n = sum(1 for r in after_rows if r["fault"] == fault)
+            lines.append(
+                f"| {FAULT_TEXT[fault]} | {n} | {percent(rate(before_rows, 1, fault=fault))} | "
+                f"**{percent(rate(after_rows, 1, fault=fault))}** | {percent(rate(after_rows, 3, fault=fault))} |"
+            )
+        lines += [
+            f"| **all four** | {len(after_rows)} | {percent(rate(before_rows, 1))} | **{percent(rate(after_rows, 1))}** | "
+            f"{percent(rate(after_rows, 3))} |",
+            "",
+            f"Random choice ranks the right message first {percent(chance1)} of the time.",
+            "",
+            "Per pair (failing vehicle <- baseline vehicle), first place with self-reference: "
+            + ", ".join(f"{pair} {percent(rate(after_rows, 1, pair=pair))}" for pair in sorted({r['pair'] for r in after_rows}))
+            + ".",
+            "",
+            "Stuck bits remain the weak case. When the failure is noticed long after it starts, part of it falls into the reference "
+            "windows and is discounted (see LIMITS.md).",
+            "",
+        ]
+
     road_path = REPO / "results" / "road_benchmark.json"
     if road_path.exists():
         rows = json.loads(road_path.read_text())
@@ -169,7 +220,10 @@ def main() -> None:
         a, b = road_summarise("A"), road_summarise("B")
         (REPO / "results" / "road_summary.json").write_text(json.dumps({"A": a, "B": b, "files": len(rows)}, indent=1))
         lines += [
-            "## ORNL ROAD attack captures: weak",
+            "## ORNL ROAD attack captures: weak (measured before self-reference)",
+            "",
+            "These figures come from the code of 7 Dec 2026, before self-reference (section 3b). They have not been rerun yet. "
+            "The rerun keeps protocol A unchanged; B stays exploratory.",
             "",
             f"{a['n']} labelled captures (unique by content) from the ROAD dataset: DoS, fuzzing, systematic, double, triple, interval, speed, rpm, standstill, force-neutral and accessory attacks. "
             "No part of the method was tuned on them. Captures with no attack label are excluded.",

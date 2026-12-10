@@ -21,6 +21,7 @@ from .windows import Axis, count_healthy_flags, learn_baseline, parquet_source, 
 
 HEALTHY_LEARN_SHARE = 0.6  # first 60% of the healthy log is the baseline, the rest is held out
 CONTEXT_S = 30.0  # seconds shown either side of the failure in the timeline
+REFERENCE_S = 300.0  # seconds of the failing log read before the failure, for self-reference (see rca.py)
 
 
 def first_attack_time(path: Path | str) -> float | None:
@@ -62,10 +63,12 @@ def analyse(
         if attack_start is None:
             raise ValueError("give t0 (when the failure was noticed), or use_labels on a labelled dataset")
         t0 = attack_start + DETECTION_DELAY
-    axis = Axis(t0 - CONTEXT_S, 1.0, int(2 * CONTEXT_S))
+    axis = Axis(t0 - REFERENCE_S, 1.0, int(REFERENCE_S + CONTEXT_S))
     failing = parquet_source(failing_path)(axis.start, axis.start + axis.count)
     result = locate(failing, baseline, passing, axis, t0, BEFORE, AFTER)
     result.log_start = time_span(failing_path)[0]
+    shown_from = t0 - CONTEXT_S  # the timeline stays on the failure; earlier windows were only a reference
+    result.episodes = [dict(e, start=max(e["start"], shown_from)) for e in result.episodes if e["end"] > shown_from]
 
     quality = _load_quality(failing_path)
     architecture = load_dbc(dbc_path) if dbc_path else None

@@ -32,31 +32,30 @@ Method fixed after tuning on **Vehicle_I only**. The rows below are the **8 othe
 |---|---|---|---|---|---|
 | message stops | 400 | **100%** | 100% | 100% | 9% |
 | message rate halves | 400 | **100%** | 100% | 100% | 9% |
-| payload freezes | 400 | **100%** | 100% | 100% | 9% |
-| one bit sticks | 400 | **88%** | 96% | 98% | 9% |
-| **all four** | 1600 | **97%** | 99% | 99% | 9% |
+| payload freezes | 400 | **99%** | 100% | 100% | 9% |
+| one bit sticks | 400 | **85%** | 94% | 97% | 9% |
+| **all four** | 1600 | **96%** | 98% | 99% | 9% |
 
-Development vehicle (Vehicle_I, not counted above): 1st 92%, top 3 99%.
+Development vehicle (Vehicle_I, not counted above): 1st 91%, top 3 99%.
 
 Per vehicle (all four faults, 1st / top 3):
 
 | Vehicle | Active ids | Healthy false-flag rate | 1st | Top 3 |
 |---|---|---|---|---|
-| Vehicle_C | 27 | 3.8% | 92% | 97% |
-| Vehicle_D | 24 | 4.5% | 89% | 96% |
-| Vehicle_E | 9 | 4.5% | 100% | 100% |
+| Vehicle_C | 27 | 3.8% | 92% | 96% |
+| Vehicle_D | 24 | 4.5% | 88% | 95% |
+| Vehicle_E | 9 | 4.5% | 98% | 100% |
 | Vehicle_G | 14 | 2.4% | 100% | 100% |
-| Vehicle_H | 37 | 3.1% | 99% | 100% |
-| Vehicle_I (dev) | 45 | 2.8% | 92% | 99% |
-| Vehicle_J | 36 | 7.0% | 94% | 98% |
-| Vehicle_A | 5 | 2.1% | 100% | 100% |
+| Vehicle_H | 37 | 3.1% | 97% | 100% |
+| Vehicle_I (dev) | 45 | 2.8% | 91% | 99% |
+| Vehicle_J | 36 | 7.0% | 94% | 97% |
+| Vehicle_A | 5 | 2.1% | 99% | 100% |
 | Vehicle_B | 5 | 0.8% | 100% | 100% |
 
 Where it fails, and why:
 
 - **A fault that does not change the data cannot be seen.** A payload that never moves in healthy operation cannot be seen to freeze, and a bit that rarely moves cannot be seen to stick. The benchmark only injects faults a log can show; the share of messages that qualify is in `results/rca_benchmark.json` (`eligible_ids`). Real faults of that kind need other evidence than the bus log.
 - **Stuck bits are the weakest case**, lower than the other three, especially on vehicles with many messages whose bits pause legitimately.
-- **Bursty, scripted logs do not suit this baseline.** On the 2015 Leaf log `cli_hvac_timed_precool.parquet` (309 s) the right message was ranked 1st for 0% of dropped-message trials. Its traffic arrives in bursts (a message averages ~5 frames per second but sends them in a few seconds), so a half-capture baseline cannot say when silence is abnormal. It needs a longer healthy capture of the same activity.
 
 ## 4. Labelled attacks (AutoCAN)
 
@@ -73,7 +72,31 @@ Not ranked first: Tata/Vehicle_B Replay_Attack (no attack id in the first ten su
 
 Read this table with its difficulty in mind: for Replay and Fuzzy attacks many ids are attack ids, so random guessing already scores high (see the Random column). The informative rows are DoS (one attack id, id 0x0, never present in healthy traffic) and the single-id spoofing files. Attacks are a proxy for failures: they are real injected anomalies with known culprits, but they are not ECU defects.
 
-## ORNL ROAD attack captures: weak
+## 3b. Injected fault, baseline from a different capture
+
+Every test above compares a drive with itself: section 3 learns the baseline from the first half of the same capture, and the AutoCAN attack files in section 4 are the normal capture with attack frames added (86 to 93 % of their frames are identical to `Normal.csv`). Real use compares a failing drive with a healthy drive recorded at another time.
+
+Here the baseline comes from a **sibling vehicle of the same platform** (AutoCAN Hyundai C, D, F and Tata A, B; ids active at 5 Hz or more overlap by 71 to 100 %), and the fault is injected into the other vehicle's drive, 40 to 90 % of the way through it. This is harder than the same car on another day. The protocol was written before the change it measures and was run once on each version: `benchmarks/run_cross_capture.py`.
+
+The change: **self-reference**. Windows of the failing drive that end 30 s before the failure windows also count as passing windows, so a difference that was already there before the failure (an id the healthy drive never sent, a value it never reached) is treated as a property of this drive, not of the failure. See `errai_signals/rca.py`.
+
+| Fault | Trials | 1st, before | 1st, with self-reference | Top 3, with self-reference |
+|---|---|---|---|---|
+| message stops | 300 | 21% | **94%** | 100% |
+| message rate halves | 300 | 24% | **96%** | 99% |
+| payload freezes | 300 | 26% | **96%** | 100% |
+| one bit sticks | 300 | 30% | **63%** | 76% |
+| **all four** | 1200 | 25% | **87%** | 94% |
+
+Random choice ranks the right message first 9% of the time.
+
+Per pair (failing vehicle <- baseline vehicle), first place with self-reference: A<-B 99%, B<-A 98%, C<-D 80%, C<-F 87%, D<-C 74%, D<-F 84%.
+
+Stuck bits remain the weak case. When the failure is noticed long after it starts, part of it falls into the reference windows and is discounted (see LIMITS.md).
+
+## ORNL ROAD attack captures: weak (measured before self-reference)
+
+These figures come from the code of 7 Dec 2026, before self-reference (section 3b). They have not been rerun yet. The rerun keeps protocol A unchanged; B stays exploratory.
 
 142 labelled captures (unique by content) from the ROAD dataset: DoS, fuzzing, systematic, double, triple, interval, speed, rpm, standstill, force-neutral and accessory attacks. No part of the method was tuned on them. Captures with no attack label are excluded.
 

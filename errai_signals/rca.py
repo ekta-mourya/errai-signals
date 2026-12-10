@@ -11,6 +11,16 @@ Failing windows come from the failing run around the time the failure was
 noticed. Passing windows come from healthy data of the same vehicle. The
 output is a ranked list of suspects with the evidence behind each one, and the
 test that would tell the top two apart. It does not fix anything.
+
+Self-reference. The healthy log is usually a different drive from the failing
+one, so some ids look abnormal for reasons that have nothing to do with the
+failure: an id the healthy drive never sent, payload values it never reached.
+Those flags are on for the whole failing drive, before the failure too. The
+windows of the failing run that end well before the failure (`guard` seconds
+before the failing windows start) are therefore also counted as passing
+windows. A deviation present before the failure is a property of this drive,
+not of the failure. If the failing run has fewer than `MIN_REFERENCE` such
+windows, nothing changes and the result says so (`reference_windows` = 0).
 """
 
 from __future__ import annotations
@@ -45,12 +55,19 @@ class RcaResult:
     log_start: float = 0.0  # time of the first window, so briefs can say 'seconds into the log'
     next_test: str = ""
     episodes: list[dict] = field(default_factory=list)
+    reference_windows: int = 0  # windows of the failing run, before the failure, used as passing windows
+    drive_specific_ids: list[int] = field(default_factory=list)  # ids abnormal in most reference windows
 
     def top_ids(self, k: int) -> list[int]:
         return [s.arb_id for s in self.suspects[:k]]
 
     def to_dict(self) -> dict:
         return asdict(self)
+
+
+GUARD_S = 30.0  # gap between the reference windows and the failing windows: the failure may begin before it is noticed
+MIN_REFERENCE = 10  # fewer reference windows than this and self-reference is not used
+DRIVE_SPECIFIC_SHARE = 0.5  # an id flagged in at least this share of reference windows is reported as drive-specific
 
 
 def ochiai(failing_hit: int, passing_hit: int, failing_total: int) -> float:
@@ -67,12 +84,16 @@ def locate(
     before: float = 5.0,
     after: float = 10.0,
     top: int = 10,
+    guard: float = GUARD_S,
+    self_reference: bool = True,
 ) -> RcaResult:
     """Rank suspects for a failure noticed at `t0`.
 
     `axis` is the window grid of the failing run; failing windows are those
     within [t0 - before, t0 + after]. `passing` (from `count_healthy_flags`)
     holds how often each flag fired on healthy data; every healthy window is a passing test.
+    With `self_reference`, windows of the failing run that end `guard` seconds before
+    the failing windows are passing tests too (see the module docstring).
     """
     failing = WindowFeatures(axis)
     accumulate(failing, failing_chunks, learn_masks=False, baseline_masks=(baseline.or_mask, baseline.and_mask))
@@ -82,13 +103,29 @@ def locate(
     failing_flags = flag_windows(failing, baseline)
     failing_total = last - first + 1
 
+    # Reference windows: inside the log (some frame arrived) and ending `guard` seconds before the failing windows.
+    reference = np.zeros(axis.count, dtype=bool)
+    if self_reference and failing.count:
+        occupied = np.zeros(axis.count, dtype=bool)
+        for counts in failing.count.values():
+            occupied |= counts > 0
+        log_first = int(np.argmax(occupied)) if occupied.any() else axis.count
+        reference_end = first - int(math.ceil(guard / axis.size))
+        if reference_end - log_first >= MIN_REFERENCE:
+            reference[log_first:reference_end] = True
+    reference_total = int(reference.sum())
+
     best: dict[int, Suspect] = {}
+    drive_specific: set[int] = set()
     for (arb_id, kind), flags in failing_flags.items():
+        reference_hit = int(flags[reference].sum()) if reference_total else 0
+        if reference_total and reference_hit >= DRIVE_SPECIFIC_SHARE * reference_total:
+            drive_specific.add(arb_id)
         in_failure = flags[first : last + 1]
         failing_hit = int(in_failure.sum())
         if not failing_hit:
             continue
-        passing_hit = passing.hits(arb_id, kind)
+        passing_hit = passing.hits(arb_id, kind) + reference_hit
         score = ochiai(failing_hit, passing_hit, failing_total)
         onset = first + int(np.argmax(in_failure))
         suspect = Suspect(arb_id, kind, score, failing_hit, passing_hit, axis.time_of(onset))
@@ -97,7 +134,9 @@ def locate(
             best[arb_id] = suspect
 
     ranked = sorted(best.values(), key=lambda s: (-s.score, s.first_flag_time, s.arb_id))[:top]
-    result = RcaResult(t0, failing_total, passing.windows, ranked, log_start=axis.start)
+    result = RcaResult(t0, failing_total, passing.windows + reference_total, ranked, log_start=axis.start)
+    result.reference_windows = reference_total
+    result.drive_specific_ids = sorted(drive_specific)
     if ranked:
         margin = ranked[0].score - (ranked[1].score if len(ranked) > 1 else 0.0)
         result.confidence = round(0.5 * ranked[0].score + 0.5 * margin, 3)

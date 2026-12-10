@@ -70,8 +70,21 @@ def build_facts(
     add(
         f"Message 0x{top.arb_id:X} {KIND_PHRASE[top.kind]}, first seen {top.first_flag_time - result.log_start:.0f} s into the log. "
         f"It deviated in {top.failing_windows} of {result.failing_window_count} one-second windows around {failure_label}, "
-        f"and in {top.passing_windows} healthy windows (score {top.score:.2f}, confidence {result.confidence:.2f})."
+        f"and in {top.passing_windows} windows without the failure (score {top.score:.2f}, confidence {result.confidence:.2f})."
     )
+    if result.reference_windows:
+        if result.drive_specific_ids:
+            examples = ", ".join(f"0x{i:X}" for i in result.drive_specific_ids[:3])
+            add(
+                f"{len(result.drive_specific_ids)} messages (for example {examples}) already differed from the healthy log "
+                f"in most of the {result.reference_windows} seconds checked before the failure, so they were discounted; "
+                "if this number is large, the healthy log is a poor match for this drive."
+            )
+    else:
+        add(
+            "The log before the failure was too short to check which differences belong to this drive, "
+            "so messages that simply differ from the healthy log may be ranked too high."
+        )
     if len(result.suspects) > 1:
         second = result.suspects[1]
         add(

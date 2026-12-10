@@ -1,6 +1,6 @@
 # Datasets: what was read, what was tested
 
-Status as of 7 Dec 2026. "Tested" means the reader ran on the real files and the figures are in `RESULTS.md`.
+Status as of 10 Dec 2026. "Tested" means the reader ran on the real files and the figures are in `RESULTS.md`.
 
 | Source | Format | Status | Notes |
 |---|---|---|---|
@@ -10,8 +10,9 @@ Status as of 7 Dec 2026. "Tested" means the reader ran on the real files and the
 | open-vehicle-control-system/dbc | DBC | **Tested** (1 file, iBooster) | |
 | COVESA dlt-daemon and dlt-viewer sample files | DLT v1 | **Tested on 2 of 4**: `testfile.dlt` (105 messages) and `testfile_extended.dlt` (111). The DLT v2 file (128 bytes) and the dlt-viewer file (71 bytes, no storage header) are read as 0 messages and reported as skipped bytes | DLT v2 and headerless files are not read yet |
 | CANdid (Univ. of Adelaide) | can-utils log + video, GPS, action logs | Reader exists (`candump`); **not yet run on real files** | Hosted outside GitHub; our build environment could not reach it. Needs a download |
-| DTU CAN IDS datasets (`can-train-and-test`) | `.log` (SocketCAN) and `.csv` | `.log`: reader exists, **not run on real files**. `.csv` layout: **not read yet** | Need a sample to confirm the columns |
-| ORNL ROAD, Intermittent Fault, DriverID | CAN/J1939 logs | **Not run** | Hosted on ORNL/data portals. Intermittent Fault is the closest public set to real component faults, so it is the next test |
+| DTU CAN IDS datasets (`can-train-and-test`) | `.log` (SocketCAN) and `.csv` | `.log`: reader exists, **not run on real files**. `.csv` layout: **not read yet** | Hosted on Bitbucket. Four vehicles with several attack-free drives each: kept untouched as the held-out test for self-reference |
+| ORNL ROAD | CSV | **Tested** on 142 labelled attack captures, before self-reference (README, RESULTS.md); rerun pending | Hosted on ORNL/data portals, downloaded by hand. Not tuned on |
+| ORNL Intermittent Fault, DriverID | CAN/J1939 logs | **Not run** | Hosted on ORNL/data portals. Intermittent Fault is the closest public set to real component faults, so it is the next test |
 | ECUPrint | voltage + CAN logs | **Not run** | The GitHub repository holds documents and links; recordings are hosted elsewhere. Research use, cite the paper |
 | ASAM MDF4 files | `.mf4` | Reader tested on a generated file; **no real bench file yet** | The customer's own format is the one to test first |
 | Vendor logs (BLF, ASC, TRC) | python-can readers | Reader exists; **not run on real files** | |

@@ -94,7 +94,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.661,
      "candidates": 27,
      "active_ids": 27
     },
@@ -108,7 +108,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.661,
      "candidates": 27,
      "active_ids": 27
     },
@@ -290,7 +290,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.661,
      "candidates": 27,
      "active_ids": 27
     },
@@ -486,7 +486,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.529,
+     "confidence": 0.507,
      "candidates": 22,
      "active_ids": 27
     },
@@ -654,7 +654,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.661,
      "candidates": 22,
      "active_ids": 27
     },
@@ -730,7 +730,7 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 3,
+     "rank": 5,
      "confidence": 0.334,
      "candidates": 22,
      "active_ids": 27
@@ -814,7 +814,7 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 5,
+     "rank": 6,
      "confidence": 0.338,
      "candidates": 22,
      "active_ids": 27
@@ -927,7 +927,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.467,
+     "confidence": 0.45,
      "candidates": 22,
      "active_ids": 27
     },
@@ -1039,7 +1039,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.268,
+     "confidence": 0.247,
      "candidates": 22,
      "active_ids": 27
     },
@@ -1291,7 +1291,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.661,
      "candidates": 27,
      "active_ids": 27
     },
@@ -1440,512 +1440,351 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.741,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.741,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.667,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.686,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.727,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.686,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.747,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.696,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.747,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.752,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.727,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.758,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.765,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.667,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.699,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.645,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.72,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.686,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.658,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.683,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.645,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.667,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.747,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.747,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.727,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.764,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.645,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.727,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.727,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.645,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
      "confidence": 0.743,
-     "candidates": 20,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.289,
-     "candidates": 20,
+     "confidence": 0.741,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.75,
-     "candidates": 20,
+     "confidence": 0.76,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.774,
-     "candidates": 20,
+     "confidence": 0.742,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.709,
-     "candidates": 20,
+     "confidence": 0.688,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.747,
-     "candidates": 20,
+     "confidence": 0.689,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.347,
-     "candidates": 20,
+     "confidence": 0.732,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.683,
-     "candidates": 20,
+     "confidence": 0.76,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.773,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
      "rank": 1,
      "confidence": 0.767,
-     "candidates": 20,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
-     "candidates": 20,
+     "confidence": 0.746,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.467,
-     "candidates": 20,
+     "confidence": 0.689,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.686,
-     "candidates": 20,
+     "confidence": 0.746,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.741,
-     "candidates": 20,
+     "confidence": 0.768,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.723,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.437,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.727,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
      "confidence": 0.747,
-     "candidates": 20,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.727,
-     "candidates": 20,
+     "confidence": 0.697,
+     "candidates": 24,
      "active_ids": 24
     },
     {
-     "fault": "freeze",
+     "fault": "drop",
      "rank": 1,
-     "confidence": 0.362,
-     "candidates": 20,
+     "confidence": 0.767,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.773,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.774,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.768,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.754,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.743,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.762,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.767,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.688,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.759,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.742,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.724,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.767,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.646,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.775,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.686,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.659,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.716,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.648,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.688,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.743,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.773,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.768,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.648,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.743,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.76,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.743,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.648,
+     "candidates": 24,
      "active_ids": 24
     },
     {
@@ -1958,28 +1797,28 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.645,
+     "confidence": 0.755,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.274,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.741,
+     "confidence": 0.752,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.368,
+     "confidence": 0.788,
      "candidates": 20,
      "active_ids": 24
     },
@@ -1993,35 +1832,196 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.667,
+     "confidence": 0.747,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.362,
+     "confidence": 0.287,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.387,
+     "confidence": 0.716,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.317,
+     "confidence": 0.769,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.766,
+     "confidence": 0.742,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.43,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.686,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.748,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.428,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.743,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.775,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.742,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.743,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.306,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.648,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.776,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.344,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.711,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.688,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.312,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.345,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.278,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.768,
      "candidates": 20,
      "active_ids": 24
     },
@@ -2035,56 +2035,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.709,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.739,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.308,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.325,
+     "confidence": 0.712,
      "candidates": 20,
      "active_ids": 24
     },
@@ -2098,14 +2049,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.723,
+     "confidence": 0.747,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.283,
      "candidates": 20,
      "active_ids": 24
     },
@@ -2119,147 +2070,140 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.645,
+     "confidence": 0.741,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.754,
+     "confidence": 0.767,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.735,
+     "confidence": 0.263,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.749,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.742,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.745,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.646,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.767,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.741,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.214,
+     "rank": 5,
+     "confidence": 0.179,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.732,
+     "confidence": 0.741,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.132,
+     "rank": 5,
+     "confidence": 0.13,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 3,
-     "confidence": 0.317,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.198,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.287,
+     "confidence": 0.248,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.18,
+     "confidence": 0.197,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.186,
+     "confidence": 0.218,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 3,
+     "confidence": 0.187,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.291,
+     "confidence": 0.148,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.304,
+     "confidence": 0.24,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.735,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.293,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.723,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.184,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 7,
-     "confidence": 0.217,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.313,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.269,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.195,
+     "confidence": 0.276,
      "candidates": 20,
      "active_ids": 24
     },
@@ -2267,6 +2211,62 @@
      "fault": "stuck_bit",
      "rank": 1,
      "confidence": 0.741,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.24,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.725,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.182,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 7,
+     "confidence": 0.179,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 3,
+     "confidence": 0.316,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.206,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.158,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.744,
      "candidates": 20,
      "active_ids": 24
     },
@@ -2280,49 +2280,28 @@
     {
      "fault": "stuck_bit",
      "rank": 4,
-     "confidence": 0.1,
+     "confidence": 0.098,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.203,
+     "confidence": 0.189,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.18,
+     "confidence": 0.182,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 3,
-     "confidence": 0.268,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.745,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.735,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.667,
+     "confidence": 0.267,
      "candidates": 20,
      "active_ids": 24
     },
@@ -2336,140 +2315,161 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.527,
+     "confidence": 0.741,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.688,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.459,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 7,
-     "confidence": 0.217,
+     "confidence": 0.179,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.213,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.232,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.645,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 9,
      "confidence": 0.18,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
+     "rank": 2,
+     "confidence": 0.242,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.699,
+     "confidence": 0.648,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 7,
+     "confidence": 0.187,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.725,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.26,
+     "confidence": 0.263,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.218,
+     "confidence": 0.187,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.527,
-     "candidates": 20,
-     "active_ids": 24
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.128,
+     "confidence": 0.459,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.141,
+     "confidence": 0.122,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
-     "rank": null,
-     "confidence": 0.217,
+     "rank": 1,
+     "confidence": 0.127,
+     "candidates": 20,
+     "active_ids": 24
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 9,
+     "confidence": 0.179,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.194,
+     "confidence": 0.207,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.204,
+     "confidence": 0.164,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.291,
+     "confidence": 0.292,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.727,
+     "confidence": 0.743,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.739,
+     "confidence": 0.752,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.206,
+     "confidence": 0.152,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.555,
+     "confidence": 0.533,
      "candidates": 20,
      "active_ids": 24
     },
@@ -2482,134 +2482,29 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 4,
-     "confidence": 0.313,
+     "rank": 7,
+     "confidence": 0.316,
      "candidates": 20,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.667,
+     "confidence": 0.688,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.745,
+     "confidence": 0.774,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.801,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.767,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.722,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.776,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.747,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.645,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.741,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.645,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.681,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.741,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.789,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.667,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.747,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.75,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.721,
+     "confidence": 0.81,
      "candidates": 24,
      "active_ids": 24
     },
@@ -2623,35 +2518,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.645,
+     "confidence": 0.722,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.741,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.667,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.727,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": null,
-     "confidence": 0.145,
+     "confidence": 0.773,
      "candidates": 24,
      "active_ids": 24
     },
@@ -2659,41 +2533,6 @@
      "fault": "rate_halved",
      "rank": 1,
      "confidence": 0.776,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.785,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.766,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.776,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.681,
-     "candidates": 24,
-     "active_ids": 24
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.723,
      "candidates": 24,
      "active_ids": 24
     },
@@ -2707,28 +2546,189 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.732,
+     "confidence": 0.646,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.735,
+     "confidence": 0.741,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.686,
+     "confidence": 0.648,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.693,
+     "confidence": 0.683,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.744,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.794,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.688,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.772,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.742,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.783,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.648,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.688,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.727,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": null,
+     "confidence": 0.143,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.776,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.787,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.775,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.776,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.683,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.725,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.741,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.689,
+     "candidates": 24,
+     "active_ids": 24
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.73,
      "candidates": 24,
      "active_ids": 24
     },
@@ -2756,84 +2756,84 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.766,
+     "confidence": 0.773,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.709,
+     "confidence": 0.738,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.758,
+     "confidence": 0.759,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.686,
+     "confidence": 0.689,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.683,
+     "confidence": 0.716,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.787,
+     "confidence": 0.8,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.732,
+     "confidence": 0.763,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.703,
+     "confidence": 0.724,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.683,
+     "confidence": 0.716,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.645,
+     "confidence": 0.648,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.735,
+     "confidence": 0.746,
      "candidates": 24,
      "active_ids": 24
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.645,
+     "confidence": 0.648,
      "candidates": 24,
      "active_ids": 24
     }
@@ -2891,7 +2891,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.778,
      "candidates": 9,
      "active_ids": 9
     },
@@ -2926,7 +2926,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.664,
+     "confidence": 0.666,
      "candidates": 9,
      "active_ids": 9
     },
@@ -2940,7 +2940,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.663,
      "candidates": 9,
      "active_ids": 9
     },
@@ -3010,7 +3010,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.746,
+     "confidence": 0.749,
      "candidates": 9,
      "active_ids": 9
     },
@@ -3122,7 +3122,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.661,
      "candidates": 9,
      "active_ids": 9
     },
@@ -3171,7 +3171,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.658,
      "candidates": 9,
      "active_ids": 9
     },
@@ -3318,14 +3318,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.655,
+     "confidence": 0.658,
      "candidates": 7,
      "active_ids": 9
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.658,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3395,7 +3395,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.678,
+     "confidence": 0.687,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3409,7 +3409,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.678,
+     "confidence": 0.687,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3423,7 +3423,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.678,
+     "confidence": 0.686,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3486,7 +3486,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.59,
+     "confidence": 0.596,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3556,7 +3556,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.305,
+     "confidence": 0.266,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3570,7 +3570,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.477,
+     "confidence": 0.465,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3590,8 +3590,8 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.221,
+     "rank": 2,
+     "confidence": 0.213,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3605,28 +3605,28 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.296,
+     "confidence": 0.275,
      "candidates": 7,
      "active_ids": 9
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.227,
+     "confidence": 0.21,
+     "candidates": 7,
+     "active_ids": 9
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 2,
+     "confidence": 0.21,
      "candidates": 7,
      "active_ids": 9
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.244,
-     "candidates": 7,
-     "active_ids": 9
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.305,
+     "confidence": 0.278,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3647,7 +3647,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.592,
+     "confidence": 0.583,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3668,7 +3668,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.387,
+     "confidence": 0.366,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3703,14 +3703,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.25,
+     "confidence": 0.233,
      "candidates": 7,
      "active_ids": 9
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.568,
+     "confidence": 0.571,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3724,7 +3724,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.234,
+     "confidence": 0.225,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3751,8 +3751,8 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.248,
+     "rank": 2,
+     "confidence": 0.21,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3773,7 +3773,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.227,
+     "confidence": 0.21,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3794,7 +3794,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.253,
+     "confidence": 0.236,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3822,7 +3822,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.221,
+     "confidence": 0.211,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3836,14 +3836,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.253,
+     "confidence": 0.24,
      "candidates": 7,
      "active_ids": 9
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.253,
+     "confidence": 0.211,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3864,7 +3864,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.318,
+     "confidence": 0.267,
      "candidates": 7,
      "active_ids": 9
     },
@@ -3892,7 +3892,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.305,
+     "confidence": 0.272,
      "candidates": 7,
      "active_ids": 9
     },
@@ -4102,7 +4102,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.728,
+     "confidence": 0.731,
      "candidates": 9,
      "active_ids": 9
     },
@@ -4228,7 +4228,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.621,
+     "confidence": 0.629,
      "candidates": 9,
      "active_ids": 9
     },
@@ -4277,7 +4277,91 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.749,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.746,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.732,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.748,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.733,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.732,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.773,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.694,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.751,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.746,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.751,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4291,84 +4375,42 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.742,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.616,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.739,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.738,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.742,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.767,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.684,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.694,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4389,28 +4431,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.684,
+     "confidence": 0.744,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4431,7 +4452,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.754,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4445,42 +4466,21 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.616,
+     "confidence": 0.748,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.737,
+     "confidence": 0.748,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.742,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4494,21 +4494,21 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.702,
+     "confidence": 0.712,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.748,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.734,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4522,7 +4522,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.735,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4536,7 +4536,35 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.747,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.757,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.742,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.743,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4544,34 +4572,6 @@
      "fault": "drop",
      "rank": 1,
      "confidence": 0.737,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.737,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.731,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4592,28 +4592,28 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.737,
+     "confidence": 0.757,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.743,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.732,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.743,
      "candidates": 14,
      "active_ids": 14
     },
@@ -4627,35 +4627,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.558,
+     "confidence": 0.521,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.52,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.558,
+     "confidence": 0.483,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4676,7 +4655,35 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.668,
+     "confidence": 0.552,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.698,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.742,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.678,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.736,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4690,42 +4697,35 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.748,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.738,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.56,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.558,
+     "confidence": 0.745,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.735,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4739,56 +4739,56 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.716,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.743,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.52,
+     "confidence": 0.513,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.748,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.741,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.744,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.686,
+     "confidence": 0.697,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.746,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4802,7 +4802,56 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.716,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.745,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.736,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.747,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.708,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.746,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.711,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4816,7 +4865,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.734,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4830,91 +4879,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.75,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.698,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.702,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.684,
+     "confidence": 0.712,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4928,28 +4900,56 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.75,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.751,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.694,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.715,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.745,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.736,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.748,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.749,
      "candidates": 7,
      "active_ids": 14
     },
@@ -4963,42 +4963,42 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.684,
+     "confidence": 0.694,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.75,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.334,
+     "confidence": 0.318,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.745,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.293,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.323,
+     "confidence": 0.247,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5012,7 +5012,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.478,
+     "confidence": 0.496,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5026,14 +5026,28 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.396,
+     "confidence": 0.402,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.396,
+     "confidence": 0.293,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.262,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.381,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5047,28 +5061,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.399,
+     "confidence": 0.256,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.323,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.266,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.289,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5082,21 +5082,21 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.23,
+     "confidence": 0.195,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.23,
+     "confidence": 0.207,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.478,
+     "confidence": 0.496,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5110,14 +5110,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.308,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.396,
+     "confidence": 0.352,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5145,49 +5145,49 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.323,
+     "confidence": 0.262,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.478,
+     "confidence": 0.493,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.742,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.366,
+     "confidence": 0.262,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.289,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.64,
+     "confidence": 0.632,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.276,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5201,70 +5201,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.323,
+     "confidence": 0.258,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.323,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.478,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.23,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.448,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.323,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.334,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.388,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.731,
-     "candidates": 7,
-     "active_ids": 14
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.26,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5278,28 +5222,84 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.323,
+     "confidence": 0.207,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.702,
+     "confidence": 0.458,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.254,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.396,
+     "confidence": 0.319,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.289,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.733,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.29,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.478,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.255,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.712,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.735,
+     "candidates": 7,
+     "active_ids": 14
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.287,
      "candidates": 7,
      "active_ids": 14
     },
@@ -5313,28 +5313,42 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.735,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.285,
      "candidates": 7,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.734,
+     "confidence": 0.738,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.702,
+     "confidence": 0.712,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.706,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.736,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5348,28 +5362,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.734,
+     "confidence": 0.711,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.668,
+     "confidence": 0.678,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5383,7 +5383,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.746,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5404,7 +5404,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.715,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5418,35 +5418,35 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.734,
+     "confidence": 0.75,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.742,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.703,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.714,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.71,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5460,21 +5460,21 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.734,
+     "confidence": 0.749,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.713,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.701,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5488,7 +5488,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.711,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5502,49 +5502,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.704,
+     "confidence": 0.714,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.734,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.739,
+     "confidence": 0.711,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5565,35 +5530,70 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.745,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.734,
+     "confidence": 0.711,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.759,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.714,
      "candidates": 14,
      "active_ids": 14
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.698,
+     "confidence": 0.702,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.708,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.748,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.711,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.737,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.701,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5607,7 +5607,42 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.703,
+     "confidence": 0.72,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.701,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.678,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.701,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.75,
+     "candidates": 14,
+     "active_ids": 14
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.701,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5621,7 +5656,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.668,
+     "confidence": 0.754,
      "candidates": 14,
      "active_ids": 14
     },
@@ -5635,42 +5670,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.734,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.734,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.698,
-     "candidates": 14,
-     "active_ids": 14
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.731,
+     "confidence": 0.747,
      "candidates": 14,
      "active_ids": 14
     }
@@ -5693,14 +5693,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.447,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.693,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5714,21 +5714,21 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.445,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.696,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.44,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5763,13 +5763,6 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.432,
-     "candidates": 37,
-     "active_ids": 37
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
      "confidence": 0.449,
      "candidates": 37,
      "active_ids": 37
@@ -5777,7 +5770,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.432,
+     "confidence": 0.451,
+     "candidates": 37,
+     "active_ids": 37
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.449,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5847,7 +5847,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.431,
+     "confidence": 0.434,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5868,7 +5868,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.443,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5882,14 +5882,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.446,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.444,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5917,7 +5917,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.445,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5952,7 +5952,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.447,
+     "confidence": 0.455,
+     "candidates": 37,
+     "active_ids": 37
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.451,
      "candidates": 37,
      "active_ids": 37
     },
@@ -5974,13 +5981,6 @@
      "fault": "drop",
      "rank": 1,
      "confidence": 0.434,
-     "candidates": 37,
-     "active_ids": 37
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.419,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6008,14 +6008,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.434,
+     "confidence": 0.451,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.673,
+     "confidence": 0.688,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6029,7 +6029,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.431,
+     "confidence": 0.434,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6043,14 +6043,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.703,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.723,
+     "confidence": 0.736,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6112,8 +6112,8 @@
     },
     {
      "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.186,
+     "rank": 3,
+     "confidence": 0.177,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6134,7 +6134,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.691,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6155,7 +6155,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.67,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6176,21 +6176,21 @@
     {
      "fault": "freeze",
      "rank": 1,
+     "confidence": 0.699,
+     "candidates": 14,
+     "active_ids": 37
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.201,
+     "candidates": 14,
+     "active_ids": 37
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
      "confidence": 0.688,
-     "candidates": 14,
-     "active_ids": 37
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.234,
-     "candidates": 14,
-     "active_ids": 37
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.673,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6204,7 +6204,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.692,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6218,35 +6218,35 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.669,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.691,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.695,
+     "candidates": 14,
+     "active_ids": 37
+    },
+    {
+     "fault": "freeze",
+     "rank": 2,
+     "confidence": 0.182,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.187,
-     "candidates": 14,
-     "active_ids": 37
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.695,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6260,21 +6260,21 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.694,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.689,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.663,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6295,7 +6295,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.703,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6316,7 +6316,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.704,
+     "candidates": 14,
+     "active_ids": 37
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.705,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6330,21 +6337,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.701,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
-     "candidates": 14,
-     "active_ids": 37
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.691,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6358,14 +6358,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.665,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.702,
      "candidates": 14,
      "active_ids": 37
     },
@@ -6386,35 +6386,35 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.704,
      "candidates": 14,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.695,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.499,
+     "confidence": 0.46,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.232,
+     "confidence": 0.195,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.338,
+     "confidence": 0.309,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6428,7 +6428,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.702,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6449,14 +6449,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.685,
+     "confidence": 0.688,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.242,
+     "confidence": 0.172,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6484,7 +6484,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.695,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6498,7 +6498,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.379,
+     "confidence": 0.336,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6526,49 +6526,49 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.272,
+     "confidence": 0.26,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.388,
+     "confidence": 0.323,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.308,
+     "confidence": 0.264,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.232,
+     "confidence": 0.184,
+     "candidates": 13,
+     "active_ids": 37
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 3,
+     "confidence": 0.153,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.166,
+     "confidence": 0.327,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.349,
-     "candidates": 13,
-     "active_ids": 37
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.458,
+     "confidence": 0.422,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6589,7 +6589,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.308,
+     "confidence": 0.263,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6609,29 +6609,29 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 3,
+     "rank": 4,
      "confidence": 0.193,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.166,
+     "rank": 3,
+     "confidence": 0.154,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.461,
+     "confidence": 0.428,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.342,
+     "confidence": 0.29,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6645,7 +6645,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.285,
+     "confidence": 0.226,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6659,28 +6659,28 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.279,
+     "confidence": 0.2,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.379,
+     "confidence": 0.336,
+     "candidates": 13,
+     "active_ids": 37
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 2,
+     "confidence": 0.188,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.242,
-     "candidates": 13,
-     "active_ids": 37
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.242,
+     "confidence": 0.167,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6701,21 +6701,21 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.703,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.379,
+     "confidence": 0.369,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.376,
+     "confidence": 0.336,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6729,14 +6729,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.685,
+     "confidence": 0.688,
      "candidates": 13,
      "active_ids": 37
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.491,
+     "confidence": 0.451,
      "candidates": 13,
      "active_ids": 37
     },
@@ -6771,7 +6771,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.69,
+     "confidence": 0.694,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6792,7 +6792,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.69,
+     "confidence": 0.695,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6813,7 +6813,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.667,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6827,7 +6827,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.662,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6848,7 +6848,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.69,
+     "confidence": 0.703,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6869,14 +6869,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.659,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.662,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6897,7 +6897,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.657,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6918,7 +6918,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.657,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6946,21 +6946,21 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.655,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.669,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.663,
      "candidates": 37,
      "active_ids": 37
     },
@@ -6981,14 +6981,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.657,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.691,
      "candidates": 37,
      "active_ids": 37
     },
@@ -7016,7 +7016,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.663,
      "candidates": 37,
      "active_ids": 37
     },
@@ -7044,7 +7044,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.662,
      "candidates": 37,
      "active_ids": 37
     },
@@ -7065,7 +7065,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.652,
+     "confidence": 0.669,
      "candidates": 37,
      "active_ids": 37
     },
@@ -7079,14 +7079,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.662,
      "candidates": 37,
      "active_ids": 37
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.654,
+     "confidence": 0.668,
      "candidates": 37,
      "active_ids": 37
     }
@@ -7165,14 +7165,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7207,7 +7207,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7221,28 +7221,28 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7263,7 +7263,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.656,
+     "confidence": 0.664,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7298,7 +7298,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.696,
+     "confidence": 0.704,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7312,7 +7312,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7326,7 +7326,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7340,7 +7340,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.682,
+     "confidence": 0.691,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7354,7 +7354,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.656,
+     "confidence": 0.668,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7382,28 +7382,28 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7431,7 +7431,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7445,7 +7445,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 45,
      "active_ids": 45
     },
@@ -7459,14 +7459,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.696,
+     "confidence": 0.707,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.696,
+     "confidence": 0.705,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7487,7 +7487,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7501,21 +7501,21 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.679,
+     "confidence": 0.693,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7529,14 +7529,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.696,
+     "confidence": 0.704,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7549,15 +7549,15 @@
     },
     {
      "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.244,
+     "rank": 2,
+     "confidence": 0.22,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.669,
+     "confidence": 0.679,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7578,14 +7578,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7599,21 +7599,21 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.61,
+     "confidence": 0.624,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.679,
+     "confidence": 0.693,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7655,7 +7655,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.679,
+     "confidence": 0.693,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7669,7 +7669,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7683,7 +7683,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.398,
+     "confidence": 0.329,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7697,7 +7697,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.682,
+     "confidence": 0.691,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7718,7 +7718,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.61,
+     "confidence": 0.624,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7746,35 +7746,35 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.426,
+     "confidence": 0.356,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.273,
+     "confidence": 0.233,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.696,
+     "confidence": 0.704,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7795,7 +7795,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 25,
      "active_ids": 45
     },
@@ -7809,7 +7809,7 @@
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.293,
+     "confidence": 0.308,
      "candidates": 21,
      "active_ids": 45
     },
@@ -7823,14 +7823,14 @@
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.251,
+     "confidence": 0.264,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.241,
+     "confidence": 0.238,
      "candidates": 21,
      "active_ids": 45
     },
@@ -7844,7 +7844,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.213,
+     "confidence": 0.206,
      "candidates": 21,
      "active_ids": 45
     },
@@ -7858,28 +7858,28 @@
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.265,
+     "confidence": 0.247,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.312,
+     "confidence": 0.291,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 3,
-     "confidence": 0.251,
+     "confidence": 0.263,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.228,
+     "confidence": 0.214,
      "candidates": 21,
      "active_ids": 45
     },
@@ -7893,7 +7893,7 @@
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.265,
+     "confidence": 0.242,
      "candidates": 21,
      "active_ids": 45
     },
@@ -7914,14 +7914,14 @@
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.263,
+     "confidence": 0.279,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.265,
+     "rank": 3,
+     "confidence": 0.247,
      "candidates": 21,
      "active_ids": 45
     },
@@ -7949,21 +7949,21 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.223,
+     "confidence": 0.216,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.58,
+     "confidence": 0.593,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.258,
+     "rank": 4,
+     "confidence": 0.234,
      "candidates": 21,
      "active_ids": 45
     },
@@ -7977,14 +7977,14 @@
     {
      "fault": "stuck_bit",
      "rank": 3,
-     "confidence": 0.274,
+     "confidence": 0.247,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.658,
      "candidates": 21,
      "active_ids": 45
     },
@@ -8025,8 +8025,8 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.224,
+     "rank": 2,
+     "confidence": 0.209,
      "candidates": 21,
      "active_ids": 45
     },
@@ -8047,7 +8047,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.312,
+     "confidence": 0.285,
      "candidates": 21,
      "active_ids": 45
     },
@@ -8061,7 +8061,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.366,
+     "confidence": 0.349,
      "candidates": 21,
      "active_ids": 45
     },
@@ -8074,29 +8074,29 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.223,
+     "rank": 1,
+     "confidence": 0.23,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.289,
+     "confidence": 0.306,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
-     "rank": 4,
-     "confidence": 0.219,
+     "rank": 5,
+     "confidence": 0.231,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.321,
+     "confidence": 0.295,
      "candidates": 21,
      "active_ids": 45
     },
@@ -8116,8 +8116,8 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.236,
+     "rank": 2,
+     "confidence": 0.225,
      "candidates": 21,
      "active_ids": 45
     },
@@ -8131,35 +8131,35 @@
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.231,
+     "confidence": 0.22,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.429,
+     "confidence": 0.428,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.256,
+     "rank": 3,
+     "confidence": 0.233,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.669,
+     "confidence": 0.679,
      "candidates": 21,
      "active_ids": 45
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.61,
+     "confidence": 0.624,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8180,7 +8180,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.66,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8194,7 +8194,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.61,
+     "confidence": 0.624,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8250,21 +8250,21 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.66,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.66,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.662,
+     "confidence": 0.67,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8299,7 +8299,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.672,
+     "confidence": 0.682,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8327,7 +8327,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.61,
+     "confidence": 0.624,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8355,7 +8355,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.66,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8383,14 +8383,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.659,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.61,
+     "confidence": 0.624,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8411,14 +8411,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.66,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.635,
+     "confidence": 0.645,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8439,21 +8439,21 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.622,
+     "confidence": 0.634,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.61,
+     "confidence": 0.624,
      "candidates": 45,
      "active_ids": 45
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.669,
+     "confidence": 0.679,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8467,7 +8467,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.622,
+     "confidence": 0.634,
      "candidates": 45,
      "active_ids": 45
     },
@@ -8595,7 +8595,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.65,
+     "confidence": 0.652,
      "candidates": 36,
      "active_ids": 36
     },
@@ -8609,7 +8609,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 36,
      "active_ids": 36
     },
@@ -8791,7 +8791,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 36,
      "active_ids": 36
     },
@@ -8840,7 +8840,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 36,
      "active_ids": 36
     },
@@ -8875,7 +8875,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.699,
+     "confidence": 0.7,
      "candidates": 21,
      "active_ids": 36
     },
@@ -8987,7 +8987,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9050,7 +9050,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.647,
+     "confidence": 0.651,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9127,7 +9127,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9148,14 +9148,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9218,28 +9218,28 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.356,
+     "confidence": 0.298,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.528,
+     "confidence": 0.513,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.436,
+     "confidence": 0.355,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9274,28 +9274,28 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.361,
+     "confidence": 0.342,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
-     "rank": 2,
+     "rank": 5,
      "confidence": 0.205,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.204,
+     "rank": null,
+     "confidence": 0.211,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.384,
+     "confidence": 0.356,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9309,14 +9309,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.398,
+     "confidence": 0.379,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.268,
+     "confidence": 0.241,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9330,14 +9330,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.332,
+     "confidence": 0.314,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.325,
+     "confidence": 0.306,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9379,7 +9379,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.442,
+     "confidence": 0.428,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9400,7 +9400,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.244,
+     "confidence": 0.233,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9421,7 +9421,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9442,7 +9442,7 @@
     {
      "fault": "stuck_bit",
      "rank": 2,
-     "confidence": 0.229,
+     "confidence": 0.233,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9455,7 +9455,7 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 4,
+     "rank": 6,
      "confidence": 0.205,
      "candidates": 21,
      "active_ids": 36
@@ -9463,7 +9463,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.231,
+     "confidence": 0.213,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9476,8 +9476,8 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.228,
+     "rank": 2,
+     "confidence": 0.229,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9498,13 +9498,13 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.364,
+     "confidence": 0.345,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
-     "rank": 6,
+     "rank": null,
      "confidence": 0.205,
      "candidates": 21,
      "active_ids": 36
@@ -9512,7 +9512,7 @@
     {
      "fault": "stuck_bit",
      "rank": 3,
-     "confidence": 0.268,
+     "confidence": 0.271,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9532,8 +9532,8 @@
     },
     {
      "fault": "stuck_bit",
-     "rank": 8,
-     "confidence": 0.204,
+     "rank": null,
+     "confidence": 0.21,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9547,21 +9547,21 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.359,
+     "confidence": 0.341,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.273,
+     "confidence": 0.264,
      "candidates": 21,
      "active_ids": 36
     },
     {
      "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.207,
+     "rank": 5,
+     "confidence": 0.205,
      "candidates": 21,
      "active_ids": 36
     },
@@ -9785,7 +9785,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.613,
+     "confidence": 0.617,
      "candidates": 36,
      "active_ids": 36
     },
@@ -9897,7 +9897,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.663,
+     "confidence": 0.664,
      "candidates": 36,
      "active_ids": 36
     },
@@ -9948,14 +9948,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.752,
+     "confidence": 0.768,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.826,
+     "confidence": 0.827,
      "candidates": 5,
      "active_ids": 5
     },
@@ -9976,35 +9976,49 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.783,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.826,
+     "confidence": 0.827,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.823,
+     "confidence": 0.824,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.826,
+     "confidence": 0.83,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.785,
+     "confidence": 0.79,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.691,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "drop",
+     "rank": 1,
+     "confidence": 0.783,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10025,21 +10039,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.691,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.769,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": 1,
-     "confidence": 0.845,
+     "confidence": 0.847,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10053,35 +10053,35 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.804,
+     "confidence": 0.808,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.785,
+     "confidence": 0.79,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.827,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.804,
+     "confidence": 0.808,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.796,
+     "confidence": 0.797,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10095,14 +10095,14 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.828,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.788,
+     "confidence": 0.79,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10123,7 +10123,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.823,
+     "confidence": 0.824,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10144,7 +10144,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.827,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10158,7 +10158,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.846,
+     "confidence": 0.848,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10172,7 +10172,7 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.827,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10186,21 +10186,21 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.804,
+     "confidence": 0.808,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.756,
+     "confidence": 0.757,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.852,
+     "confidence": 0.853,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10214,35 +10214,35 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.827,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.827,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.852,
+     "confidence": 0.853,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.785,
+     "confidence": 0.79,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.782,
+     "confidence": 0.783,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10263,21 +10263,21 @@
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.828,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.837,
+     "confidence": 0.838,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "drop",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.828,
      "candidates": 5,
      "active_ids": 5
     },
@@ -10290,43 +10290,78 @@
     },
     {
      "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.164,
+     "rank": 2,
+     "confidence": 0.171,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.189,
+     "confidence": 0.16,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.252,
+     "confidence": 0.248,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.718,
+     "confidence": 0.719,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.307,
+     "confidence": 0.281,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.319,
+     "confidence": 0.316,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.826,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.277,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.79,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.719,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "freeze",
+     "rank": 1,
+     "confidence": 0.192,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10340,56 +10375,21 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.302,
+     "confidence": 0.296,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.785,
+     "confidence": 0.74,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.718,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.222,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.82,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.302,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.725,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.804,
+     "confidence": 0.808,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10402,22 +10402,22 @@
     },
     {
      "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.189,
+     "rank": 2,
+     "confidence": 0.16,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.824,
+     "confidence": 0.828,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.262,
+     "confidence": 0.239,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10431,112 +10431,112 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.331,
+     "confidence": 0.304,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.787,
+     "confidence": 0.789,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.287,
+     "confidence": 0.262,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.725,
+     "confidence": 0.741,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.277,
+     "confidence": 0.272,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.189,
+     "confidence": 0.16,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.823,
+     "confidence": 0.827,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.837,
+     "confidence": 0.84,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.762,
+     "confidence": 0.764,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.837,
+     "confidence": 0.84,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.307,
+     "confidence": 0.282,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.823,
+     "confidence": 0.827,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.277,
+     "confidence": 0.26,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.705,
+     "confidence": 0.706,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.86,
+     "confidence": 0.862,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.756,
+     "confidence": 0.757,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10550,14 +10550,14 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.825,
+     "confidence": 0.826,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.308,
+     "confidence": 0.304,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10571,35 +10571,35 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.782,
+     "confidence": 0.79,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.78,
+     "confidence": 0.786,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.189,
+     "confidence": 0.16,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.687,
+     "confidence": 0.702,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.762,
+     "confidence": 0.764,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10627,7 +10627,7 @@
     {
      "fault": "freeze",
      "rank": 1,
-     "confidence": 0.804,
+     "confidence": 0.808,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10641,35 +10641,35 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.27,
+     "confidence": 0.252,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.387,
+     "confidence": 0.346,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.458,
+     "confidence": 0.461,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.393,
+     "confidence": 0.394,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.262,
+     "confidence": 0.25,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10683,7 +10683,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.362,
+     "confidence": 0.35,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10697,56 +10697,56 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.46,
+     "confidence": 0.438,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.708,
+     "confidence": 0.711,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.428,
+     "confidence": 0.399,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.345,
+     "confidence": 0.299,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.442,
+     "confidence": 0.416,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.345,
+     "confidence": 0.333,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.379,
+     "confidence": 0.362,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.294,
+     "confidence": 0.297,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10774,7 +10774,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.497,
+     "confidence": 0.501,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10795,70 +10795,28 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.372,
+     "confidence": 0.351,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.355,
+     "confidence": 0.357,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.407,
+     "confidence": 0.371,
      "candidates": 3,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.387,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.387,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.445,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.665,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.329,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.376,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.686,
+     "confidence": 0.352,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10872,91 +10830,49 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
+     "confidence": 0.432,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.668,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.322,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.368,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.686,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.311,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
      "confidence": 0.484,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.407,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.46,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.387,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.591,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.378,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.417,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.355,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.769,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.377,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.517,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.387,
-     "candidates": 3,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.27,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10970,7 +10886,91 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.356,
+     "confidence": 0.46,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.346,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.593,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.34,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.364,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.357,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.771,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.354,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.521,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.346,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.252,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.366,
+     "candidates": 3,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.303,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10984,7 +10984,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.377,
+     "confidence": 0.359,
      "candidates": 3,
      "active_ids": 5
     },
@@ -10998,35 +10998,35 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.774,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.774,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.79,
+     "confidence": 0.794,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.774,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.748,
+     "confidence": 0.749,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11040,49 +11040,42 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.829,
+     "confidence": 0.83,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.827,
+     "confidence": 0.83,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.771,
+     "confidence": 0.773,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.792,
+     "confidence": 0.793,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.774,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.754,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.811,
+     "confidence": 0.769,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11096,7 +11089,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.789,
+     "confidence": 0.812,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.793,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11110,7 +11110,7 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.785,
+     "confidence": 0.786,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11124,7 +11124,56 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.789,
+     "confidence": 0.79,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.758,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.813,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.792,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.706,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.78,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.762,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.734,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11145,55 +11194,6 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.787,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.706,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.773,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.762,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.718,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.758,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.807,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
      "confidence": 0.803,
      "candidates": 5,
      "active_ids": 5
@@ -11201,28 +11201,28 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.789,
+     "confidence": 0.793,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.748,
+     "confidence": 0.749,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.79,
+     "confidence": 0.793,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.789,
+     "confidence": 0.793,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11236,21 +11236,21 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.754,
+     "confidence": 0.756,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.79,
+     "confidence": 0.794,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.754,
+     "confidence": 0.764,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11271,6 +11271,27 @@
     {
      "fault": "rate_halved",
      "rank": 1,
+     "confidence": 0.774,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.855,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
+     "confidence": 0.734,
+     "candidates": 5,
+     "active_ids": 5
+    },
+    {
+     "fault": "rate_halved",
+     "rank": 1,
      "confidence": 0.77,
      "candidates": 5,
      "active_ids": 5
@@ -11278,35 +11299,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.854,
+     "confidence": 0.756,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.718,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.754,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.751,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.792,
+     "confidence": 0.794,
      "candidates": 5,
      "active_ids": 5
     },
@@ -11327,14 +11327,14 @@
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.77,
+     "confidence": 0.774,
      "candidates": 5,
      "active_ids": 5
     },
     {
      "fault": "rate_halved",
      "rank": 1,
-     "confidence": 0.79,
+     "confidence": 0.793,
      "candidates": 5,
      "active_ids": 5
     }
@@ -12071,7 +12071,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.756,
+     "confidence": 0.725,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12092,7 +12092,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.709,
+     "confidence": 0.679,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12113,14 +12113,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.667,
+     "confidence": 0.636,
      "candidates": 2,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.756,
+     "confidence": 0.725,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12148,7 +12148,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.616,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12204,14 +12204,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.657,
      "candidates": 2,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.646,
+     "confidence": 0.616,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12253,7 +12253,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.756,
+     "confidence": 0.725,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12274,7 +12274,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.657,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12295,7 +12295,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.589,
+     "confidence": 0.559,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12323,7 +12323,7 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.688,
+     "confidence": 0.657,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12337,21 +12337,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.644,
+     "confidence": 0.615,
      "candidates": 2,
      "active_ids": 5
     },
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.709,
-     "candidates": 2,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.832,
+     "confidence": 0.679,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12365,7 +12358,14 @@
     {
      "fault": "stuck_bit",
      "rank": 1,
-     "confidence": 0.732,
+     "confidence": 0.832,
+     "candidates": 2,
+     "active_ids": 5
+    },
+    {
+     "fault": "stuck_bit",
+     "rank": 1,
+     "confidence": 0.702,
      "candidates": 2,
      "active_ids": 5
     },
@@ -12756,1427 +12756,6 @@
     }
    ],
    "vehicle": "Vehicle_B"
-  },
-  {
-   "capture": "cli_hvac_timed_precool.parquet",
-   "ids_in_baseline": 26,
-   "active_ids": 5,
-   "eligible_ids": {
-    "drop": 5,
-    "rate_halved": 5,
-    "freeze": 5,
-    "stuck_bit": 5
-   },
-   "capture_seconds": 309,
-   "healthy_false_flag_rate": 0.04388,
-   "trials": [
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "drop",
-     "rank": null,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "freeze",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "stuck_bit",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 5,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 2,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 3,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 1,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    },
-    {
-     "fault": "rate_halved",
-     "rank": 6,
-     "confidence": 0.158,
-     "candidates": 5,
-     "active_ids": 5
-    }
-   ],
-   "vehicle": "2015_leaf_candumps"
-  },
-  {
-   "capture": "cli_timer_pre_2hr_setup.parquet",
-   "skipped": "too short or too few active ids",
-   "vehicle": "2015_leaf_candumps"
   }
  ],
  "attacks": [

@@ -11,7 +11,7 @@
   "result": {
     "t0": 1700000402.0,
     "failing_window_count": 16,
-    "passing_window_count": 240,
+    "passing_window_count": 505,
     "suspects": [
       {
         "arb_id": 126,
@@ -25,86 +25,86 @@
       {
         "arb_id": 516,
         "kind": "stuck_bit",
-        "score": 0.22017621148199482,
+        "score": 0.15494494670022804,
         "failing_windows": 11,
-        "passing_windows": 145,
+        "passing_windows": 304,
         "first_flag_time": 1700000397.0,
         "note": ""
       },
       {
         "arb_id": 570,
         "kind": "stuck_bit",
-        "score": 0.19230769230769232,
+        "score": 0.1355815361366601,
         "failing_windows": 10,
-        "passing_windows": 159,
+        "passing_windows": 330,
         "first_flag_time": 1700000399.0,
         "note": ""
       },
       {
         "arb_id": 369,
         "kind": "frozen",
-        "score": 0.15811388300841897,
+        "score": 0.1091089451179962,
         "failing_windows": 2,
-        "passing_windows": 8,
+        "passing_windows": 19,
         "first_flag_time": 1700000397.0,
         "note": ""
       },
       {
         "arb_id": 535,
         "kind": "stuck_bit",
-        "score": 0.1436739427831727,
+        "score": 0.1013606067599229,
         "failing_windows": 6,
-        "passing_windows": 103,
+        "passing_windows": 213,
         "first_flag_time": 1700000401.0,
         "note": ""
       },
       {
         "arb_id": 72,
         "kind": "stuck_bit",
-        "score": 0.14002800840280097,
+        "score": 0.09901475429766744,
         "failing_windows": 4,
-        "passing_windows": 47,
+        "passing_windows": 98,
         "first_flag_time": 1700000405.0,
         "note": ""
       },
       {
         "arb_id": 943,
         "kind": "stuck_bit",
-        "score": 0.1091089451179962,
+        "score": 0.07580980435789034,
         "failing_windows": 4,
-        "passing_windows": 80,
+        "passing_windows": 170,
         "first_flag_time": 1700000398.0,
         "note": ""
       },
       {
         "arb_id": 524,
         "kind": "stuck_bit",
-        "score": 0.07537783614444091,
+        "score": 0.05157106231293967,
         "failing_windows": 2,
-        "passing_windows": 42,
+        "passing_windows": 92,
         "first_flag_time": 1700000399.0,
         "note": ""
       },
       {
         "arb_id": 560,
         "kind": "stuck_bit",
-        "score": 0.04490132550669373,
+        "score": 0.03077287274483318,
         "failing_windows": 1,
-        "passing_windows": 30,
+        "passing_windows": 65,
         "first_flag_time": 1700000398.0,
         "note": ""
       },
       {
         "arb_id": 373,
         "kind": "frozen",
-        "score": 0.035355339059327376,
+        "score": 0.026352313834736494,
         "failing_windows": 1,
-        "passing_windows": 49,
+        "passing_windows": 89,
         "first_flag_time": 1700000397.0,
         "note": ""
       }
     ],
-    "confidence": 0.791,
+    "confidence": 0.824,
     "log_start": 1699999999.999023,
     "next_test": "Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again.",
     "episodes": [
@@ -116,12 +116,6 @@
       },
       {
         "arb_id": 560,
-        "kind": "stuck_bit",
-        "start": 1700000372.0,
-        "end": 1700000373.0
-      },
-      {
-        "arb_id": 570,
         "kind": "stuck_bit",
         "start": 1700000372.0,
         "end": 1700000373.0
@@ -744,23 +738,32 @@
         "start": 1700000431.0,
         "end": 1700000432.0
       }
+    ],
+    "reference_windows": 265,
+    "drive_specific_ids": [
+      516,
+      570
     ]
   },
   "facts": [
     {
       "id": "F1",
-      "text": "Message 0x7E stopped transmitting, first seen 400 s into the log. It deviated in 13 of 16 one-second windows around the failure, and in 0 healthy windows (score 0.90, confidence 0.79)."
+      "text": "Message 0x7E stopped transmitting, first seen 400 s into the log. It deviated in 13 of 16 one-second windows around the failure, and in 0 windows without the failure (score 0.90, confidence 0.82)."
     },
     {
       "id": "F2",
-      "text": "The next suspect is message 0x204, which held a bit still that normally changes in every window (score 0.22)."
+      "text": "2 messages (for example 0x204, 0x23A) already differed from the healthy log in most of the 265 seconds checked before the failure, so they were discounted; if this number is large, the healthy log is a poor match for this drive."
     },
     {
       "id": "F3",
-      "text": "According to ford_lincoln_base_pt.dbc, 0x7E is SteeringPinion_Data, sent by PSCM every 10 ms, carrying 6 signals that are read by ABS_ESC, CMR_DSMC, ECM_Diesel, GWM, IPMA_ADAS, PCM, PCM_HEV, TCCM, TCM_DSL, VDM."
+      "text": "The next suspect is message 0x204, which held a bit still that normally changes in every window (score 0.15)."
     },
     {
       "id": "F4",
+      "text": "According to ford_lincoln_base_pt.dbc, 0x7E is SteeringPinion_Data, sent by PSCM every 10 ms, carrying 6 signals that are read by ABS_ESC, CMR_DSMC, ECM_Diesel, GWM, IPMA_ADAS, PCM, PCM_HEV, TCCM, TCM_DSL, VDM."
+    },
+    {
+      "id": "F5",
       "text": "Verify id 0x7E first (silent): power-cycle or isolate the sender and check that it transmits again."
     }
   ],
