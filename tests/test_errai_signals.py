@@ -196,15 +196,30 @@ def test_difference_present_before_the_failure_is_discounted():
     assert any("already differed from the healthy log" in f.text for f in build_facts(result))
 
 
-def test_short_log_before_failure_falls_back_and_says_so():
+def test_short_log_before_failure_uses_short_reference_and_says_so():
     healthy = traffic()
     source = memory_source(healthy)
     baseline = learn_baseline(source, 0.0, 240.0)
     passing = count_healthy_flags(source, baseline, 240.0, 400.0)
     run = other_drive()
     failing = inject(run, "drop", 0x200, 20.0, np.random.default_rng(0))
-    result = locate([failing.chunk], baseline, passing, Axis(0.0, 1.0, 400), 22.0)
-    assert result.reference_windows == 0
+    axis = Axis(0.0, 1.0, 400)
+    assert locate([failing.chunk], baseline, passing, axis, 22.0, self_reference=False).suspects[0].arb_id == 0x500
+    result = locate([failing.chunk], baseline, passing, axis, 22.0)
+    assert result.reference_mode == "short" and result.reference_windows == 17
+    assert result.suspects[0].arb_id == 0x200
+    assert any("Only 17 seconds of this log come before the failure" in f.text for f in build_facts(result))
+
+
+def test_no_log_before_failure_falls_back_and_says_so():
+    healthy = traffic()
+    source = memory_source(healthy)
+    baseline = learn_baseline(source, 0.0, 240.0)
+    passing = count_healthy_flags(source, baseline, 240.0, 400.0)
+    run = other_drive()
+    failing = inject(run, "drop", 0x200, 4.0, np.random.default_rng(0))
+    result = locate([failing.chunk], baseline, passing, Axis(0.0, 1.0, 400), 6.0)
+    assert result.reference_windows == 0 and result.reference_mode == "none"
     assert any("too short to check" in f.text for f in build_facts(result))
 
 

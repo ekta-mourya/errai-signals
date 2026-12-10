@@ -94,6 +94,13 @@ Per pair (failing vehicle <- baseline vehicle), first place with self-reference:
 
 Stuck bits remain the weak case. When the failure is noticed long after it starts, part of it falls into the reference windows and is discounted (see LIMITS.md).
 
+**Short lead-in.** The same test with the fault 5 to 40 s after the failing drive starts (seed 23), as in the ORNL ROAD attack captures, where there is too little log before the failure for the 30 s guard. With fewer than 10 guarded windows, the windows just before the failure are used without the guard (at least 3), and the brief says so. This variant was written after the ROAD result, so ROAD is now development data for this change.
+
+| | Trials | 1st, long reference only | 1st, with short reference | Top 3, with short reference |
+|---|---|---|---|---|
+| all four faults | 1200 | 34% | **74%** | 82% |
+| one bit sticks | 300 | 34% | **53%** | 60% |
+
 ## 142-capture attack set of 7 Dec: weak (measured before self-reference)
 
 These figures come from the code of 7 Dec 2026, before self-reference (section 3b), and were first published as ORNL ROAD. They are not ORNL ROAD: ROAD's attacks are fuzzing, correlated-signal, max-speedometer, max-coolant-temperature, reverse-light and accelerator captures in candump `.log` files, and it names healthy drives `ambient_*`. The attack names and `attack-free` files below match another public CAN intrusion set; the exact source is being confirmed. ORNL ROAD itself is in the next section.
@@ -110,9 +117,9 @@ These figures come from the code of 7 Dec 2026, before self-reference (section 3
 
 Most common first suspect, A: 0x2 (42), 0xAA (38), 0xC7 (32). B: 0x2 (42), 0xC9 (16), 0x3E9 (14).
 
-## ORNL ROAD: held-out test
+## ORNL ROAD
 
-Protocol fixed before the run (`benchmarks/run_road_ornl.py`); nothing was designed or tuned on ROAD. Truth is the injected id from `capture_metadata.json`. The failure is noticed 2 s after the injection starts. Single baseline: the longest ambient drive (`ambient_highway_street_driving_long`). Pooled: all 12 ambient drives.
+Protocol fixed before the first run (`benchmarks/run_road_ornl.py`); nothing was designed or tuned on ROAD before it. The short reference (section 3b) was designed after that first run, so from then on ROAD is development data, not a held-out test. The numbers below are from the latest run; `results/road_ornl.json` names the code version. Truth is the injected id from `capture_metadata.json`. The failure is noticed 2 s after the injection starts. Single baseline: the longest ambient drive (`ambient_highway_street_driving_long`). Pooled: all 12 ambient drives.
 
 Scored 26 attack captures; skipped 7 with no injected message id (accelerator attacks inject none; fuzzing injects random ids).
 
@@ -123,4 +130,4 @@ Scored 26 attack captures; skipped 7 with no injected message id (accelerator at
 | all ambient drives | off | 13 of 26 | 19 of 26 |
 | all ambient drives | on | 13 of 26 | 19 of 26 |
 
-Random guessing: 0.2 first. 26 captures start less than 40 s before the injection, so self-reference could not be used on them and they are scored as without it.
+Code version: `ad3d86c`. Random guessing: 0.2 first. This run predates the short reference: 26 of 26 captures start too soon before the injection (4 to 42 s) for the 30 s guard, so self-reference was not used on them. That is why its rows equal the rows without it.

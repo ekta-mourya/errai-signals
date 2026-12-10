@@ -200,6 +200,24 @@ def main() -> None:
             "windows and is discounted (see LIMITS.md).",
             "",
         ]
+        early_path = REPO / "results" / "cross_capture_early.json"
+        if early_path.exists():
+            early = json.loads(early_path.read_text())
+            early_before_path = REPO / "results" / "cross_capture_early_before.json"
+            early_before = json.loads(early_before_path.read_text()) if early_before_path.exists() else []
+            lines += [
+                "**Short lead-in.** The same test with the fault 5 to 40 s after the failing drive starts (seed 23), as in the ORNL ROAD "
+                "attack captures, where there is too little log before the failure for the 30 s guard. With fewer than 10 guarded windows, "
+                "the windows just before the failure are used without the guard (at least 3), and the brief says so. This variant was "
+                "written after the ROAD result, so ROAD is now development data for this change.",
+                "",
+                "| | Trials | 1st, long reference only | 1st, with short reference | Top 3, with short reference |",
+                "|---|---|---|---|---|",
+                f"| all four faults | {len(early)} | {percent(rate(early_before, 1))} | **{percent(rate(early, 1))}** | {percent(rate(early, 3))} |",
+                f"| one bit sticks | {sum(1 for r in early if r['fault'] == 'stuck_bit')} | {percent(rate(early_before, 1, fault='stuck_bit'))} | "
+                f"**{percent(rate(early, 1, fault='stuck_bit'))}** | {percent(rate(early, 3, fault='stuck_bit'))} |",
+                "",
+            ]
 
     road_path = REPO / "results" / "road_benchmark.json"
     if road_path.exists():
@@ -251,9 +269,11 @@ def main() -> None:
             return sum(1 for r in rows if r[arm]["rank"] is not None and r[arm]["rank"] <= k)
 
         lines += [
-            "## ORNL ROAD: held-out test",
+            "## ORNL ROAD",
             "",
-            "Protocol fixed before the run (`benchmarks/run_road_ornl.py`); nothing was designed or tuned on ROAD. Truth is the injected id "
+            "Protocol fixed before the first run (`benchmarks/run_road_ornl.py`); nothing was designed or tuned on ROAD before it. "
+            "The short reference (section 3b) was designed after that first run, so from then on ROAD is development data, not a held-out test. "
+            "The numbers below are from the latest run; `results/road_ornl.json` names the code version. Truth is the injected id "
             "from `capture_metadata.json`. The failure is noticed 2 s after the injection starts. Single baseline: the longest ambient drive "
             f"(`{ornl['baseline_single']}`). Pooled: all {ornl['ambient_captures']} ambient drives.",
             "",
@@ -267,11 +287,19 @@ def main() -> None:
                                ("pooled_plain", "all ambient drives", "off"), ("pooled_self", "all ambient drives", "on")):
             lines.append(f"| {base} | {ref} | {count(arm, 1)} of {len(rows)} | {count(arm, 3)} of {len(rows)} |")
         chance1 = sum(1 / r["ids_in_run"] for r in rows)
-        short = sum(1 for r in rows if r["single_self"]["reference_windows"] == 0)
+        if "reference_mode" in rows[0]["single_self"]:
+            modes = {}
+            for r in rows:
+                modes[r["single_self"]["reference_mode"]] = modes.get(r["single_self"]["reference_mode"], 0) + 1
+            usage = (f"Self-reference per capture: {modes.get('long', 0)} with the 30 s guard, {modes.get('short', 0)} with the short "
+                     f"reference, {modes.get('none', 0)} without (under 3 s of log before the injection).")
+        else:
+            guarded = sum(1 for r in rows if r["single_self"]["reference_windows"])
+            usage = (f"This run predates the short reference: {len(rows) - guarded} of {len(rows)} captures start too soon before the "
+                     "injection (4 to 42 s) for the 30 s guard, so self-reference was not used on them. That is why its rows equal the rows without it.")
         lines += [
             "",
-            f"Random guessing: {chance1:.1f} first. {short} captures start less than 40 s before the injection, so self-reference "
-            "could not be used on them and they are scored as without it.",
+            f"Code version: `{ornl.get('code_version', 'ad3d86c')}`. Random guessing: {chance1:.1f} first. {usage}",
             "",
         ]
     (REPO / "docs" / "RESULTS.md").write_text("\n".join(lines))

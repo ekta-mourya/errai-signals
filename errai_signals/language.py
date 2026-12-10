@@ -72,6 +72,11 @@ def build_facts(
         f"It deviated in {top.failing_windows} of {result.failing_window_count} one-second windows around {failure_label}, "
         f"and in {top.passing_windows} windows without the failure (score {top.score:.2f}, confidence {result.confidence:.2f})."
     )
+    if result.reference_mode == "short":
+        add(
+            f"Only {result.reference_windows} seconds of this log come before the failure, so they were all used as the "
+            "comparison; if the failure began earlier than it was noticed, its real source may have been discounted."
+        )
     if result.reference_windows:
         if result.drive_specific_ids:
             examples = ", ".join(f"0x{i:X}" for i in result.drive_specific_ids[:3])

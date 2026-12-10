@@ -27,6 +27,7 @@ Protocol
 
 import json
 import math
+import subprocess
 import sys
 from pathlib import Path
 
@@ -112,11 +113,14 @@ def main(road_dir: Path, work_dir: Path, out: Path) -> None:
                     "rank": ranks[0] if ranks else None,
                     "top": f"0x{result.suspects[0].arb_id:X}" if result.suspects else None,
                     "reference_windows": result.reference_windows,
+                    "reference_mode": result.reference_mode,
                 }
         rows.append(row)
         print(row["capture"], {k: v["rank"] for k, v in row.items() if isinstance(v, dict)}, flush=True)
 
-    output = {"baseline_single": longest.stem, "ambient_captures": len(ambient), "rows": rows, "skipped": skipped}
+    version = subprocess.run(["git", "-C", str(REPO), "rev-parse", "--short", "HEAD"], capture_output=True, text=True).stdout.strip()
+    output = {"code_version": version or "unknown", "baseline_single": longest.stem, "ambient_captures": len(ambient),
+              "rows": rows, "skipped": skipped}
     out.write_text(json.dumps(output, indent=1))
     summary(output)
 
@@ -133,6 +137,10 @@ def summary(output: dict) -> None:
         first = sum(1 for r in rows if r[arm]["rank"] == 1)
         top3 = sum(1 for r in rows if r[arm]["rank"] is not None and r[arm]["rank"] <= 3)
         print(f"  {arm:<13} first {first} of {len(rows)}, top 3 {top3} of {len(rows)}")
+    modes = {}
+    for r in rows:
+        modes[r["single_self"]["reference_mode"]] = modes.get(r["single_self"]["reference_mode"], 0) + 1
+    print(f"  self-reference used: {modes}")
     print("done", flush=True)
 
 

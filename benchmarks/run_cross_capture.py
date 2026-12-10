@@ -16,12 +16,14 @@ Protocol
   baseline.varies >= 0.5, stuck_bit needs a bit that X's baseline marks as moving AND that toggles in
   Y before the fault (otherwise the fault leaves no trace).
 - Fault start: uniform in [40 %, 90 %] of Y's capture. Failure noticed 2 s after the start.
+  Variant `--early` (added 10 Dec, written before it was run): fault 5 to 40 s after Y's capture starts, seed 23,
+  the short lead-in of the ORNL ROAD attack captures (4 to 42 s).
   Failing windows: 5 s before to 10 s after the noticed time (same as the published test).
 - Score: rank of the injected id. Random: 1 / (active ids in Y) for top 1, k / n for top k.
 - Run once on the code before self-reference (results/cross_capture_before.json) and once after
   (results/cross_capture.json). No parameter was tuned on this test.
 
-Usage: python benchmarks/run_cross_capture.py <parquet_dir>/AutoCAN results/cross_capture.json
+Usage: python benchmarks/run_cross_capture.py <parquet_dir>/AutoCAN results/cross_capture.json [--early]
 (the parquet folder written by benchmarks/run_public_datasets.py)
 """
 
@@ -45,7 +47,8 @@ PATH = {
     "C": ROOT / "Hyundai/Vehicle_C", "D": ROOT / "Hyundai/Vehicle_D", "F": ROOT / "Hyundai/Vehicle_F",
 }
 PAIRS = [("C", "D"), ("C", "F"), ("D", "C"), ("D", "F"), ("A", "B"), ("B", "A")]
-TRIALS, SEED, DELAY, BEFORE, AFTER = 50, 11, 2.0, 5.0, 10.0
+EARLY = "--early" in sys.argv
+TRIALS, SEED, DELAY, BEFORE, AFTER = 50, 23 if EARLY else 11, 2.0, 5.0, 10.0
 
 
 def toggles(data: np.ndarray, bit: int) -> bool:
@@ -83,7 +86,7 @@ def main(out: Path) -> None:
             done = 0
             while done < TRIALS:
                 arb_id = int(rng.choice(eligible[fault]))
-                start = r0 + rng.uniform(0.4, 0.9) * seconds
+                start = r0 + (rng.uniform(5.0, 40.0) if EARLY else rng.uniform(0.4, 0.9) * seconds)
                 bit = None
                 if fault == "stuck_bit":
                     earlier = run["data"][(run["arb_id"] == arb_id) & (run["ts"] < start)]

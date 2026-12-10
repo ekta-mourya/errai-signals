@@ -20,7 +20,11 @@ windows of the failing run that end well before the failure (`guard` seconds
 before the failing windows start) are therefore also counted as passing
 windows. A deviation present before the failure is a property of this drive,
 not of the failure. If the failing run has fewer than `MIN_REFERENCE` such
-windows, nothing changes and the result says so (`reference_windows` = 0).
+windows, the windows just before the failing windows are used without the
+guard (`reference_mode` = "short"), as long as there are `MIN_SHORT_REFERENCE`
+of them: a short look is better than none when the healthy log is a poor match,
+but a failure that began earlier than it was noticed can then be discounted.
+With even fewer, nothing changes and the result says so (`reference_windows` = 0).
 """
 
 from __future__ import annotations
@@ -56,6 +60,7 @@ class RcaResult:
     next_test: str = ""
     episodes: list[dict] = field(default_factory=list)
     reference_windows: int = 0  # windows of the failing run, before the failure, used as passing windows
+    reference_mode: str = "none"  # "long" (with the guard), "short" (no guard) or "none"
     drive_specific_ids: list[int] = field(default_factory=list)  # ids abnormal in most reference windows
 
     def top_ids(self, k: int) -> list[int]:
@@ -66,7 +71,8 @@ class RcaResult:
 
 
 GUARD_S = 30.0  # gap between the reference windows and the failing windows: the failure may begin before it is noticed
-MIN_REFERENCE = 10  # fewer reference windows than this and self-reference is not used
+MIN_REFERENCE = 10  # fewer reference windows than this with the guard, and the short reference is tried
+MIN_SHORT_REFERENCE = 3  # fewer windows than this before the failing windows, and self-reference is not used
 DRIVE_SPECIFIC_SHARE = 0.5  # an id flagged in at least this share of reference windows is reported as drive-specific
 
 
@@ -105,6 +111,7 @@ def locate(
 
     # Reference windows: inside the log (some frame arrived) and ending `guard` seconds before the failing windows.
     reference = np.zeros(axis.count, dtype=bool)
+    mode = "none"
     if self_reference and failing.count:
         occupied = np.zeros(axis.count, dtype=bool)
         for counts in failing.count.values():
@@ -113,6 +120,10 @@ def locate(
         reference_end = first - int(math.ceil(guard / axis.size))
         if reference_end - log_first >= MIN_REFERENCE:
             reference[log_first:reference_end] = True
+            mode = "long"
+        elif first - log_first >= MIN_SHORT_REFERENCE:
+            reference[log_first:first] = True
+            mode = "short"
     reference_total = int(reference.sum())
 
     best: dict[int, Suspect] = {}
@@ -136,6 +147,7 @@ def locate(
     ranked = sorted(best.values(), key=lambda s: (-s.score, s.first_flag_time, s.arb_id))[:top]
     result = RcaResult(t0, failing_total, passing.windows + reference_total, ranked, log_start=axis.start)
     result.reference_windows = reference_total
+    result.reference_mode = mode
     result.drive_specific_ids = sorted(drive_specific)
     if ranked:
         margin = ranked[0].score - (ranked[1].score if len(ranked) > 1 else 0.0)
