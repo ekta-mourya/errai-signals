@@ -16,6 +16,10 @@ behind a failing test) and [errai-trace](https://github.com/ekta-mourya/errai-tr
 |---|---|
 | Right message ranked 1st, injected fault, **baseline from a different vehicle of the same platform** (1,200 trials) | **87%** (before self-reference: 25%; random: 9%) |
 | Same, in the top 3 | **94%** |
+| Same test, fault only 5 to 40 s into the drive (short lead-in, as in ORNL ROAD) | **74%** first, 82% top 3 (before the short reference: 34%) |
+| ORNL ROAD, 13 direct injections, one healthy drive recorded under *different* conditions (road vs dyno) | **9 of 13** first (before self-reference: 0) |
+| ORNL ROAD, same, all 12 healthy drives as baseline | **11 of 13** first, 13 of 13 top 3 |
+| ORNL ROAD, 13 masquerade attacks (message replaced, timing unchanged) | **weak**: 0 of 13 first with one drive, 4 of 13 pooled |
 | Right message ranked 1st, injected fault, baseline from the first half of the same drive, 8 vehicles never used for tuning (1,600 trials) | **96%** (random: 9%) |
 | Labelled attacks: first suspect is an attack id | DoS **10 of 10**, spoofing **12 of 12**, fuzzy **10 of 10**, replay **9 of 10** |
 | One 3.8 GB log, 81.9 million frames, 11.7 hours | ingest 239 s, **537 MB** peak memory; baseline and analysis over the whole log 6 s, 465 MB |
@@ -25,14 +29,18 @@ behind a failing test) and [errai-trace](https://github.com/ekta-mourya/errai-tr
 Injected faults are easy cases by design (the answer is known, so it can be scored). They show the
 method works and where it breaks. They are not a promise about your ECU. The same-drive figure is the easy
 version of the test; the different-vehicle figure is closer to real use, where the healthy log is another drive.
-The attack rows are the same drive too: the AutoCAN attack files are the normal capture with attack frames added. [docs/RESULTS.md](docs/RESULTS.md)
-lists the cases where it fails.
+The attack rows are the same drive too: the AutoCAN attack files are the normal capture with attack frames added.
+The ORNL ROAD rows are development data: the short reference was designed after ROAD's first run. Random guessing
+on ROAD ranks the right message first in about 0.2 of 26 captures. [docs/RESULTS.md](docs/RESULTS.md) lists the cases where it fails.
+
+**Use a healthy log recorded under the same conditions** (same rig or dyno, same test script) and keep at least
+40 s of log before each failure. Both decide the result more than any setting.
 
 ## What goes in, what comes out
 
 | | |
 |---|---|
-| **In** | CAN logs: `candump`/SocketCAN `.log`, OVMS `.crtd`, AutoCAN-style `.csv`, Vector `.asc`/`.blf`, PEAK `.trc`. DLT `.dlt` logs. MDF4 `.mf4`. DBC files. A *healthy* log of the same vehicle |
+| **In** | CAN logs: `candump`/SocketCAN `.log`, OVMS `.crtd`, AutoCAN-style `.csv`, Vector `.asc`/`.blf`, PEAK `.trc`. DLT `.dlt` logs. MDF4 `.mf4`. DBC files. A *healthy* log of the same vehicle, recorded under the same conditions |
 | **Out** | `findings.json` (ranked suspects with the evidence behind each), `brief.md` (the language layer), `timeline.svg`, `*.quality.json` (what was wrong with the data) |
 | **Runs on** | a laptop or a cluster node, no network, no GPU, no language model required |
 
@@ -106,8 +114,18 @@ Apache-2.0. Data sources and their terms: [NOTICE](NOTICE).
 
 ## Where it is weak
 
-*Measured on 7 Dec, before self-reference.* On a set of 142 labelled attack captures (never used for tuning; first published here as ORNL ROAD, which it is not, see `docs/RESULTS.md`), with one healthy drive as the baseline, the first suspect is an attack id in 24 captures, which is what random guessing gives (25.9). The top 3 holds an attack id in 51 (chance 33.1). A baseline from a different drive makes the same few ids look abnormal in every capture.
+**A healthy log from different conditions.** Every message that differs between the two recordings looks abnormal.
+Self-reference discounts differences already present before the failure, using the failing log itself
+(30 s guard when there is at least 40 s of log before the failure, otherwise the seconds that exist, minimum 3).
+On ORNL ROAD, with a road drive as the baseline for dyno attacks, this took direct injections from 0 to 9 of 13 first.
+It cannot help when the log starts at the failure; the brief then says so.
 
-Learning the baseline from all six healthy captures together lifts this to 80 first and 87 in the top 3. That change was made after seeing the first result, on the same attack captures, so treat it as promising, not proven: it needs a test on data it has not seen. It helps least on masquerade-style attacks (about 5 to 7 of 14 first for rpm, speed, force-neutral and standstill) and not at all on the rpm-accessory captures (0 of 4). Comparing a drive with a different healthy drive is what broke it: ids that simply differ between the two drives were flagged in every second and tied with the real culprit. Self-reference is the fix (87% instead of 25% on the different-vehicle test). The real ORNL ROAD dataset, never used for design or tuning, is the held-out check: `benchmarks/run_road_ornl.py`. Details: `docs/RESULTS.md`.
+**Masquerade attacks and stuck bits.** When a message is replaced with values inside its healthy range and its
+timing does not change, message-level features barely move: 0 to 4 of 13 ROAD masquerade attacks first. Stuck bits
+are the weakest injected fault (53 to 63% first on different-vehicle tests). Both need signal-level ranking over
+decoded values, the next item on the roadmap.
+
+**The 142-capture set of 7 Dec** (first published here as ORNL ROAD, which it is not) scored at chance with one healthy
+drive before self-reference; it has not been rerun. Details: `docs/RESULTS.md`.
 
 **Several buses in one log.** The features treat each arbitration id as one message. If the same id appears on two buses, or as both an 11-bit and a 29-bit id, the streams are merged, and a fault on one of them is diluted by the other. Ingest counts these ids (`ids_on_several_streams` in the quality report, and a data-quality line in the brief) so the merge is visible. Keying every feature by bus and id is not done yet. The 142 captures above have no bus column, so their figures are not affected.
