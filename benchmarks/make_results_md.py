@@ -320,7 +320,7 @@ def main() -> None:
             "signals it follows in healthy drives, and a combination of states never seen together. Input here is ROAD's `signal_extractions` "
             "(decoded with its DBC). Protocol and split were written before the code: `docs/MASQUERADE_PROTOCOL.md`. Development: 4 speedometer "
             "and coolant captures. **Held-out test, run once on the frozen code "
-            f"(`{sig_test['code_version']}`, identical code in GitHub commit `9a18000`): 9 reverse-light and correlated-signal captures.**",
+            f"(`{sig_test['code_version']}`, identical code in GitHub commit `2c51d9a`): 9 reverse-light and correlated-signal captures.**",
             "",
             "| Baseline | Self-reference | Dev: first / top 3 (of 4) | **Test: first / top 3 (of 9)** |",
             "|---|---|---|---|",

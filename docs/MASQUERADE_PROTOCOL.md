@@ -32,4 +32,4 @@ The held-out numbers are published whatever they are.
 3. A signal counts as breaking its relations only when **more than half** of them break (the first version said
    "at least half", which let a partner with one of two relations broken tie with the impostor).
 
-The method was then frozen (commit `ff689f8`) and the 9 held-out captures were run once. When the series was rebased onto the GitHub history it became commit `9a18000`; the code (`errai_signals/`, `benchmarks/`, `tests/`) is identical, which `git diff ff689f8 9a18000 -- errai_signals benchmarks tests` would show as empty.
+The method was then frozen (commit `ff689f8`) and the 9 held-out captures were run once. When the series was rebased onto the GitHub history it became commit `2c51d9a`; the code (`errai_signals/`, `benchmarks/`, `tests/`) is identical, which `git diff ff689f8 2c51d9a -- errai_signals benchmarks tests` would show as empty.

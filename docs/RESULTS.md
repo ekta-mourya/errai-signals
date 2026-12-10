@@ -134,7 +134,7 @@ Code version: `1f02621`. Random guessing: 0.2 first. Self-reference per capture:
 
 ## ORNL ROAD masquerade attacks: signal-level ranking
 
-A masquerade replaces a sender and keeps its timing, so message-level flags barely move. `errai_signals/signals.py` ranks by decoded values instead: a signal leaving its healthy range, a moving signal that stops, a signal that no longer tracks the signals it follows in healthy drives, and a combination of states never seen together. Input here is ROAD's `signal_extractions` (decoded with its DBC). Protocol and split were written before the code: `docs/MASQUERADE_PROTOCOL.md`. Development: 4 speedometer and coolant captures. **Held-out test, run once on the frozen code (`ff689f8`, identical code in GitHub commit `9a18000`): 9 reverse-light and correlated-signal captures.**
+A masquerade replaces a sender and keeps its timing, so message-level flags barely move. `errai_signals/signals.py` ranks by decoded values instead: a signal leaving its healthy range, a moving signal that stops, a signal that no longer tracks the signals it follows in healthy drives, and a combination of states never seen together. Input here is ROAD's `signal_extractions` (decoded with its DBC). Protocol and split were written before the code: `docs/MASQUERADE_PROTOCOL.md`. Development: 4 speedometer and coolant captures. **Held-out test, run once on the frozen code (`ff689f8`, identical code in GitHub commit `2c51d9a`): 9 reverse-light and correlated-signal captures.**
 
 | Baseline | Self-reference | Dev: first / top 3 (of 4) | **Test: first / top 3 (of 9)** |
 |---|---|---|---|

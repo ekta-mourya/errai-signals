@@ -17,9 +17,9 @@ behind a failing test) and [errai-trace](https://github.com/ekta-mourya/errai-tr
 | Right message ranked 1st, injected fault, **baseline from a different vehicle of the same platform** (1,200 trials) | **87%** (before self-reference: 25%; random: 9%) |
 | Same, in the top 3 | **95%** |
 | Same test, fault only 5 to 40 s into the drive (short lead-in, as in ORNL ROAD) | **82%** first, 94% top 3 (before the short reference: 34%) |
-| ORNL ROAD, 13 direct injections, one healthy drive recorded under *different* conditions (road vs dyno) | **9 of 13** first (before self-reference: 0) |
-| ORNL ROAD, same, all 12 healthy drives as baseline | **11 of 13** first, 13 of 13 top 3 |
-| ORNL ROAD, 13 masquerade attacks (message replaced, timing unchanged), message level | **weak**: 0 of 13 first with one drive, 4 of 13 pooled |
+| ORNL ROAD, 13 direct injections, one healthy drive recorded under *different* conditions (road vs dyno) | **10 of 13** first, 12 of 13 top 3 (before self-reference: 0) |
+| ORNL ROAD, same, all 12 healthy drives as baseline | **12 of 13** first, 13 of 13 top 3 |
+| ORNL ROAD, 13 masquerade attacks (message replaced, timing unchanged), message level | **weak**: 1 of 13 first with one drive, 5 of 13 pooled |
 | ORNL ROAD masquerade, **signal level** (decoded with the DBC), 9 held-out captures, one mismatched drive | **3 of 9** first, 4 of 9 top 3 (message level: 0 of 9); correlated-signal 2 of 3, reverse light 1 of 6 |
 | Right message ranked 1st, injected fault, baseline from the first half of the same drive, 8 vehicles never used for tuning (1,600 trials) | **96%** (random: 9%) |
 | Labelled attacks: first suspect is an attack id | DoS **10 of 10**, spoofing **12 of 12**, fuzzy **10 of 10**, replay **9 of 10** |
@@ -32,7 +32,7 @@ method works and where it breaks. They are not a promise about your ECU. The sam
 version of the test; the different-vehicle figure is closer to real use, where the healthy log is another drive.
 The attack rows are the same drive too: the AutoCAN attack files are the normal capture with attack frames added.
 The message-level ORNL ROAD rows are development data (the short reference was designed after ROAD's first run) and come from code
-`0109afd`, before the no-increase rule; a rerun is pending. The signal-level row is a held-out test, run once. Random guessing
+`1f02621` (self-reference with the short reference and the no-increase rule). The signal-level row is a held-out test, run once. Random guessing
 on ROAD ranks the right message first in about 0.2 of 26 captures. [docs/RESULTS.md](docs/RESULTS.md) lists the cases where it fails.
 
 **Use a healthy log recorded under the same conditions** (same rig or dyno, same test script) and keep at least
@@ -119,11 +119,11 @@ Apache-2.0. Data sources and their terms: [NOTICE](NOTICE).
 **A healthy log from different conditions.** Every message that differs between the two recordings looks abnormal.
 Self-reference discounts differences already present before the failure, using the failing log itself
 (30 s guard when there is at least 40 s of log before the failure, otherwise the seconds that exist, minimum 3).
-On ORNL ROAD, with a road drive as the baseline for dyno attacks, this took direct injections from 0 to 9 of 13 first.
+On ORNL ROAD, with a road drive as the baseline for dyno attacks, this took direct injections from 0 to 10 of 13 first.
 It cannot help when the log starts at the failure; the brief then says so.
 
 **Masquerade attacks and stuck bits.** When a message is replaced with values inside its healthy range and its
-timing does not change, message-level features barely move (0 to 4 of 13 ROAD masquerade attacks first). Signal-level
+timing does not change, message-level features barely move (1 to 5 of 13 ROAD masquerade attacks first). Signal-level
 ranking (`errai_signals/signals.py`, needs a DBC) catches broken relations between decoded signals: 2 of 3 held-out
 correlated-signal attacks first, but only 1 of 6 reverse-light attacks, where the attack is short and other signals
 that stop moving on a parked car outrank it. Stuck bits are the weakest injected fault (53 to 63% first).
