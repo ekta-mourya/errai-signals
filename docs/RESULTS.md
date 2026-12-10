@@ -130,4 +130,4 @@ Scored 26 attack captures; skipped 7 with no injected message id (accelerator at
 | all ambient drives | off | 13 of 26 | 19 of 26 |
 | all ambient drives | on | 15 of 26 | 19 of 26 |
 
-Code version: `0109afd`. Random guessing: 0.2 first. Self-reference per capture: 0 with the 30 s guard, 24 with the short reference, 2 without (under 3 s of log before the injection).
+Code version: `227d862`. Random guessing: 0.2 first. Self-reference per capture: 0 with the 30 s guard, 24 with the short reference, 2 without (under 3 s of log before the injection).
