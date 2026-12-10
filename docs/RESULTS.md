@@ -94,11 +94,11 @@ Per pair (failing vehicle <- baseline vehicle), first place with self-reference:
 
 Stuck bits remain the weak case. When the failure is noticed long after it starts, part of it falls into the reference windows and is discounted (see LIMITS.md).
 
-## ORNL ROAD attack captures: weak (measured before self-reference)
+## 142-capture attack set of 7 Dec: weak (measured before self-reference)
 
-These figures come from the code of 7 Dec 2026, before self-reference (section 3b). They have not been rerun yet. The rerun keeps protocol A unchanged; B stays exploratory.
+These figures come from the code of 7 Dec 2026, before self-reference (section 3b), and were first published as ORNL ROAD. They are not ORNL ROAD: ROAD's attacks are fuzzing, correlated-signal, max-speedometer, max-coolant-temperature, reverse-light and accelerator captures in candump `.log` files, and it names healthy drives `ambient_*`. The attack names and `attack-free` files below match another public CAN intrusion set; the exact source is being confirmed. ORNL ROAD itself is in the next section.
 
-142 labelled captures (unique by content) from the ROAD dataset: DoS, fuzzing, systematic, double, triple, interval, speed, rpm, standstill, force-neutral and accessory attacks. No part of the method was tuned on them. Captures with no attack label are excluded.
+142 labelled captures (unique by content): DoS, fuzzing, systematic, double, triple, interval, speed, rpm, standstill, force-neutral and accessory attacks. No part of the method was tuned on them. Captures with no attack label are excluded.
 
 **A, one healthy drive as the baseline** (the method as designed before this test). **B, all healthy drives together** (designed after A's result, on the same attack files, so B is exploratory and not a held-out test).
 

@@ -220,12 +220,14 @@ def main() -> None:
         a, b = road_summarise("A"), road_summarise("B")
         (REPO / "results" / "road_summary.json").write_text(json.dumps({"A": a, "B": b, "files": len(rows)}, indent=1))
         lines += [
-            "## ORNL ROAD attack captures: weak (measured before self-reference)",
+            "## 142-capture attack set of 7 Dec: weak (measured before self-reference)",
             "",
-            "These figures come from the code of 7 Dec 2026, before self-reference (section 3b). They have not been rerun yet. "
-            "The rerun keeps protocol A unchanged; B stays exploratory.",
+            "These figures come from the code of 7 Dec 2026, before self-reference (section 3b), and were first published as ORNL ROAD. "
+            "They are not ORNL ROAD: ROAD's attacks are fuzzing, correlated-signal, max-speedometer, max-coolant-temperature, reverse-light "
+            "and accelerator captures in candump `.log` files, and it names healthy drives `ambient_*`. The attack names and `attack-free` "
+            "files below match another public CAN intrusion set; the exact source is being confirmed. ORNL ROAD itself is in the next section.",
             "",
-            f"{a['n']} labelled captures (unique by content) from the ROAD dataset: DoS, fuzzing, systematic, double, triple, interval, speed, rpm, standstill, force-neutral and accessory attacks. "
+            f"{a['n']} labelled captures (unique by content): DoS, fuzzing, systematic, double, triple, interval, speed, rpm, standstill, force-neutral and accessory attacks. "
             "No part of the method was tuned on them. Captures with no attack label are excluded.",
             "",
             "**A, one healthy drive as the baseline** (the method as designed before this test). **B, all healthy drives together** "
@@ -238,6 +240,38 @@ def main() -> None:
             f"| Top 3, captures with 3 or fewer attack ids | {a['few3']} of {a['few_n']} | {b['few3']} of {b['few_n']} | {a['few_c3']:.1f} |",
             "",
             "Most common first suspect, A: " + ", ".join(f"{k} ({v})" for k, v in a["common"]) + ". B: " + ", ".join(f"{k} ({v})" for k, v in b["common"]) + ".",
+            "",
+        ]
+    ornl_path = REPO / "results" / "road_ornl.json"
+    if ornl_path.exists():
+        ornl = json.loads(ornl_path.read_text())
+        rows = ornl["rows"]
+
+        def count(arm, k):
+            return sum(1 for r in rows if r[arm]["rank"] is not None and r[arm]["rank"] <= k)
+
+        lines += [
+            "## ORNL ROAD: held-out test",
+            "",
+            "Protocol fixed before the run (`benchmarks/run_road_ornl.py`); nothing was designed or tuned on ROAD. Truth is the injected id "
+            "from `capture_metadata.json`. The failure is noticed 2 s after the injection starts. Single baseline: the longest ambient drive "
+            f"(`{ornl['baseline_single']}`). Pooled: all {ornl['ambient_captures']} ambient drives.",
+            "",
+            f"Scored {len(rows)} attack captures; skipped {len(ornl['skipped'])} with no injected message id "
+            "(accelerator attacks inject none; fuzzing injects random ids).",
+            "",
+            "| Baseline | Self-reference | Injected id ranked first | In the top 3 |",
+            "|---|---|---|---|",
+        ]
+        for arm, base, ref in (("single_plain", "one ambient drive", "off (7 Dec)"), ("single_self", "one ambient drive", "**on**"),
+                               ("pooled_plain", "all ambient drives", "off"), ("pooled_self", "all ambient drives", "on")):
+            lines.append(f"| {base} | {ref} | {count(arm, 1)} of {len(rows)} | {count(arm, 3)} of {len(rows)} |")
+        chance1 = sum(1 / r["ids_in_run"] for r in rows)
+        short = sum(1 for r in rows if r["single_self"]["reference_windows"] == 0)
+        lines += [
+            "",
+            f"Random guessing: {chance1:.1f} first. {short} captures start less than 40 s before the injection, so self-reference "
+            "could not be used on them and they are scored as without it.",
             "",
         ]
     (REPO / "docs" / "RESULTS.md").write_text("\n".join(lines))

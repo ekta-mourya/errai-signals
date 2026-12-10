@@ -13,7 +13,10 @@ from pathlib import Path
 
 import numpy as np
 
-from errai_signals.benchmark import bench_attack, load_all
+REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO))
+
+from errai_signals.benchmark import bench_attack, load_all  # noqa: E402
 
 root, out = Path(sys.argv[1]), Path(sys.argv[2])
 healthy_files = sorted(p for p in root.glob("*.parquet") if "attack-free" in p.name)
