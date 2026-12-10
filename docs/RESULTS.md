@@ -33,7 +33,7 @@ Method fixed after tuning on **Vehicle_I only**. The rows below are the **8 othe
 | message stops | 400 | **100%** | 100% | 100% | 9% |
 | message rate halves | 400 | **100%** | 100% | 100% | 9% |
 | payload freezes | 400 | **99%** | 100% | 100% | 9% |
-| one bit sticks | 400 | **85%** | 94% | 97% | 9% |
+| one bit sticks | 400 | **85%** | 92% | 96% | 9% |
 | **all four** | 1600 | **96%** | 98% | 99% | 9% |
 
 Development vehicle (Vehicle_I, not counted above): 1st 91%, top 3 99%.
@@ -43,10 +43,10 @@ Per vehicle (all four faults, 1st / top 3):
 | Vehicle | Active ids | Healthy false-flag rate | 1st | Top 3 |
 |---|---|---|---|---|
 | Vehicle_C | 27 | 3.8% | 92% | 96% |
-| Vehicle_D | 24 | 4.5% | 88% | 95% |
+| Vehicle_D | 24 | 4.5% | 88% | 94% |
 | Vehicle_E | 9 | 4.5% | 98% | 100% |
-| Vehicle_G | 14 | 2.4% | 100% | 100% |
-| Vehicle_H | 37 | 3.1% | 97% | 100% |
+| Vehicle_G | 14 | 2.4% | 98% | 99% |
+| Vehicle_H | 37 | 3.1% | 97% | 98% |
 | Vehicle_I (dev) | 45 | 2.8% | 91% | 99% |
 | Vehicle_J | 36 | 7.0% | 94% | 97% |
 | Vehicle_A | 5 | 2.1% | 99% | 100% |
@@ -78,28 +78,28 @@ Every test above compares a drive with itself: section 3 learns the baseline fro
 
 Here the baseline comes from a **sibling vehicle of the same platform** (AutoCAN Hyundai C, D, F and Tata A, B; ids active at 5 Hz or more overlap by 71 to 100 %), and the fault is injected into the other vehicle's drive, 40 to 90 % of the way through it. This is harder than the same car on another day. The protocol was written before the change it measures and was run once on each version: `benchmarks/run_cross_capture.py`.
 
-The change: **self-reference**. Windows of the failing drive that end 30 s before the failure windows also count as passing windows, so a difference that was already there before the failure (an id the healthy drive never sent, a value it never reached) is treated as a property of this drive, not of the failure. See `errai_signals/rca.py`.
+The change: **self-reference**. Windows of the failing drive that end 30 s before the failure windows also count as passing windows, so a difference that was already there before the failure (an id the healthy drive never sent, a value it never reached) is treated as a property of this drive, not of the failure; a deviation no more frequent during the failure than before it is not ranked at all (added 10 Dec evening, with the short reference). See `errai_signals/rca.py`.
 
-| Fault | Trials | 1st, before | 1st, with self-reference | Top 3, with self-reference |
+| Fault | Trials | 1st, before self-reference | 1st, now | Top 3, now |
 |---|---|---|---|---|
 | message stops | 300 | 21% | **94%** | 100% |
 | message rate halves | 300 | 24% | **96%** | 99% |
 | payload freezes | 300 | 26% | **96%** | 100% |
-| one bit sticks | 300 | 30% | **63%** | 76% |
-| **all four** | 1200 | 25% | **87%** | 94% |
+| one bit sticks | 300 | 30% | **63%** | 82% |
+| **all four** | 1200 | 25% | **87%** | 95% |
 
 Random choice ranks the right message first 9% of the time.
 
-Per pair (failing vehicle <- baseline vehicle), first place with self-reference: A<-B 99%, B<-A 98%, C<-D 80%, C<-F 87%, D<-C 74%, D<-F 84%.
+Per pair (failing vehicle <- baseline vehicle), first place with self-reference: A<-B 99%, B<-A 98%, C<-D 81%, C<-F 87%, D<-C 74%, D<-F 84%.
 
 Stuck bits remain the weak case. When the failure is noticed long after it starts, part of it falls into the reference windows and is discounted (see LIMITS.md).
 
 **Short lead-in.** The same test with the fault 5 to 40 s after the failing drive starts (seed 23), as in the ORNL ROAD attack captures, where there is too little log before the failure for the 30 s guard. With fewer than 10 guarded windows, the windows just before the failure are used without the guard (at least 3), and the brief says so. This variant was written after the ROAD result, so ROAD is now development data for this change.
 
-| | Trials | 1st, long reference only | 1st, with short reference | Top 3, with short reference |
+| | Trials | 1st, long reference only | 1st, now | Top 3, now |
 |---|---|---|---|---|
-| all four faults | 1200 | 34% | **74%** | 82% |
-| one bit sticks | 300 | 34% | **53%** | 60% |
+| all four faults | 1200 | 34% | **82%** | 94% |
+| one bit sticks | 300 | 34% | **62%** | 84% |
 
 ## 142-capture attack set of 7 Dec: weak (measured before self-reference)
 
@@ -131,3 +131,20 @@ Scored 26 attack captures; skipped 7 with no injected message id (accelerator at
 | all ambient drives | on | 15 of 26 | 19 of 26 |
 
 Code version: `227d862`. Random guessing: 0.2 first. Self-reference per capture: 0 with the 30 s guard, 24 with the short reference, 2 without (under 3 s of log before the injection).
+
+## ORNL ROAD masquerade attacks: signal-level ranking
+
+A masquerade replaces a sender and keeps its timing, so message-level flags barely move. `errai_signals/signals.py` ranks by decoded values instead: a signal leaving its healthy range, a moving signal that stops, a signal that no longer tracks the signals it follows in healthy drives, and a combination of states never seen together. Input here is ROAD's `signal_extractions` (decoded with its DBC). Protocol and split were written before the code: `docs/MASQUERADE_PROTOCOL.md`. Development: 4 speedometer and coolant captures. **Held-out test, run once on the frozen code (`ff689f8`): 9 reverse-light and correlated-signal captures.**
+
+| Baseline | Self-reference | Dev: first / top 3 (of 4) | **Test: first / top 3 (of 9)** |
+|---|---|---|---|
+| one drive, mismatched (highway) | off | 0 / 0 | **0 / 0** |
+| one drive, mismatched (highway) | on | 4 / 4 | **3 / 4** |
+| dyno drives only | off | 0 / 0 | **0 / 0** |
+| dyno drives only | on | 3 / 3 | **0 / 2** |
+| all ambient drives | off | 0 / 4 | **0 / 0** |
+| all ambient drives | on | 4 / 4 | **2 / 2** |
+
+Random guessing: 0.09 of 9 first. Held-out, one drive with self-reference: correlated signal 2 of 3 first; reverse light 1 of 6 first. Message-level ranking found none of these 9 first with one drive.
+
+Why reverse-light masquerades are mostly missed (found after the test, not used to change it): the attacks last about 7 s of a 15 s failure window; other messages that legitimately stop moving on a parked dyno car raise `sig_frozen` and outrank the impostor; the impostor's broken relation (0xD0 slot 5) is there but weaker. Without self-reference nothing is ranked first: every signal-level difference between drives looks like a failure.

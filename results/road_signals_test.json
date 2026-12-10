@@ -1,0 +1,441 @@
+{
+ "split": "test",
+ "code_version": "ff689f8",
+ "baseline_single": "ambient_highway_street_driving_long",
+ "baseline_matched": 10,
+ "baseline_pooled": 12,
+ "rows": [
+  {
+   "capture": "reverse_light_on_attack_1_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 18.9,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x1A4",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": null,
+    "top": "0xF1",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": null,
+    "top": "0x12C",
+    "top_kind": "sig_state",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x30A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x4C9",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_2_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 20.4,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 2,
+    "top": "0xF4",
+    "top_kind": "sig_state",
+    "truth_kind": "sig_state",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": null,
+    "top": "0xF1",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": null,
+    "top": "0x277",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x30A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x2A4",
+    "top_kind": "sig_state",
+    "truth_kind": null,
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "reverse_light_on_attack_3_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 23.1,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_state",
+    "truth_kind": "sig_state",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": null,
+    "top": "0xF1",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": null,
+    "top": "0x12C",
+    "top_kind": "sig_state",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x30A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x277",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_1_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 16.6,
+   "single_plain": {
+    "rank": null,
+    "top": "0xBA",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x51B",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": null,
+    "top": "0x2B4",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": null,
+    "top": "0x4FD",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x3A2",
+    "top_kind": "sig_state",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x366",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_2_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 13.2,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x366",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": null,
+    "top": "0x4C9",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": null,
+    "top": "0xBA",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x4C9",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0xBA",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "reverse_light_off_attack_3_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 16.5,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A2",
+    "top_kind": "sig_state",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": null,
+    "top": "0x69E",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": null,
+    "top": "0x69E",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": null,
+    "top": "0x407",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": null,
+    "top": "0x407",
+    "top_kind": "sig_frozen",
+    "truth_kind": null,
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_1_masquerade",
+   "truth": "0x6E0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 9.2,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 1,
+    "top": "0x6E0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": 8,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": 2,
+    "top": "0x498",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": 8,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0x6E0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_2_masquerade",
+   "truth": "0x6E0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 6.8,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 1,
+    "top": "0x6E0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": 8,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": 2,
+    "top": "0x498",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": 10,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0x6E0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "correlated_signal_attack_3_masquerade",
+   "truth": "0x6E0",
+   "ids_in_run": 104,
+   "seconds_before_injection": 4.3,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "matched_plain": {
+    "rank": 8,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": 8,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_plain": {
+    "rank": 8,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": 8,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   }
+  }
+ ]
+}

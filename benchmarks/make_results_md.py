@@ -175,9 +175,10 @@ def main() -> None:
             "",
             "The change: **self-reference**. Windows of the failing drive that end 30 s before the failure windows also count as passing "
             "windows, so a difference that was already there before the failure (an id the healthy drive never sent, a value it never "
-            "reached) is treated as a property of this drive, not of the failure. See `errai_signals/rca.py`.",
+            "reached) is treated as a property of this drive, not of the failure; a deviation no more frequent during the failure than "
+            "before it is not ranked at all (added 10 Dec evening, with the short reference). See `errai_signals/rca.py`.",
             "",
-            "| Fault | Trials | 1st, before | 1st, with self-reference | Top 3, with self-reference |",
+            "| Fault | Trials | 1st, before self-reference | 1st, now | Top 3, now |",
             "|---|---|---|---|---|",
         ]
         for fault in ("drop", "rate_halved", "freeze", "stuck_bit"):
@@ -211,7 +212,7 @@ def main() -> None:
                 "the windows just before the failure are used without the guard (at least 3), and the brief says so. This variant was "
                 "written after the ROAD result, so ROAD is now development data for this change.",
                 "",
-                "| | Trials | 1st, long reference only | 1st, with short reference | Top 3, with short reference |",
+                "| | Trials | 1st, long reference only | 1st, now | Top 3, now |",
                 "|---|---|---|---|---|",
                 f"| all four faults | {len(early)} | {percent(rate(early_before, 1))} | **{percent(rate(early, 1))}** | {percent(rate(early, 3))} |",
                 f"| one bit sticks | {sum(1 for r in early if r['fault'] == 'stuck_bit')} | {percent(rate(early_before, 1, fault='stuck_bit'))} | "
@@ -300,6 +301,52 @@ def main() -> None:
         lines += [
             "",
             f"Code version: `{ornl.get('code_version', 'ad3d86c')}`. Random guessing: {chance1:.1f} first. {usage}",
+            "",
+        ]
+    sig_test_path = REPO / "results" / "road_signals_test.json"
+    if sig_test_path.exists():
+        sig_test = json.loads(sig_test_path.read_text())
+        sig_dev_path = REPO / "results" / "road_signals_dev.json"
+        sig_dev = json.loads(sig_dev_path.read_text()) if sig_dev_path.exists() else None
+
+        def tally(rows, arm, k):
+            return sum(1 for r in rows if r[arm]["rank"] is not None and r[arm]["rank"] <= k)
+
+        lines += [
+            "## ORNL ROAD masquerade attacks: signal-level ranking",
+            "",
+            "A masquerade replaces a sender and keeps its timing, so message-level flags barely move. `errai_signals/signals.py` ranks by "
+            "decoded values instead: a signal leaving its healthy range, a moving signal that stops, a signal that no longer tracks the "
+            "signals it follows in healthy drives, and a combination of states never seen together. Input here is ROAD's `signal_extractions` "
+            "(decoded with its DBC). Protocol and split were written before the code: `docs/MASQUERADE_PROTOCOL.md`. Development: 4 speedometer "
+            "and coolant captures. **Held-out test, run once on the frozen code "
+            f"(`{sig_test['code_version']}`): 9 reverse-light and correlated-signal captures.**",
+            "",
+            "| Baseline | Self-reference | Dev: first / top 3 (of 4) | **Test: first / top 3 (of 9)** |",
+            "|---|---|---|---|",
+        ]
+        names = {"single": "one drive, mismatched (highway)", "matched": "dyno drives only", "pooled": "all ambient drives"}
+        for base in ("single", "matched", "pooled"):
+            for ref in ("plain", "self"):
+                arm = f"{base}_{ref}"
+                dev_cell = f"{tally(sig_dev['rows'], arm, 1)} / {tally(sig_dev['rows'], arm, 3)}" if sig_dev else "n/a"
+                test_cell = f"{tally(sig_test['rows'], arm, 1)} / {tally(sig_test['rows'], arm, 3)}"
+                lines.append(f"| {names[base]} | {'on' if ref == 'self' else 'off'} | {dev_cell} | **{test_cell}** |")
+        chance = sum(1 / r["ids_in_run"] for r in sig_test["rows"])
+        by_family = {}
+        for r in sig_test["rows"]:
+            family = "correlated signal" if r["capture"].startswith("correlated") else "reverse light"
+            by_family.setdefault(family, []).append(r)
+        lines += [
+            "",
+            f"Random guessing: {chance:.2f} of 9 first. Held-out, one drive with self-reference: "
+            + "; ".join(f"{fam} {tally(rows, 'single_self', 1)} of {len(rows)} first" for fam, rows in sorted(by_family.items()))
+            + ". Message-level ranking found none of these 9 first with one drive.",
+            "",
+            "Why reverse-light masquerades are mostly missed (found after the test, not used to change it): the attacks last about 7 s of a "
+            "15 s failure window; other messages that legitimately stop moving on a parked dyno car raise `sig_frozen` and outrank the "
+            "impostor; the impostor's broken relation (0xD0 slot 5) is there but weaker. Without self-reference nothing is ranked first: "
+            "every signal-level difference between drives looks like a failure.",
             "",
         ]
     (REPO / "docs" / "RESULTS.md").write_text("\n".join(lines))

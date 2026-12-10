@@ -1,0 +1,201 @@
+{
+ "split": "dev",
+ "code_version": "ff689f8",
+ "baseline_single": "ambient_highway_street_driving_long",
+ "baseline_matched": 10,
+ "baseline_pooled": 12,
+ "rows": [
+  {
+   "capture": "max_speedometer_attack_1_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 42.0,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": 5,
+    "top": "0xF1",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x30A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_2_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 16.0,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": 6,
+    "top": "0x25",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x30A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "max_speedometer_attack_3_masquerade",
+   "truth": "0xD0",
+   "ids_in_run": 105,
+   "seconds_before_injection": 9.5,
+   "single_plain": {
+    "rank": null,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": 6,
+    "top": "0x25",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x30A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0xD0",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   }
+  },
+  {
+   "capture": "max_engine_coolant_temp_attack_masquerade",
+   "truth": "0x4E7",
+   "ids_in_run": 105,
+   "seconds_before_injection": 20.0,
+   "single_plain": {
+    "rank": null,
+    "top": "0xF4",
+    "top_kind": "sig_state",
+    "truth_kind": null,
+    "reference_mode": "none"
+   },
+   "single_self": {
+    "rank": 1,
+    "top": "0x4E7",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   },
+   "matched_plain": {
+    "rank": 10,
+    "top": "0xF1",
+    "top_kind": "sig_state",
+    "truth_kind": "sig_range",
+    "reference_mode": "none"
+   },
+   "matched_self": {
+    "rank": 5,
+    "top": "0x2AB",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_range",
+    "reference_mode": "short"
+   },
+   "pooled_plain": {
+    "rank": 2,
+    "top": "0x3A",
+    "top_kind": "sig_range",
+    "truth_kind": "sig_relation",
+    "reference_mode": "none"
+   },
+   "pooled_self": {
+    "rank": 1,
+    "top": "0x4E7",
+    "top_kind": "sig_relation",
+    "truth_kind": "sig_relation",
+    "reference_mode": "short"
+   }
+  }
+ ]
+}

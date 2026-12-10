@@ -21,6 +21,8 @@
   See [DATASETS.md](DATASETS.md).
 - **The Dockerfile has not been run on a cluster.** It builds from `requirements.txt` and starts the CLI; nothing more is claimed.
 
+- **Signal-level `sig_frozen` is noisy on a parked or idling vehicle**: signals that move while driving stop legitimately and outrank a real impostor. **Attacks shorter than the 15 s failure window** are diluted. Both showed on the ROAD reverse-light test.
+
 ## Next, in order
 
 1. Run on the customer's three most common log types and five past failures with known root causes. This decides everything below.
