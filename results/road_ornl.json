@@ -1,5 +1,5 @@
 {
- "code_version": "227d862",
+ "code_version": "1f02621",
  "baseline_single": "ambient_highway_street_driving_long",
  "ambient_captures": 12,
  "rows": [
@@ -78,8 +78,8 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
+    "rank": 2,
+    "top": "0x280",
     "reference_windows": 3,
     "reference_mode": "short"
    },
@@ -90,8 +90,8 @@
     "reference_mode": "none"
    },
    "pooled_self": {
-    "rank": 2,
-    "top": "0x6FC",
+    "rank": 1,
+    "top": "0x6E0",
     "reference_windows": 3,
     "reference_mode": "short"
    }
@@ -109,8 +109,8 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
+    "rank": 2,
+    "top": "0x280",
     "reference_windows": 3,
     "reference_mode": "short"
    },
@@ -121,8 +121,8 @@
     "reference_mode": "none"
    },
    "pooled_self": {
-    "rank": 2,
-    "top": "0x6FC",
+    "rank": 1,
+    "top": "0x6E0",
     "reference_windows": 3,
     "reference_mode": "short"
    }
@@ -233,8 +233,8 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
+    "rank": 1,
+    "top": "0x4E7",
     "reference_windows": 16,
     "reference_mode": "short"
    },
@@ -357,7 +357,7 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
+    "rank": 6,
     "top": "0x4FD",
     "reference_windows": 13,
     "reference_mode": "short"
@@ -419,8 +419,8 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0x3A",
+    "rank": 4,
+    "top": "0x193",
     "reference_windows": 6,
     "reference_mode": "short"
    },
@@ -450,8 +450,8 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0xBA",
+    "rank": 1,
+    "top": "0xD0",
     "reference_windows": 13,
     "reference_mode": "short"
    },
@@ -481,8 +481,8 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
-    "top": "0xBA",
+    "rank": 8,
+    "top": "0x55C",
     "reference_windows": 13,
     "reference_mode": "short"
    },
@@ -494,7 +494,7 @@
    },
    "pooled_self": {
     "rank": null,
-    "top": "0x207",
+    "top": "0x366",
     "reference_windows": 13,
     "reference_mode": "short"
    }
@@ -543,7 +543,7 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
+    "rank": 10,
     "top": "0x274",
     "reference_windows": 10,
     "reference_mode": "short"
@@ -556,7 +556,7 @@
    },
    "pooled_self": {
     "rank": null,
-    "top": "0x207",
+    "top": "0x366",
     "reference_windows": 10,
     "reference_mode": "short"
    }
@@ -605,7 +605,7 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
+    "rank": 6,
     "top": "0x274",
     "reference_windows": 13,
     "reference_mode": "short"
@@ -618,7 +618,7 @@
    },
    "pooled_self": {
     "rank": null,
-    "top": "0x207",
+    "top": "0x354",
     "reference_windows": 13,
     "reference_mode": "short"
    }
@@ -667,7 +667,7 @@
     "reference_mode": "none"
    },
    "single_self": {
-    "rank": null,
+    "rank": 10,
     "top": "0x4FD",
     "reference_windows": 15,
     "reference_mode": "short"
@@ -680,7 +680,7 @@
    },
    "pooled_self": {
     "rank": null,
-    "top": "0x207",
+    "top": "0x5AF",
     "reference_windows": 15,
     "reference_mode": "short"
    }
@@ -742,7 +742,7 @@
    },
    "pooled_self": {
     "rank": null,
-    "top": "0x207",
+    "top": "0x354",
     "reference_windows": 17,
     "reference_mode": "short"
    }

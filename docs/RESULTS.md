@@ -126,11 +126,11 @@ Scored 26 attack captures; skipped 7 with no injected message id (accelerator at
 | Baseline | Self-reference | Injected id ranked first | In the top 3 |
 |---|---|---|---|
 | one ambient drive | off (7 Dec) | 0 of 26 | 0 of 26 |
-| one ambient drive | **on** | 9 of 26 | 11 of 26 |
+| one ambient drive | **on** | 11 of 26 | 15 of 26 |
 | all ambient drives | off | 13 of 26 | 19 of 26 |
-| all ambient drives | on | 15 of 26 | 19 of 26 |
+| all ambient drives | on | 17 of 26 | 19 of 26 |
 
-Code version: `227d862`. Random guessing: 0.2 first. Self-reference per capture: 0 with the 30 s guard, 24 with the short reference, 2 without (under 3 s of log before the injection).
+Code version: `1f02621`. Random guessing: 0.2 first. Self-reference per capture: 0 with the 30 s guard, 24 with the short reference, 2 without (under 3 s of log before the injection).
 
 ## ORNL ROAD masquerade attacks: signal-level ranking
 
