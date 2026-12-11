@@ -104,11 +104,12 @@ def _signal_level(failing_path, healthy_path, architecture, axis: Axis, t0: floa
     only around the failure. Returns None when the DBC decodes no signal of these logs."""
     from .benchmark import load_all
 
-    healthy = decode_frames(load_all(healthy_path), architecture.database)
-    failing_chunks = list(parquet_source(failing_path)(axis.start, axis.start + axis.count))
+    healthy = decode_frames(load_all(healthy_path, lanes=False, tail=True), architecture.database, architecture)
+    failing_chunks = list(parquet_source(failing_path, lanes=False, tail=True)(axis.start, axis.start + axis.count))
     if not len(healthy) or not failing_chunks:
         return None
-    failing = decode_frames({k: np.concatenate([c[k] for c in failing_chunks]) for k in failing_chunks[0]}, architecture.database)
+    joined = {k: (np.concatenate([c[k] for c in failing_chunks]) if k != "data_tail" else [t for c in failing_chunks for t in c[k]]) for k in failing_chunks[0]}
+    failing = decode_frames(joined, architecture.database, architecture)
     if not len(failing):
         return None
     baseline, passing = build_signal_baseline(windows_of(healthy), HEALTHY_LEARN_SHARE)

@@ -1,0 +1,762 @@
+{
+ "files": 49,
+ "read": 49,
+ "frame_logs": 48,
+ "signal_files": 1,
+ "frames_kept": 1326771,
+ "can_fd_frames": 31,
+ "error_frames": 13,
+ "by_format": {
+  "asc": {
+   "files": 12,
+   "read": 12
+  },
+  "blf": {
+   "files": 6,
+   "read": 6
+  },
+  "mf4": {
+   "files": 25,
+   "read": 25
+  },
+  "trc": {
+   "files": 6,
+   "read": 6
+  }
+ },
+ "wall_seconds": 6.2,
+ "files_detail": [
+  {
+   "file": "asc/issue_1256.asc",
+   "bytes": 128078,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 1457,
+   "frames_kept": 1457,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1401206975.019968
+  },
+  {
+   "file": "asc/issue_1299.asc",
+   "bytes": 630,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 4,
+   "frames_kept": 4,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1651142705.738199
+  },
+  {
+   "file": "asc/logfile.asc",
+   "bytes": 3571,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 20,
+   "frames_kept": 12,
+   "skipped": {
+    "error frame (kept in the quality report)": 4,
+    "remote frame": 4
+   },
+   "can_fd_frames": 2,
+   "error_frames": 4,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1506783976.289426
+  },
+  {
+   "file": "asc/logfile_errorframes.asc",
+   "bytes": 1418,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 12,
+   "frames_kept": 7,
+   "skipped": {
+    "error frame (kept in the quality report)": 3,
+    "remote frame": 2
+   },
+   "can_fd_frames": 0,
+   "error_frames": 3,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1506783976.289426
+  },
+  {
+   "file": "asc/single_frame.asc",
+   "bytes": 414,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 1,
+   "frames_kept": 1,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1506783973.191
+  },
+  {
+   "file": "asc/single_frame_us_locale.asc",
+   "bytes": 224,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 1,
+   "frames_kept": 1,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1506783973.191
+  },
+  {
+   "file": "asc/test_CanErrorFrames.asc",
+   "bytes": 729,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 4,
+   "frames_kept": 0,
+   "skipped": {
+    "error frame (kept in the quality report)": 4
+   },
+   "can_fd_frames": 0,
+   "error_frames": 4,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": null
+  },
+  {
+   "file": "asc/test_CanFdMessage.asc",
+   "bytes": 721,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 3,
+   "frames_kept": 3,
+   "skipped": {},
+   "can_fd_frames": 3,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1506784003.196021
+  },
+  {
+   "file": "asc/test_CanFdMessage64.asc",
+   "bytes": 864,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 2,
+   "frames_kept": 2,
+   "skipped": {},
+   "can_fd_frames": 2,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1506784003.697898
+  },
+  {
+   "file": "asc/test_CanFdRemoteMessage.asc",
+   "bytes": 335,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 1,
+   "frames_kept": 0,
+   "skipped": {
+    "remote frame": 1
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": null
+  },
+  {
+   "file": "asc/test_CanMessage.asc",
+   "bytes": 375,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 2,
+   "frames_kept": 2,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": 1506809175.692
+  },
+  {
+   "file": "asc/test_CanRemoteMessage.asc",
+   "bytes": 367,
+   "kind": "frames",
+   "ok": true,
+   "format": "asc",
+   "frames_read": 3,
+   "frames_kept": 0,
+   "skipped": {
+    "remote frame": 3
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [
+    "time stamps are absolute, from the file's date line read as UTC time (the file states no zone; pass --asc-tz with the recording PC's zone, e.g. Asia/Kolkata)"
+   ],
+   "first_ts": null
+  },
+  {
+   "file": "blf/issue_1905.blf",
+   "bytes": 524,
+   "kind": "frames",
+   "ok": true,
+   "format": "blf",
+   "frames_read": 22,
+   "frames_kept": 22,
+   "skipped": {},
+   "can_fd_frames": 22,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1735654183.491113
+  },
+  {
+   "file": "blf/test_CanErrorFrameExt.blf",
+   "bytes": 452,
+   "kind": "frames",
+   "ok": true,
+   "format": "blf",
+   "frames_read": 2,
+   "frames_kept": 0,
+   "skipped": {
+    "error frame (kept in the quality report)": 2
+   },
+   "can_fd_frames": 0,
+   "error_frames": 2,
+   "time_base": [],
+   "first_ts": null
+  },
+  {
+   "file": "blf/test_CanFdMessage.blf",
+   "bytes": 564,
+   "kind": "frames",
+   "ok": true,
+   "format": "blf",
+   "frames_read": 2,
+   "frames_kept": 2,
+   "skipped": {},
+   "can_fd_frames": 2,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 2459565876.494607
+  },
+  {
+   "file": "blf/test_CanFdMessage64.blf",
+   "bytes": 612,
+   "kind": "frames",
+   "ok": true,
+   "format": "blf",
+   "frames_read": 2,
+   "frames_kept": 0,
+   "skipped": {
+    "remote frame": 2
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": null
+  },
+  {
+   "file": "blf/test_CanMessage.blf",
+   "bytes": 420,
+   "kind": "frames",
+   "ok": true,
+   "format": "blf",
+   "frames_read": 2,
+   "frames_kept": 2,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 2459565876.494607
+  },
+  {
+   "file": "blf/test_CanMessage2.blf",
+   "bytes": 436,
+   "kind": "frames",
+   "ok": true,
+   "format": "blf",
+   "frames_read": 2,
+   "frames_kept": 2,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 2459565876.494607
+  },
+  {
+   "file": "mf4/ASAP2_Demo_V171.mf4",
+   "bytes": 1206248,
+   "kind": "signals",
+   "ok": true,
+   "samples": 362264,
+   "skipped": {
+    "non-numeric or multi-dimensional signal": 5
+   }
+  },
+  {
+   "file": "mf4/css_004cfa_00000002-60FEB8E3.MF4",
+   "bytes": 2512214,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 73812,
+   "frames_kept": 73812,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627305599.79045
+  },
+  {
+   "file": "mf4/css_10588e_00000005-60FEB5A8.MF4",
+   "bytes": 200486,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 5477,
+   "frames_kept": 5477,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627276799.72115
+  },
+  {
+   "file": "mf4/css_3d110a_00000001.MF4",
+   "bytes": 214832,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 5588,
+   "frames_kept": 5588,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1641469561.9497
+  },
+  {
+   "file": "mf4/css_5b1b97_00000005-60FEBFEB.MF4",
+   "bytes": 2513568,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 73844,
+   "frames_kept": 73844,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627307399.9493
+  },
+  {
+   "file": "mf4/css_773660_00000003-60FE43B2.MF4",
+   "bytes": 2510596,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 73765,
+   "frames_kept": 73765,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627275599.9701
+  },
+  {
+   "file": "mf4/css_775552_00002081.MF4",
+   "bytes": 5242884,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 145534,
+   "frames_kept": 145534,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1578926829.80785
+  },
+  {
+   "file": "mf4/css_7ed839_00000017-6099D010.MF4",
+   "bytes": 3058580,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 84730,
+   "frames_kept": 84730,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1620692699.7969
+  },
+  {
+   "file": "mf4/css_7faa7c_00000001.MF4",
+   "bytes": 3081195,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 150411,
+   "frames_kept": 150411,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1701363725.98655
+  },
+  {
+   "file": "mf4/css_8534f1_00000003-60FEBB3B.MF4",
+   "bytes": 2511822,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 73799,
+   "frames_kept": 73799,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627306199.80475
+  },
+  {
+   "file": "mf4/css_86b730_00000006-60FFE42F.MF4",
+   "bytes": 272306,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 7601,
+   "frames_kept": 7601,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627307999.95545
+  },
+  {
+   "file": "mf4/css_8ddc7a_00002082.MF4",
+   "bytes": 5242905,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 145535,
+   "frames_kept": 145535,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1578927025.6604
+  },
+  {
+   "file": "mf4/css_94350f_00000001-60B621D9.MF4",
+   "bytes": 72820,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 1815,
+   "frames_kept": 1815,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1622547830.084
+  },
+  {
+   "file": "mf4/css_a3cdea_00000001-60FEB68B.MF4",
+   "bytes": 1540622,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 45096,
+   "frames_kept": 45096,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627305219.0366
+  },
+  {
+   "file": "mf4/css_b15dfe_00000001.MF4",
+   "bytes": 2094666,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 57849,
+   "frames_kept": 57849,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1635188455.02085
+  },
+  {
+   "file": "mf4/css_b671f6_00000170.MF4",
+   "bytes": 79840,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 2010,
+   "frames_kept": 2010,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1608041699.3265
+  },
+  {
+   "file": "mf4/css_b8fe05_00000001-63BEF5CD.MF4",
+   "bytes": 175208,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 4024,
+   "frames_kept": 4024,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1673458929.10395
+  },
+  {
+   "file": "mf4/css_c6a698_00000001-60FE3F04.MF4",
+   "bytes": 2224012,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 65296,
+   "frames_kept": 65296,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627274455.0125
+  },
+  {
+   "file": "mf4/css_cd26d3_00000001.MF4",
+   "bytes": 149885,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 2443,
+   "frames_kept": 2443,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1786009055.08445
+  },
+  {
+   "file": "mf4/css_cf7928_00000004-60FEB585.MF4",
+   "bytes": 2510772,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 73774,
+   "frames_kept": 73774,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627276199.84025
+  },
+  {
+   "file": "mf4/css_e10d41_00000004-60FEBD93.MF4",
+   "bytes": 2512444,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 73818,
+   "frames_kept": 73818,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627306799.7867
+  },
+  {
+   "file": "mf4/css_ea8629_00000002-60FE415D.MF4",
+   "bytes": 2511298,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 73785,
+   "frames_kept": 73785,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1627274999.9856
+  },
+  {
+   "file": "mf4/css_ebca69_00000001.MF4",
+   "bytes": 1330953,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 72009,
+   "frames_kept": 72009,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1725694999.68745
+  },
+  {
+   "file": "mf4/css_ed8585_00000002.MF4",
+   "bytes": 360062,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 9600,
+   "frames_kept": 9600,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1616685539.96305
+  },
+  {
+   "file": "mf4/css_f640b9_00000002-63BEFDF9.MF4",
+   "bytes": 167779,
+   "kind": "frames",
+   "ok": true,
+   "format": "mf4",
+   "frames_read": 3587,
+   "frames_kept": 3587,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1673459099.772
+  },
+  {
+   "file": "trc/test_CanMessage.trc",
+   "bytes": 1195,
+   "kind": "frames",
+   "ok": true,
+   "format": "trc",
+   "frames_read": 2,
+   "frames_kept": 2,
+   "skipped": {},
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1506809175.692
+  },
+  {
+   "file": "trc/test_CanMessage_V1_0_BUS1.trc",
+   "bytes": 1301,
+   "kind": "frames",
+   "ok": true,
+   "format": "trc",
+   "frames_read": 11,
+   "frames_kept": 10,
+   "skipped": {
+    "remote frame": 1
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 17.535
+  },
+  {
+   "file": "trc/test_CanMessage_V1_1.trc",
+   "bytes": 1240,
+   "kind": "frames",
+   "ok": true,
+   "format": "trc",
+   "frames_read": 11,
+   "frames_kept": 10,
+   "skipped": {
+    "remote frame": 1
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1639837704.597401
+  },
+  {
+   "file": "trc/test_CanMessage_V1_3.trc",
+   "bytes": 1798,
+   "kind": "frames",
+   "ok": true,
+   "format": "trc",
+   "frames_read": 11,
+   "frames_kept": 10,
+   "skipped": {
+    "remote frame": 1
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1639837704.597401
+  },
+  {
+   "file": "trc/test_CanMessage_V2_0_BUS1.trc",
+   "bytes": 1472,
+   "kind": "frames",
+   "ok": true,
+   "format": "trc",
+   "frames_read": 11,
+   "frames_kept": 10,
+   "skipped": {
+    "remote frame": 1
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1639837704.597401
+  },
+  {
+   "file": "trc/test_CanMessage_V2_1.trc",
+   "bytes": 1692,
+   "kind": "frames",
+   "ok": true,
+   "format": "trc",
+   "frames_read": 11,
+   "frames_kept": 10,
+   "skipped": {
+    "remote frame": 1
+   },
+   "can_fd_frames": 0,
+   "error_frames": 0,
+   "time_base": [],
+   "first_ts": 1639837704.597401
+  }
+ ]
+}

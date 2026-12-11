@@ -1,6 +1,6 @@
 # Datasets: what was read, what was tested
 
-Status as of 10 Dec 2026. "Tested" means the reader ran on the real files and the figures are in `RESULTS.md`.
+Status as of 10 Dec 2026 (vendor and MDF4 rows: ingest hardening, same day). "Tested" means the reader ran on the real files and the figures are in `RESULTS.md`.
 
 | Source | Format | Status | Notes |
 |---|---|---|---|
@@ -16,7 +16,9 @@ Status as of 10 Dec 2026. "Tested" means the reader ran on the real files and th
 | 142-capture attack set of 7 Dec | CSV `timestamp,arbitration_id,data_field,attack` | **Tested** before self-reference (RESULTS.md) | First published as ORNL ROAD by mistake; attack names (DoS, double, triple, force-neutral, standstill...) and `attack-free` files point to another public CAN intrusion set. Source being confirmed |
 | ORNL Intermittent Fault, DriverID | CAN/J1939 logs | **Not run** | Hosted on ORNL/data portals. Intermittent Fault is the closest public set to real component faults, so it is the next test |
 | ECUPrint | voltage + CAN logs | **Not run** | The GitHub repository holds documents and links; recordings are hosted elsewhere. Research use, cite the paper |
-| ASAM MDF4 files | `.mf4` | Reader tested on a generated file; **no real bench file yet** | The customer's own format is the one to test first |
-| Vendor logs (BLF, ASC, TRC) | python-can readers | Reader exists; **not run on real files** | |
+| CSS-Electronics/api-examples (CANedge logger recordings) | MDF4 bus logging `.MF4` | **Tested**, 24 of 24 files read (1.32 M frames, J1939 trucks and passenger cars, 2019 to 2026, files with 1 to 36 channel groups). `results/real_files.json` | MIT. Decoded signals cross-checked against asammdf's own DBC decoder: identical value and time for every sample of the sender the DBC names (e.g. EngineSpeed, 19,584 samples, 913 to 1,762 rpm). `tests/data/canedge_sample.mf4` is one of these files |
+| asammdf test resources (`ASAP2_Demo_V171.mf4`) | MDF4 measurement (decoded signals) | **Tested**: recognised as a signal file and read by `mdf.ingest_mdf` | LGPL-3.0. Signal files get health summaries, not root-cause ranking (LIMITS.md) |
+| python-can test data | Vector `.blf` (6, all written with Vector's BLF library: API 4.7.1 and 5.7.11 in the file header), `.asc` (12, 10 with CANoe/CANalyzer version headers, 2 without), PEAK `.trc` v1.0 to v2.1 (6, 5 from PCAN-View or PEAK-Converter, 1 of unknown origin) | **Tested**, 24 of 24 files read, including CAN FD up to 64 bytes, error frames, remote frames, a US-locale ASC and a German-locale ASC date line. `results/real_files.json` | LGPL-3.0, not redistributed. These files are small: they test the format, not scale |
+| Large BLF/ASC/TRC | the 1.32 M CANedge frames above, written out with python-can's writers | **Tested** for speed and exactness: all 1,325,202 frames read back identical (id, payload, length, time) from each format. ASC 131 k frames/s, TRC 179 k, BLF 232 k | Written by python-can, not by Vector or PEAK tools. No large public log written by CANoe or PCAN-View was found |
 
 "Reader exists, not run on real files" means: written, unit-tested on a small hand-made sample, but never run on a file from the real dataset. Do not read it as supported.

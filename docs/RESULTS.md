@@ -148,3 +148,16 @@ A masquerade replaces a sender and keeps its timing, so message-level flags bare
 Random guessing: 0.09 of 9 first. Held-out, one drive with self-reference: correlated signal 2 of 3 first; reverse light 1 of 6 first. Message-level ranking found none of these 9 first with one drive.
 
 Why reverse-light masquerades are mostly missed (found after the test, not used to change it): the attacks last about 7 s of a 15 s failure window; other messages that legitimately stop moving on a parked dyno car raise `sig_frozen` and outrank the impostor; the impostor's broken relation (0xD0 slot 5) is there but weaker. Without self-reference nothing is ranked first: every signal-level difference between drives looks like a failure.
+
+## Real vendor and logger files
+
+Every file of a corpus of real files read by `benchmarks/run_real_files.py`: **49 of 49** read, 1,326,771 frames kept, 31 CAN FD frames, 13 error frames (counted, not in the frame table).
+
+| Format | Files | Read |
+|---|---|---|
+| asc | 12 | 12 |
+| blf | 6 | 6 |
+| mf4 | 25 | 25 |
+| trc | 6 | 6 |
+
+Sources: CANedge logger recordings (CSS-Electronics/api-examples, MIT) and Vector and PEAK files, 21 of 24 with a Vector or PEAK tool in their header (python-can test data, LGPL-3.0). Details and cross-checks: [DATASETS.md](DATASETS.md).

@@ -28,6 +28,13 @@ class MessageInfo:
     receivers: list[str]
     cycle_ms: int | None
     signal_names: list[str]
+    j1939: bool = False  # declared J1939 in the DBC: matched by PGN, since priority and source address vary
+
+
+def j1939_pgn(arb_id: int) -> int:
+    """Parameter group number of a 29-bit J1939 id (PDU1 drops the destination address)."""
+    pdu_format = (arb_id >> 16) & 0xFF
+    return (arb_id >> 8) & (0x3FF00 if pdu_format < 240 else 0x3FFFF)
 
 
 @dataclass
@@ -36,6 +43,27 @@ class ArchitectureModel:
     messages: dict[int, MessageInfo] = field(default_factory=dict)
     repairs: list[str] = field(default_factory=list)  # edits needed before the file could be read
     database: object = field(default=None, repr=False, compare=False)  # the cantools database, for decoding signals
+
+    def find(self, arb_id: int) -> MessageInfo | None:
+        """The DBC message for an id seen on the bus.
+
+        Exact id first. For J1939 messages the DBC's priority and source address
+        are placeholders (often 0xFE), so a 29-bit id is matched by PGN: same
+        source address first, then a placeholder address, then the only
+        candidate. Never by PGN for messages the DBC does not declare J1939."""
+        exact = self.messages.get(arb_id)
+        if exact is not None or arb_id <= 0x7FF:
+            return exact
+        pgn = j1939_pgn(arb_id)
+        candidates = [m for m in self.messages.values() if m.j1939 and j1939_pgn(m.frame_id) == pgn]
+        if not candidates:
+            return None
+        source = arb_id & 0xFF
+        for rule in (lambda m: (m.frame_id & 0xFF) == source, lambda m: (m.frame_id & 0xFF) == 0xFE):
+            matched = [m for m in candidates if rule(m)]
+            if matched:
+                return matched[0]
+        return candidates[0] if len(candidates) == 1 else None
 
     @property
     def nodes(self) -> list[str]:
@@ -52,7 +80,7 @@ class ArchitectureModel:
 
     def impact_of_silence(self, frame_id: int) -> dict:
         """Which ECUs and how many signals depend on a message."""
-        message = self.messages.get(frame_id)
+        message = self.find(frame_id)
         if message is None:
             return {}
         return {
@@ -119,6 +147,11 @@ def load_dbc(path: Path | str) -> ArchitectureModel:
         text, repairs = _repair(text)
         database = cantools.database.load_string(text, "dbc", strict=False)
     model = ArchitectureModel(source=Path(path).name, repairs=repairs, database=database)
+    file_protocol = ""
+    try:
+        file_protocol = str(database.dbc.attributes["ProtocolType"].value)
+    except (AttributeError, KeyError, TypeError):
+        pass
     for message in database.messages:
         receivers = sorted({r for signal in message.signals for r in (signal.receivers or [])})
         sender = message.senders[0] if message.senders else None
@@ -129,6 +162,8 @@ def load_dbc(path: Path | str) -> ArchitectureModel:
             receivers=[r for r in receivers if not r.startswith("Vector__")],
             cycle_ms=message.cycle_time,
             signal_names=[s.name for s in message.signals],
+            # per message (VFrameFormat J1939PG) or for the whole file (ProtocolType "J1939", 29-bit messages only)
+            j1939=(message.protocol or "").lower() == "j1939" or (file_protocol.upper() == "J1939" and message.is_extended_frame),
         )
     return model
 
@@ -137,7 +172,7 @@ def observed_rates(parquet: Path | str) -> tuple[dict[int, float], float]:
     """Frames per second for every id in an ingested log, and the log's duration in seconds."""
     first, last = time_span(parquet)
     counts: dict[int, int] = {}
-    for chunk in parquet_source(parquet)(first, last + 1e-6):
+    for chunk in parquet_source(parquet, lanes=False)(first, last + 1e-6):
         ids, n = np.unique(chunk["arb_id"], return_counts=True)
         for arb_id, count in zip(ids.tolist(), n.tolist()):
             counts[arb_id] = counts.get(arb_id, 0) + count
@@ -197,9 +232,18 @@ def _log_comparison(model: ArchitectureModel, observed_hz: dict[int, float], dur
     lines = ["", "## What the log shows against what the DBC declares", ""]
     if duration:
         lines.append(f"The log covers {duration:.0f} s and {len(observed_hz)} distinct message ids.")
+    matched: dict[int, list[float]] = {}  # DBC frame id -> rates of the bus ids that are that message
+    unknown = []
+    for arb_id, hz in observed_hz.items():
+        info = model.find(arb_id)
+        if info is None:
+            unknown.append((hz, arb_id))
+        else:
+            matched.setdefault(info.frame_id, []).append(hz)
     off = []
     for frame_id, info in sorted(model.messages.items()):
-        seen = observed_hz.get(frame_id)
+        rates = matched.get(frame_id)
+        seen = max(rates) if rates else None  # J1939: several senders of one PGN each keep their own cycle
         if seen and info.cycle_ms:
             declared = 1000.0 / info.cycle_ms
             if abs(seen - declared) / declared > MISMATCH_TOLERANCE:
@@ -211,7 +255,7 @@ def _log_comparison(model: ArchitectureModel, observed_hz: dict[int, float], dur
         lines.append(f"- ... and {len(off) - 10} more.")
     if not off:
         lines.append("- None.")
-    unknown = sorted(((hz, i) for i, hz in observed_hz.items() if i not in model.messages), reverse=True)
+    unknown.sort(reverse=True)
     lines += ["", f"**Ids in the log that the DBC does not define ({len(unknown)}).** Wrong DBC version, another bus, or a message the file lacks.", ""]
     for hz, frame_id in unknown[:8]:
         lines.append(f"- 0x{frame_id:X} at {hz:.1f} Hz.")
@@ -223,7 +267,7 @@ def _log_comparison(model: ArchitectureModel, observed_hz: dict[int, float], dur
             by_sender.setdefault(info.sender, []).append(info)
     silent = []
     for node, messages in by_sender.items():
-        absent = [m for m in messages if m.frame_id not in observed_hz]
+        absent = [m for m in messages if m.frame_id not in matched]
         if absent:
             silent.append((node, len(absent), len(messages)))
     lines += ["", "**ECUs whose messages never appear in this log.** Off this bus, asleep, or not exercised by this test.", ""]

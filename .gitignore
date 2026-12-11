@@ -5,3 +5,5 @@ __pycache__/
 work/
 parquet/
 datasets/
+# offline install bundles (deploy/make_offline_bundle.sh)
+errai-signals-*.tar.gz

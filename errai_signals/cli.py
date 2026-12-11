@@ -21,6 +21,11 @@ def main(argv: list[str] | None = None) -> None:
     ingest.add_argument("files", nargs="+", type=Path)
     ingest.add_argument("--out", type=Path, required=True)
     ingest.add_argument("--workers", type=int, default=2)
+    ingest.add_argument(
+        "--asc-tz",
+        help="time zone of the PC that recorded Vector .asc files, e.g. Asia/Kolkata (default UTC); "
+        "an ASC date line states none, and this is how its time stamps line up with other logs",
+    )
 
     rca = commands.add_parser("rca", help="rank suspects for a failing log, given a healthy log of the same vehicle")
     rca.add_argument("--failing", type=Path, required=True, help="Parquet from `ingest`")
@@ -52,10 +57,36 @@ def main(argv: list[str] | None = None) -> None:
     if args.command == "ingest":
         dlt_files = [f for f in args.files if f.suffix.lower() == ".dlt"]
         frame_files = [f for f in args.files if f.suffix.lower() != ".dlt"]
-        reports = ingest_many(frame_files, args.out, args.workers) if frame_files else []
+        if args.asc_tz:
+            from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+
+            try:
+                ZoneInfo(args.asc_tz)
+            except (ZoneInfoNotFoundError, ValueError):
+                raise SystemExit(f"--asc-tz: unknown time zone {args.asc_tz!r} (use a name such as Asia/Kolkata or Europe/Berlin)")
+        reports = ingest_many(frame_files, args.out, args.workers, asc_tz=args.asc_tz) if frame_files else []
         logs = [ingest_dlt(f, args.out) for f in dlt_files]
-        rows = sum(r["rows_kept"] for r in reports)
-        print(f"{len(reports)} frame logs, {rows:,} frames; {len(logs)} DLT logs, {sum(l['messages'] for l in logs):,} messages -> {args.out}")
+        frames = [r for r in reports if r["kind"] == "frames"]
+        signals = [r for r in reports if r["kind"] == "signals"]
+        failed = [r for r in reports if not r["ok"]]
+        rows = sum(r["rows_kept"] for r in frames)
+        print(
+            f"{len(frames)} frame logs, {rows:,} frames; {len(signals)} MDF4 signal files; "
+            f"{len(logs)} DLT logs, {sum(l['messages'] for l in logs):,} messages -> {args.out}"
+        )
+        for report in frames:
+            quality = report["quality"]
+            extra = [f"{quality['fd_frames']:,} CAN FD"] if quality.get("fd_frames") else []
+            if quality.get("error_frames"):
+                extra.append(f"{quality['error_frames']:,} error frames ({len(quality['error_bursts'])} bursts)")
+            if report["rows_skipped"]:
+                extra.append("skipped " + ", ".join(f"{n:,} {why}" for why, n in report["rows_skipped"].items()))
+            if extra:
+                print(f"  {Path(report['source']).name}: " + "; ".join(extra))
+        for report in failed:
+            print(f"  NOT READ {Path(report['source']).name}: {report['error']}")
+        if failed:
+            raise SystemExit(1)
     elif args.command == "rca":
         model = OpenAICompatibleClient(args.llm_url, args.llm_model) if args.llm_url else None
         findings = analyse(args.failing, args.healthy, args.t0, args.t0_from_labels, args.dbc, model, args.out, args.dlt, args.dlt_offset)
