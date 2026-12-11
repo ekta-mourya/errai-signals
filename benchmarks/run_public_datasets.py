@@ -31,6 +31,9 @@ def main(datasets: str, work: str, trials_per_fault: int = 50) -> None:
     for folder, group in by_folder.items():
         reports += ingest_many(group, folder, workers=2)
     seconds = time.perf_counter() - started
+    failed = [r for r in reports if not r["ok"]]
+    if failed:  # a published figure must cover every file it claims to
+        raise SystemExit("not read: " + "; ".join(f"{r['source']}: {r['error']}" for r in failed))
     total = lambda key: sum(r[key] for r in reports)  # noqa: E731
     summary = {
         "files": len(reports),

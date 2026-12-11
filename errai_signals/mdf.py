@@ -24,12 +24,12 @@ SIGNAL_SCHEMA = pa.schema(
 GAP_FACTOR = 5.0  # a gap is a step longer than this many median periods
 
 
-def ingest_mdf(source: Path | str, out_dir: Path | str, dbc: Path | str | None = None) -> dict:
+def ingest_mdf(source: Path | str, out_dir: Path | str, dbc: Path | str | None = None, name: str | None = None) -> dict:
     from asammdf import MDF
 
     source, out_dir = Path(source), Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    target = out_dir / f"{source.stem}.mdf.parquet"
+    target = out_dir / f"{name or source.stem}.mdf.parquet"
     started = time.perf_counter()
     skipped: dict[str, int] = {}
     samples = 0

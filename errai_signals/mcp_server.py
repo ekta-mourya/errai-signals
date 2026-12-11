@@ -64,7 +64,7 @@ def _find_message(model: ArchitectureModel, key: str) -> MessageInfo | None:
         if squash(message.name) == squash(key):
             return message
     try:
-        return model.messages.get(int(key, 0))
+        return model.find(int(key, 0))
     except ValueError:
         return None
 

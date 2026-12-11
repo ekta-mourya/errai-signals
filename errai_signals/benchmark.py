@@ -26,9 +26,9 @@ BEFORE, AFTER, DETECTION_DELAY = 5.0, 10.0, 2.0
 MIN_RATE_HZ = 5.0
 
 
-def load_all(path) -> dict:
-    chunks = list(iter_parquet(path))
-    return {key: np.concatenate([c[key] for c in chunks]) for key in chunks[0]}
+def load_all(path, lanes: bool = True, tail: bool = False) -> dict:
+    chunks = list(iter_parquet(path, lanes=lanes, tail=tail))
+    return {key: (np.concatenate([c[key] for c in chunks]) if key != "data_tail" else [t for c in chunks for t in c[key]]) for key in chunks[0]}
 
 
 def _random_hit(population: int, truth: int, k: int) -> float:

@@ -349,6 +349,26 @@ def main() -> None:
             "every signal-level difference between drives looks like a failure.",
             "",
         ]
+    real = REPO / "results" / "real_files.json"
+    if real.exists():
+        r = json.loads(real.read_text())
+        lines += [
+            "## Real vendor and logger files",
+            "",
+            f"Every file of a corpus of real files read by `benchmarks/run_real_files.py`: **{r['read']} of {r['files']}** read, "
+            f"{r['frames_kept']:,} frames kept, {r['can_fd_frames']} CAN FD frames, {r['error_frames']} error frames (counted, not in the frame table).",
+            "",
+            "| Format | Files | Read |",
+            "|---|---|---|",
+        ]
+        for fmt, entry in sorted(r["by_format"].items()):
+            lines.append(f"| {fmt} | {entry['files']} | {entry['read']} |")
+        lines += [
+            "",
+            "Sources: CANedge logger recordings (CSS-Electronics/api-examples, MIT) and Vector and PEAK files, 21 of 24 with a "
+            "Vector or PEAK tool in their header (python-can test data, LGPL-3.0). Details and cross-checks: [DATASETS.md](DATASETS.md).",
+            "",
+        ]
     (REPO / "docs" / "RESULTS.md").write_text("\n".join(lines))
     print("wrote docs/RESULTS.md")
 

@@ -36,6 +36,7 @@ from typing import Iterable
 
 import numpy as np
 
+from .frames import lane_bytes, split_key
 from .windows import Axis, Baseline, HealthyFlags, WindowFeatures, accumulate, flag_windows
 
 
@@ -48,6 +49,7 @@ class Suspect:
     passing_windows: int
     first_flag_time: float
     note: str = ""
+    payload_bytes: str = ""  # set when the evidence is in a CAN FD payload past byte 7, e.g. "payload bytes 8-15"
 
 
 @dataclass
@@ -148,7 +150,8 @@ def rank_flags(
 
     best: dict[int, Suspect] = {}
     drive_specific: set[int] = set()
-    for (arb_id, kind), flags in failing_flags.items():
+    for (key, kind), flags in failing_flags.items():
+        arb_id, lane = split_key(key)
         reference_hit = int(flags[reference].sum()) if reference_total else 0
         if reference_total and reference_hit >= DRIVE_SPECIFIC_SHARE * reference_total:
             drive_specific.add(arb_id)
@@ -158,10 +161,10 @@ def rank_flags(
             continue
         if reference_total and failing_hit / failing_total <= reference_hit / reference_total:
             continue  # no more frequent during the failure than before it: it cannot explain the failure
-        passing_hit = passing.hits(arb_id, kind) + reference_hit
+        passing_hit = passing.hits(key, kind) + reference_hit
         score = ochiai(failing_hit, passing_hit, failing_total)
         onset = first + int(np.argmax(in_failure))
-        suspect = Suspect(arb_id, kind, score, failing_hit, passing_hit, axis.time_of(onset))
+        suspect = Suspect(arb_id, kind, score, failing_hit, passing_hit, axis.time_of(onset), payload_bytes=lane_bytes(lane) if lane else "")
         current = best.get(arb_id)
         if current is None or (suspect.score, -suspect.first_flag_time) > (current.score, -current.first_flag_time):
             best[arb_id] = suspect
@@ -194,7 +197,8 @@ def _next_test(ranked: list[Suspect]) -> str:
         "sig_relation": "compare this signal with the signals it normally tracks; check which source disagrees with the others",
         "sig_state": "check the sender of this signal; it took a value that never occurs together with the other signals' states",
     }[top.kind]
-    text = f"Verify id 0x{top.arb_id:X} first ({top.kind}): {action}."
+    where = f", {top.payload_bytes}" if top.payload_bytes else ""
+    text = f"Verify id 0x{top.arb_id:X} first ({top.kind}{where}): {action}."
     if len(ranked) > 1 and ranked[1].score >= 0.8 * top.score:
         text += f" To separate it from 0x{ranked[1].arb_id:X}, repeat the test with only one of them disturbed."
     return text
@@ -204,7 +208,8 @@ def _episodes(flags: dict, ranked: list[Suspect], axis: Axis) -> list[dict]:
     """Consecutive flagged windows of the ranked ids, merged into episodes."""
     wanted = {s.arb_id for s in ranked}
     episodes = []
-    for (arb_id, kind), mask in flags.items():
+    for (key, kind), mask in flags.items():
+        arb_id, _lane = split_key(key)
         if arb_id not in wanted or not mask.any():
             continue
         edges = np.diff(np.concatenate([[0], mask.astype(np.int8), [0]]))

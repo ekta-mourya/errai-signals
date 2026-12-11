@@ -20,14 +20,56 @@ from typing import Callable, Iterable, Iterator
 import numpy as np
 import pyarrow.parquet as pq
 
+from .frames import LANE_SHIFT, expand_fd_lanes
+
 FULL = np.uint64(0xFFFFFFFFFFFFFFFF)
 COLUMNS = ["ts", "arb_id", "data", "label"]
 
 
-def iter_parquet(path, columns=COLUMNS, batch_rows: int = 500_000) -> Iterator[dict]:
-    """Stream a parquet file written by `ingest` as numpy chunks."""
-    for batch in pq.ParquetFile(path).iter_batches(batch_size=batch_rows, columns=columns):
-        yield {name: batch.column(name).to_numpy(zero_copy_only=False) for name in columns}
+def _columns_of(file: pq.ParquetFile, wanted: list[str], lanes: bool, tail: bool = False) -> list[str]:
+    """`wanted`, plus `data_tail` when the file has it (written before CAN FD support, it does not)
+    and either lanes or the raw tail are asked for."""
+    present = set(file.schema_arrow.names)
+    columns = [name for name in wanted if name in present]
+    if (lanes or tail) and "data_tail" in present and "data_tail" not in columns and _has_long_fd(file):
+        columns.append("data_tail")
+    return columns
+
+
+def _has_long_fd(file: pq.ParquetFile) -> bool:
+    """Whether any frame has payload bytes past byte 7, from the row-group statistics alone.
+
+    A classic CAN log then never pays for reading `data_tail` (one Python object per frame)."""
+    index = file.schema_arrow.get_field_index("data_tail")
+    metadata = file.metadata
+    for group in range(metadata.num_row_groups):
+        stats = metadata.row_group(group).column(index).statistics
+        if stats is None or not stats.has_min_max or stats.max not in (b"", ""):
+            return True
+    return False
+
+
+def _to_chunk(batch, columns: list[str], lanes: bool) -> dict:
+    chunk = {}
+    for name in columns:
+        if name == "data_tail":
+            chunk[name] = batch.column(name).to_pylist()
+        else:
+            chunk[name] = batch.column(name).to_numpy(zero_copy_only=False)
+    return expand_fd_lanes(chunk) if lanes else chunk
+
+
+def iter_parquet(path, columns=COLUMNS, batch_rows: int = 500_000, lanes: bool = True, tail: bool = False) -> Iterator[dict]:
+    """Stream a parquet file written by `ingest` as numpy chunks.
+
+    With `lanes`, CAN FD payloads longer than 8 bytes add rows keyed ``id | lane << 29``
+    (see `frames.expand_fd_lanes`); a log without them is returned unchanged. With
+    ``lanes=False, tail=True`` every row keeps its real id and bytes 8..63 come as
+    `data_tail` (a list of bytes), for decoding whole FD payloads with a DBC."""
+    file = pq.ParquetFile(path)
+    names = _columns_of(file, list(columns), lanes, tail)
+    for batch in file.iter_batches(batch_size=batch_rows, columns=names):
+        yield _to_chunk(batch, names, lanes)
 
 
 ChunkSource = Callable[[float, float], Iterable[dict]]
@@ -38,6 +80,9 @@ SLICE_WINDOWS = 3600  # windows held in memory at once (one hour at 1 s)
 
 
 def memory_source(frames: dict) -> ChunkSource:
+    if "data_tail" in frames:
+        frames = expand_fd_lanes(dict(frames))
+
     def source(lo: float, hi: float) -> Iterable[dict]:
         keep = (frames["ts"] >= lo) & (frames["ts"] < hi)
         return [{k: v[keep] for k, v in frames.items()}] if keep.any() else []
@@ -45,9 +90,14 @@ def memory_source(frames: dict) -> ChunkSource:
     return source
 
 
-def parquet_source(path, batch_rows: int = 500_000) -> ChunkSource:
-    """Read only the row groups whose time range overlaps the slice."""
+def parquet_source(path, batch_rows: int = 500_000, lanes: bool = True, tail: bool = False) -> ChunkSource:
+    """Read only the row groups whose time range overlaps the slice.
+
+    With `lanes`, long CAN FD payloads are expanded as in `iter_parquet`. Pass
+    ``lanes=False`` where every key must be a real arbitration id (and ``tail=True``
+    to get bytes 8..63 as `data_tail`)."""
     file = pq.ParquetFile(path)
+    columns = _columns_of(file, COLUMNS, lanes, tail)
     names = [file.metadata.schema.column(i).name for i in range(file.metadata.num_columns)]
     ts_column = names.index("ts")
     groups = []
@@ -59,11 +109,11 @@ def parquet_source(path, batch_rows: int = 500_000) -> ChunkSource:
         wanted = [i for i, low, high in groups if high >= lo and low < hi]
         if not wanted:
             return
-        for batch in file.iter_batches(batch_size=batch_rows, row_groups=wanted, columns=COLUMNS):
-            chunk = {name: batch.column(name).to_numpy(zero_copy_only=False) for name in COLUMNS}
+        for batch in file.iter_batches(batch_size=batch_rows, row_groups=wanted, columns=columns):
+            chunk = _to_chunk(batch, columns, lanes)
             keep = (chunk["ts"] >= lo) & (chunk["ts"] < hi)
             if keep.any():
-                yield {k: v[keep] for k, v in chunk.items()}
+                yield {k: (v[keep] if k != "data_tail" else [t for t, k_ in zip(v, keep) if k_]) for k, v in chunk.items()}
 
     return source
 
@@ -274,11 +324,16 @@ def flag_windows(features: WindowFeatures, baseline: Baseline) -> dict[tuple[int
     * frozen      payload identical across >= 3 frames, though it normally moves
     * stuck_bit   a bit that moves in nearly every healthy window did not move
     * new_id      the id never appears in the baseline
+
+    Keys of CAN FD lanes (payload bytes 8 and up, ``id | lane << 29``) get the
+    payload rules only: their timing is the message's own, already tested on lane 0.
     """
     flags: dict[tuple[int, str], np.ndarray] = {}
     for arb_id, counts in features.count.items():
+        is_lane = (arb_id >> LANE_SHIFT) != 0
         if arb_id not in baseline.mean:
-            flags[(arb_id, "new_id")] = counts > 0
+            if not is_lane:
+                flags[(arb_id, "new_id")] = counts > 0
             continue
         mean = baseline.mean[arb_id]
         sigma = max(baseline.std[arb_id], 0.1 * mean, 0.3)
@@ -293,4 +348,7 @@ def flag_windows(features: WindowFeatures, baseline: Baseline) -> dict[tuple[int
         moving = np.uint64(baseline.moving[arb_id])
         stuck = (counts >= STUCK_MIN_FRAMES) & ((moving & ~features.changed[arb_id]) != 0)
         flags[(arb_id, "stuck_bit")] = stuck & ~flags[(arb_id, "frozen")]
+        if is_lane:
+            for kind in ("silent", "rate_low", "rate_high"):
+                del flags[(arb_id, kind)]
     return flags

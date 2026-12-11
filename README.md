@@ -25,6 +25,7 @@ behind a failing test) and [errai-trace](https://github.com/ekta-mourya/errai-tr
 | Labelled attacks: first suspect is an attack id | DoS **10 of 10**, spoofing **12 of 12**, fuzzy **10 of 10**, replay **9 of 10** |
 | One 3.8 GB log, 81.9 million frames, 11.7 hours | ingest 239 s, **537 MB** peak memory; baseline and analysis over the whole log 6 s, 465 MB |
 | Public logs read without failing | 236 CAN logs (1.12 GB, 23.3 M frames), 59 of 59 DBC files, 2 of 4 COVESA DLT sample files (the other two, DLT v2 and one with no storage header, are reported as skipped) |
+| Real vendor and logger files read without failing | **49 of 49**: 24 CANedge MDF4 recordings (1.32 M frames), 24 Vector BLF/ASC and PEAK TRC files, 21 of them with a Vector or PEAK tool in the file header (CAN FD to 64 bytes, error frames, TRC v1.0 to v2.1), 1 MDF4 signal file. [results/real_files.json](results/real_files.json) |
 <!-- headline:end -->
 
 Injected faults are easy cases by design (the answer is known, so it can be scored). They show the
@@ -42,7 +43,7 @@ on ROAD ranks the right message first in about 0.2 of 26 captures. [docs/RESULTS
 
 | | |
 |---|---|
-| **In** | CAN logs: `candump`/SocketCAN `.log`, OVMS `.crtd`, AutoCAN-style `.csv`, Vector `.asc`/`.blf`, PEAK `.trc`. DLT `.dlt` logs. MDF4 `.mf4`. DBC files. A *healthy* log of the same vehicle, recorded under the same conditions |
+| **In** | CAN and CAN FD logs: `candump`/SocketCAN `.log`, OVMS `.crtd`, AutoCAN-style `.csv`, Vector `.asc`/`.blf`, PEAK `.trc`, MDF4 bus logging `.mf4` (CANedge, Vector and other loggers). MDF4 signal files. DLT `.dlt` logs. DBC files, J1939 included. A *healthy* log of the same vehicle, recorded under the same conditions |
 | **Out** | `findings.json` (ranked suspects with the evidence behind each; with `--dbc`, a second, signal-level ranking from decoded values), `brief.md` (the language layer), `timeline.svg`, `*.quality.json` (what was wrong with the data) |
 | **Runs on** | a laptop or a cluster node, no network, no GPU, no language model required |
 
@@ -70,7 +71,7 @@ pip install -r requirements.txt
 python -m pytest tests -q                                   # 38 tests
 
 # 1. logs -> Parquet plus a data-quality report
-python -m errai_signals ingest drive.blf healthy.blf ecu.dlt --out parquet/
+python -m errai_signals ingest drive.blf healthy.blf ecu.dlt --out parquet/   # Vector .asc: add --asc-tz Asia/Kolkata (the recording PC's zone)
 
 # 2. which message first? needs a healthy log of the same vehicle and when the failure was noticed
 python -m errai_signals rca --failing parquet/drive.parquet --healthy parquet/healthy.parquet \

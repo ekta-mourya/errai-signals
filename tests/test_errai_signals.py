@@ -81,18 +81,79 @@ def test_autocan_reader_handles_index_column_variant(tmp_path):
     assert list(chunk["arb_id"]) == [0x122]
 
 
-def test_candump_reader_skips_can_fd(tmp_path):
+def test_candump_reader_keeps_can_fd_and_separates_error_frames(tmp_path):
     log = tmp_path / "trace.log"
+    fd_payload = bytes(range(16))
     log.write_text(
         "(1436509052.249713) can0 044#2A366C2BBA\n"
         "(1436509052.449847) can0 0F6#7ADFE07BD2\n"
-        "(1436509052.650000) can0 123##1AABBCC\n"
+        f"(1436509052.650000) can1 123##1{fd_payload.hex().upper()}\n"
+        "(1436509052.700000) can0 20000004#0000000000000000\n"  # SocketCAN error frame (CAN_ERR_FLAG)
+        "(1436509052.800000) can0 100#R\n"
     )
     chunks, stats = read_frames(log)
     chunk = next(chunks)
-    assert list(chunk["arb_id"]) == [0x044, 0x0F6]
-    assert list(chunk["dlc"]) == [5, 5]
-    assert stats.rows_skipped["CAN FD frame (not supported yet)"] == 1
+    assert list(chunk["arb_id"]) == [0x044, 0x0F6, 0x123]
+    assert list(chunk["dlc"]) == [5, 5, 16]
+    assert list(chunk["is_fd"]) == [False, False, True]
+    assert pack_payload(fd_payload) == int(chunk["data"][2]) and chunk["data_tail"][2] == fd_payload[8:]
+    assert list(chunk["bus"]) == [0, 0, 1]
+    assert stats.fd_frames == 1 and stats.error_frames == 1 and stats.error_ts == [1436509052.7]
+    assert stats.rows_skipped["remote frame"] == 1
+
+
+def test_vendor_files_keep_fd_wide_channels_and_absolute_asc_time(tmp_path, monkeypatch):
+    """BLF and ASC written by python-can: FD payload in full, a channel above 255, ASC time from its date line."""
+    import time
+
+    import can
+
+    monkeypatch.setenv("TZ", "UTC")  # python-can's ASCWriter writes the date line in the machine's zone
+    time.tzset()
+
+    start = 1700000000.25
+    messages = [
+        can.Message(timestamp=start, arbitration_id=0x100, data=bytes(range(8)), channel=1),
+        can.Message(timestamp=start + 0.01, arbitration_id=0x18FEF100, is_extended_id=True, is_fd=True,
+                    data=bytes(range(64)), channel=1),
+        can.Message(timestamp=start + 0.02, arbitration_id=0x200, data=b"\x01\x02", channel=300),
+        can.Message(timestamp=start + 0.03, is_error_frame=True, channel=1),
+    ]
+    blf, asc = tmp_path / "drive.blf", tmp_path / "drive.asc"
+    for path, writer in ((blf, can.BLFWriter), (asc, can.ASCWriter)):
+        with writer(str(path)) as out:
+            for message in messages:
+                out.on_message_received(message)
+    for path in (blf, asc):
+        report = ingest_file(path, tmp_path / "out")
+        rows = pq.read_table(report.output).to_pylist()
+        assert [r["arb_id"] for r in rows] == [0x100, 0x18FEF100, 0x200], path.name
+        assert rows[1]["is_fd"] and rows[1]["dlc"] == 64 and rows[1]["data_tail"] == bytes(range(8, 64))
+        assert report.quality.fd_frames == 1 and report.quality.error_frames == 1
+        assert abs(rows[0]["ts"] - start) < 1e-3, (path.name, rows[0]["ts"])
+    assert {r["bus"] for r in pq.read_table(tmp_path / "out" / "drive.parquet").to_pylist()} >= {1}
+
+
+def test_mdf4_bus_log_from_a_real_logger(tmp_path):
+    """tests/data/canedge_sample.mf4: a real CANedge recording (CSS Electronics, MIT)."""
+    report = ingest_file(Path(__file__).parent / "data" / "canedge_sample.mf4", tmp_path / "out")
+    assert report.format == "mf4" and report.rows_kept == report.rows_read == 1815
+    table = pq.read_table(report.output)
+    ts = table.column("ts").to_numpy()
+    assert np.all(np.diff(ts) >= 0)  # groups merged in time order
+    assert 1622547830 < ts[0] < 1622547831  # absolute: the file's start time is 2021-06-01 13:43:49+02:00
+    assert table.column("is_ext").to_numpy().all()  # a J1939 truck: every id is 29-bit
+
+
+def test_error_frame_bursts_are_reported(tmp_path):
+    log = tmp_path / "bus.log"
+    lines = [f"({100.0 + i * 0.01:.6f}) can0 100#{i % 256:02X}" for i in range(300)]
+    lines += [f"({101.2 + i * 0.05:.6f}) can0 20000004#0000000000000000" for i in range(10)]
+    log.write_text("\n".join(sorted(lines, key=lambda line: float(line[1:].split(")")[0]))) + "\n")
+    report = ingest_file(log, tmp_path / "out")
+    assert report.quality.error_frames == 10
+    assert report.quality.error_bursts and report.quality.error_bursts[0]["start"] == 101.0
+    assert pq.read_table(report.output).num_rows == 300
 
 
 def test_ingest_reports_quality(tmp_path):
@@ -466,3 +527,174 @@ def test_brief_reports_signal_level_lead_and_how_it_compares():
     texts = [f.text for f in build_facts(result, signal_result=signal_result)]
     line = next(t for t in texts if t.startswith("Decoded with the DBC"))
     assert "0x30" in line and "a different message" in line
+
+
+def fd_traffic(seconds: int = 400) -> dict:
+    """`traffic()` plus one 16-byte CAN FD message whose second 8 bytes carry a counter."""
+    base = traffic(seconds)
+    stamps = np.arange(0, seconds, 0.02)
+    counter = np.arange(len(stamps))
+    tails = [int(c % 65536).to_bytes(2, "big") + bytes(6) for c in counter]
+    n = len(base["ts"])
+    merged = {
+        "ts": np.concatenate([base["ts"], stamps]),
+        "arb_id": np.concatenate([base["arb_id"], np.full(len(stamps), 0x600, dtype=np.uint32)]),
+        "data": np.concatenate([base["data"], np.full(len(stamps), 0x1122334455667788, dtype=np.uint64)]),
+        "label": np.concatenate([base["label"], np.full(len(stamps), -1, dtype=np.int8)]),
+    }
+    tail_all = [b""] * n + tails
+    order = np.argsort(merged["ts"], kind="stable")
+    out = {k: v[order] for k, v in merged.items()}
+    out["data_tail"] = [tail_all[i] for i in order]
+    return out
+
+
+def test_fault_in_can_fd_payload_past_byte_7_is_found_and_named_by_its_id():
+    capture = fd_traffic()
+    source = memory_source(capture)
+    baseline = learn_baseline(source, 0.0, 200.0)
+    passing = count_healthy_flags(source, baseline, 200.0, 400.0)
+    failing = {k: (v[capture["ts"] >= 200.0] if k != "data_tail" else [t for t, keep in zip(v, capture["ts"] >= 200.0) if keep]) for k, v in capture.items()}
+    # freeze only bytes 8..15 of 0x600 from 300 s; bytes 0..7 never moved, so lane 0 cannot show it
+    frozen = None
+    for i, (stamp, arb_id) in enumerate(zip(failing["ts"], failing["arb_id"])):
+        if arb_id == 0x600 and stamp >= 300.0:
+            frozen = frozen or failing["data_tail"][i]
+            failing["data_tail"][i] = frozen
+    from errai_signals.frames import expand_fd_lanes
+
+    result = locate([expand_fd_lanes(failing)], baseline, passing, Axis(200.0, 1.0, 200), 302.0)
+    top = result.suspects[0]
+    assert (top.arb_id, top.kind, top.payload_bytes) == (0x600, "frozen", "payload bytes 8-15")
+    assert len({s.arb_id for s in result.suspects}) == len(result.suspects)  # one entry per message, lanes merged
+    assert "payload bytes 8-15" in result.next_test
+    assert any("0x600 (payload bytes 8-15)" in f.text for f in build_facts(result))
+
+
+def test_classic_logs_give_identical_results_with_lane_support():
+    """No long FD frame -> expand_fd_lanes changes nothing, so earlier results stand."""
+    from errai_signals.frames import expand_fd_lanes
+
+    capture = traffic()
+    with_tail = dict(capture, data_tail=[b""] * len(capture["ts"]))
+    expanded = expand_fd_lanes(with_tail)
+    assert set(expanded) == set(capture)
+    for key in capture:
+        assert np.array_equal(expanded[key], capture[key])
+
+
+def test_batch_ingest_never_overwrites_files_with_the_same_name(tmp_path):
+    """Loggers reuse names across folders, and one capture may exist in two formats."""
+    from errai_signals.ingest import ingest_many, output_names
+
+    sources = []
+    for folder in ("00000001", "00000002"):
+        (tmp_path / folder).mkdir()
+        log = tmp_path / folder / "trace.log"
+        log.write_text(f"(1.0) can0 {folder[-3:]}#01\n")
+        sources.append(log)
+    sources.append(tmp_path / "broken.log")
+    sources[-1].write_text("not a log\n")
+    assert output_names([Path("a/x/d.blf"), Path("a/y/d.blf"), Path("a/y/d.asc")]) == ["x_d", "y_d_blf", "y_d_asc"]
+    reports = ingest_many(sources, tmp_path / "out", workers=1)
+    assert [r["ok"] for r in reports] == [True, True, False]  # the broken file is reported, the others still read
+    outputs = sorted(p.name for p in (tmp_path / "out").glob("*.parquet"))
+    assert outputs == ["00000001_trace.parquet", "00000002_trace.parquet"]
+
+
+J1939_DBC = """VERSION ""
+NS_ :
+BS_:
+BU_: EMS DASH
+BO_ 2364540158 EEC1: 8 EMS
+ SG_ EngineSpeed : 24|16@1+ (0.125,0) [0|8031.875] "rpm" DASH
+BO_ 2147484160 Proprietary29: 8 EMS
+ SG_ Value : 0|8@1+ (1,0) [0|255] "" DASH
+BA_DEF_ "ProtocolType" STRING ;
+BA_DEF_DEF_ "ProtocolType" "";
+BA_ "ProtocolType" "J1939";
+"""
+
+
+def test_j1939_ids_on_the_bus_match_dbc_messages_by_pgn(tmp_path):
+    """DBC: EEC1 as 0x0CF004FE (placeholder source 0xFE). Bus: priority 3, source 0x00 -> 0x0CF00400."""
+    dbc = tmp_path / "truck.dbc"
+    dbc.write_text(J1939_DBC)
+    model = load_dbc(dbc)
+    assert model.find(0x0CF00400).name == "EEC1"
+    assert model.find(0x18F00417).name == "EEC1"  # other priority and source: same PGN 0xF004
+    assert model.find(0x0CF00500) is None  # another PGN
+    assert model.find(0x123) is None  # ids up to 0x7FF are only ever matched exactly
+    assert model.find(0x18FF0000 | 0x200) is None  # a PGN the DBC lacks
+    notes = architecture_notes(model, {0x0CF00400: 100.0, 0x0CF00500: 10.0}, 60.0)
+    assert "0xCF00400" not in notes.split("does not define")[1].split("**ECUs")[0]
+    assert "0xCF00500" in notes
+
+
+def test_signal_decoding_matches_j1939_ids_and_reads_whole_can_fd_payloads(tmp_path):
+    from errai_signals.signals import decode_frames
+
+    dbc = tmp_path / "truck.dbc"
+    dbc.write_text(J1939_DBC.replace(
+        'BA_DEF_ "ProtocolType"',
+        'BO_ 1792 FdStatus: 16 EMS\n SG_ Late : 96|16@1+ (1,0) [0|65535] "" DASH\nBA_DEF_ "ProtocolType"',
+    ))
+    model = load_dbc(dbc)
+    rpm = (1500 * 8).to_bytes(2, "little")
+    frames = {
+        "ts": np.array([1.0, 2.0, 3.0]),
+        "arb_id": np.array([0x0CF00400, 0x700, 0x700], dtype=np.uint32),  # bus id differs from the DBC's 0x0CF004FE
+        "data": np.array([pack_payload(bytes(3) + rpm + bytes(3)), 0, 0], dtype=np.uint64),
+        "data_tail": [b"", bytes(4) + (1234).to_bytes(2, "little") + bytes(2), bytes(4) + (77).to_bytes(2, "little") + bytes(2)],
+    }
+    exact_only = decode_frames(frames, model.database)
+    assert 0x0CF00400 not in set(exact_only.arb_id.tolist())  # without the model the truck id is not found
+    table = decode_frames(frames, model.database, model)
+    by_name = {name: key for key, name in table.names.items()}
+    assert table.values[0, by_name["EEC1.EngineSpeed"][1]] == 1500.0
+    assert table.values[1:, by_name["FdStatus.Late"][1]].tolist() == [1234.0, 77.0]  # bytes 12-13 of a 16-byte FD frame
+
+
+def test_asc_time_does_not_depend_on_the_machine_time_zone(tmp_path, monkeypatch):
+    """An ASC date line has no zone. The same file must give the same time stamps on any machine."""
+    import time
+
+    asc = tmp_path / "bench.asc"
+    asc.write_text(
+        "date Sam Sep 30 15:06:13.191 2017\nbase hex  timestamps absolute\ninternal events logged\n"
+        "Begin Triggerblock Sam Sep 30 15:06:13.191 2017\n   0.000000 Start der Messung\n"
+        "   1.015991 1  123             Rx   d 2 AA BB\nEnd TriggerBlock\n"
+    )
+    seen = []
+    for machine in ("UTC", "Asia/Kolkata", "America/Detroit"):
+        monkeypatch.setenv("TZ", machine)
+        time.tzset()
+        default = next(read_frames(asc)[0])["ts"][0]
+        berlin = next(read_frames(asc, asc_tz="Europe/Berlin")[0])["ts"][0]
+        seen.append((default, berlin))
+    monkeypatch.delenv("TZ")
+    time.tzset()
+    assert len(set(seen)) == 1
+    from datetime import datetime, timezone
+
+    assert seen[0][0] == pytest.approx(datetime(2017, 9, 30, 15, 6, 14, 206991, tzinfo=timezone.utc).timestamp(), abs=1e-6)
+    assert seen[0][0] - seen[0][1] == pytest.approx(2 * 3600)  # 15:06 in Berlin (summer time) is 13:06 UTC
+
+
+def test_error_frame_bursts_near_the_failure_reach_the_brief():
+    capture = traffic()
+    source = memory_source(capture)
+    baseline = learn_baseline(source, 0.0, 200.0)
+    passing = count_healthy_flags(source, baseline, 200.0, 400.0)
+    failing = inject({k: v[capture["ts"] >= 200.0] for k, v in capture.items()}, "drop", 0x200, 300.0, np.random.default_rng(0))
+    result = locate([failing.chunk], baseline, passing, Axis(200.0, 1.0, 200), 302.0)
+    quality = {
+        "error_frames": 41,
+        "error_bursts": [{"start": 297.0, "end": 299.0, "error_frames": 37}, {"start": 50.0, "end": 51.0, "error_frames": 4}],
+        "rows_skipped": {"error frame (kept in the quality report)": 41, "remote frame": 3},
+    }
+    texts = [f.text for f in build_facts(result, quality=quality)]
+    bursts = [t for t in texts if "CAN error frames in bursts" in t]
+    assert len(bursts) == 1 and "37 CAN error frames" in bursts[0] and "from 5 s before" in bursts[0]
+    assert not any("could not be read" in t for t in texts)  # error and remote frames were read
+    assert any("41 CAN error frames in the whole log" in t for t in texts)

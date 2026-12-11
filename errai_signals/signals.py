@@ -91,25 +91,47 @@ def load_signal_table(path, label: bool = False):
     return (table, frame["Label"].to_numpy()) if label else table
 
 
-def decode_frames(frames: dict, database) -> SignalTable:
-    """Decode raw frames (`ts`, `arb_id`, `data`, optional `dlc`) with a cantools database.
+def decode_frames(frames: dict, database, model=None) -> SignalTable:
+    """Decode raw frames (`ts`, `arb_id`, `data`, optional `dlc` and `data_tail`) with a cantools database.
 
     Each distinct payload of a message is decoded once, so long logs stay fast.
-    Messages the DBC does not define are left out."""
-    by_id = {m.frame_id: m for m in database.messages}
+    Messages the DBC does not define are left out. With `model` (an
+    `architecture.ArchitectureModel` of the same DBC), bus ids are matched the way
+    the rest of Errai matches them: exactly, or by PGN for J1939 messages. With
+    `data_tail`, CAN FD messages are decoded from their whole payload."""
+    by_frame = {m.frame_id: m for m in database.messages}
+    unique_ids = np.unique(np.asarray(frames["arb_id"], dtype=np.int64))
+    message_of: dict[int, object] = {}
+    for arb_id in unique_ids.tolist():
+        if model is not None:
+            info = model.find(arb_id)
+            message = by_frame.get(info.frame_id) if info is not None else None
+        else:
+            message = by_frame.get(arb_id)
+        if message is not None:
+            message_of[arb_id] = message
     slots = max((len(m.signals) for m in database.messages), default=0)
-    keep = np.isin(frames["arb_id"], list(by_id))
+    keep = np.isin(frames["arb_id"], list(message_of))
     ts, ids, data = frames["ts"][keep], frames["arb_id"][keep].astype(np.int64), frames["data"][keep]
+    tails = frames.get("data_tail")
+    tails = [t for t, k in zip(tails, keep) if k] if tails is not None else None
     values = np.full((len(ts), slots), np.nan, dtype=np.float32)
     names: dict[SignalKey, str] = {}
     for arb_id in np.unique(ids):
-        message = by_id[int(arb_id)]
+        message = message_of[int(arb_id)]
         rows = np.flatnonzero(ids == arb_id)
-        unique, inverse = np.unique(data[rows], return_inverse=True)
+        if tails is not None and message.length > 8:
+            whole = [int(data[r]).to_bytes(8, "big") + bytes(tails[r]) for r in rows]
+            lookup: dict[bytes, int] = {}
+            inverse = np.array([lookup.setdefault(p, len(lookup)) for p in whole], dtype=np.int64)
+            unique = list(lookup)
+        else:
+            unique_int, inverse = np.unique(data[rows], return_inverse=True)
+            unique = [int(payload).to_bytes(8, "big") for payload in unique_int]
         table = np.full((len(unique), len(message.signals)), np.nan, dtype=np.float32)
         for i, payload in enumerate(unique):
             try:
-                decoded = message.decode(int(payload).to_bytes(8, "big")[: message.length], decode_choices=False)
+                decoded = message.decode(payload[: message.length], decode_choices=False)
             except Exception:  # noqa: BLE001 - a payload the DBC cannot decode stays NaN
                 continue
             for j, signal in enumerate(message.signals):

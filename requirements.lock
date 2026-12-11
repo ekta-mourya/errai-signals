@@ -1,0 +1,31 @@
+# Exact versions tested with Errai Signals (48 tests, real-file corpus), 2026-12-10.
+# Install offline: deploy/install_offline.sh. Regenerate only after the full test suite passes.
+argparse-addons==0.12.0
+asammdf==8.8.35
+attrs==26.1.0
+bitstruct==8.24.0
+canmatrix==1.2
+cantools==45.3.1
+chardet==7.7.0
+click==8.5.1
+crccheck==1.3.1
+deflate==0.9.0
+iniconfig==2.3.1
+isal==1.9.1
+lxml==6.2.1
+lz4==4.4.5
+numexpr==2.14.2
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pluggy==1.7.0
+pyarrow==26.0.1
+Pygments==2.21.0
+pytest==9.2.0
+python-can==4.6.1
+python-dateutil==4.0.0
+textparser==0.26.2
+typing_extensions==4.16.0
+tzdata==2026.6
+wrapt==1.17.3
+zstd==1.5.7.2

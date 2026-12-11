@@ -12,6 +12,13 @@ It reads, but does not include, data and files from these public sources:
 * commaai/opendbc (MIT) and open-vehicle-control-system/dbc: DBC files, read
   for architecture notes and for the demo traffic in examples/.
 
+tests/data/canedge_sample.mf4 is a 73 KB CANedge recording from CSS-Electronics/api-examples
+(MIT, Copyright (c) 2020 CSS-Electronics, https://github.com/CSS-Electronics/api-examples), included
+unmodified so the MDF4 bus-logging reader is tested on a file written by a real logger.
+
+The real-file corpus in results/real_files.json was read from python-can's test data (LGPL-3.0,
+https://github.com/hardbyte/python-can) and CSS-Electronics/api-examples (MIT); only counts appear here.
+
 tests/data/covesa_testfile_extended.dlt is a 5 KB test file from COVESA/dlt-daemon
 (MPL-2.0, https://github.com/COVESA/dlt-daemon), included unmodified so the DLT
 reader is tested on a file written by the reference implementation.

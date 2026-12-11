@@ -19,9 +19,18 @@ import urllib.request
 from dataclasses import dataclass, field
 from typing import Protocol
 
-from .architecture import ArchitectureModel
+from .architecture import ArchitectureModel, j1939_pgn
 from .dlt import DltContext
 from .rca import RcaResult
+
+def _where(suspect) -> str:
+    """" (payload bytes 8-15)" when the evidence is past byte 7 of a CAN FD payload."""
+    return f" ({suspect.payload_bytes})" if getattr(suspect, "payload_bytes", "") else ""
+
+
+ERROR_LOOKBACK_S = 60.0  # error-frame bursts this long before the failure are reported with it
+ERROR_LOOKAHEAD_S = 10.0
+
 
 KIND_PHRASE = {
     "silent": "stopped transmitting",
@@ -73,7 +82,7 @@ def build_facts(
 
     top = result.suspects[0]
     add(
-        f"Message 0x{top.arb_id:X} {KIND_PHRASE[top.kind]}, first seen {top.first_flag_time - result.log_start:.0f} s into the log. "
+        f"Message 0x{top.arb_id:X}{_where(top)} {KIND_PHRASE[top.kind]}, first seen {top.first_flag_time - result.log_start:.0f} s into the log. "
         f"It deviated in {top.failing_windows} of {result.failing_window_count} one-second windows around {failure_label}, "
         f"and in {top.passing_windows} windows without the failure (score {top.score:.2f}, confidence {result.confidence:.2f})."
     )
@@ -98,16 +107,18 @@ def build_facts(
     if len(result.suspects) > 1:
         second = result.suspects[1]
         add(
-            f"The next suspect is message 0x{second.arb_id:X}, which {KIND_PHRASE[second.kind]} "
+            f"The next suspect is message 0x{second.arb_id:X}{_where(second)}, which {KIND_PHRASE[second.kind]} "
             f"(score {second.score:.2f})."
         )
-    if model is not None and top.arb_id in model.messages:
+    found = model.find(top.arb_id) if model is not None else None
+    if found is not None:
         info = model.impact_of_silence(top.arb_id)
         sender = info["sender"] or "an unnamed ECU"
         cycle = f"every {info['cycle_ms']} ms" if info["cycle_ms"] else "at a cycle time the DBC does not state"
         readers = ", ".join(info["consumers"]) if info["consumers"] else "no named ECU"
+        via = f" (J1939 PGN 0x{j1939_pgn(top.arb_id):X}, defined there as 0x{found.frame_id:X})" if found.frame_id != top.arb_id else ""
         add(
-            f"According to {model.source}, 0x{top.arb_id:X} is {info['message']}, sent by {sender} {cycle}, "
+            f"According to {model.source}, 0x{top.arb_id:X}{via} is {info['message']}, sent by {sender} {cycle}, "
             f"carrying {info['signal_count']} signals that are read by {readers}."
         )
     elif model is not None:
@@ -143,8 +154,22 @@ def build_facts(
                 add(f"{len(dlt.groups) - 1} other application contexts also logged warnings or errors in that period.")
         else:
             add("The DLT log shows no warnings or errors near the failure.")
+    if quality and quality.get("error_bursts"):
+        near = [b for b in quality["error_bursts"] if b["end"] > result.t0 - ERROR_LOOKBACK_S and b["start"] < result.t0 + ERROR_LOOKAHEAD_S]
+        if near:
+            count = sum(b["error_frames"] for b in near)
+            first, last = near[0]["start"], near[-1]["end"]
+            lead = result.t0 - first
+            when = f"from {lead:.0f} s before {failure_label}" if lead > 0 else f"from {-lead:.0f} s after {failure_label}"
+            add(
+                f"The failing log has {count} CAN error frames in bursts between {first - result.log_start:.0f} s and "
+                f"{last - result.log_start:.0f} s into the log, {when}. Bus-level errors (wiring, termination, a node "
+                "leaving the bus) are worth ruling out alongside the suspects."
+            )
     if quality:
         notes = []
+        if quality.get("error_frames"):
+            notes.append(f"{quality['error_frames']} CAN error frames in the whole log")
         if quality.get("gaps"):
             notes.append(f"{len(quality['gaps'])} stretches where the bus was silent for over 1 s")
         if quality.get("out_of_order"):
@@ -152,8 +177,9 @@ def build_facts(
         if quality.get("ids_on_several_streams"):
             notes.append(f"{quality['ids_on_several_streams']} ids appear on more than one bus (or as both 11-bit and 29-bit) and were analysed as one message each")
         skipped = quality.get("rows_skipped") or {}
-        if skipped:
-            notes.append(f"{sum(skipped.values())} rows that could not be read")
+        unread = sum(n for why, n in skipped.items() if not why.startswith(("error frame", "remote frame")))
+        if unread:  # error and remote frames were read; they are just not message data
+            notes.append(f"{unread} rows that could not be read")
         if notes:
             add("Data quality: " + "; ".join(notes) + ".")
     return facts
